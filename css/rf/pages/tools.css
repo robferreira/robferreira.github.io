@@ -1,0 +1,26 @@
+.tool-loading {
+  display: flex;
+  justify-content: center;
+  padding: var(--space-16);
+}
+
+.tool-layout {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.tool-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+@media (max-width: 900px) {
+  .tool-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tool-grid .textarea {
+  min-height: 320px;
+}

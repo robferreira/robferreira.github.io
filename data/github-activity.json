@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-28T00:00:00.000Z",
+  "source": "https://api.github.com/users/robferreira/events/public",
+  "note": "A API de eventos públicos cobre apenas os últimos 90 dias. Snapshot inicial vazio — preenchido pelo workflow quando houver eventos.",
+  "events": []
+}

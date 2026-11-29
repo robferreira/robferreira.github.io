@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-28",
+  "source": "Linha do tempo publicada em robinsonferreira.com.br (js/timeline/data-albe-timeline.js)",
+  "dataAndAiSince": { "date": "2016-04-04", "ref": "ibm", "note": { "pt": "Início da atuação em plataforma de Big Data (IBM / Produban).", "en": "Start of work on a Big Data platform (IBM / Produban)." } },
+  "jobs": [
+    {
+      "id": "cielo",
+      "company": "Cielo S.A.",
+      "logo": "/images/experience/sm/cielo.png",
+      "start": "2026-04-06",
+      "end": null,
+      "sector": { "pt": "Meios de pagamento", "en": "Payments" },
+      "roles": [
+        { "id": "manager", "title": { "pt": "Gerente de Engenharia de Dados e IA", "en": "Data and AI Engineering Manager" }, "start": "2026-11-01", "end": null },
+        { "id": "consultant", "title": { "pt": "Consultor de Advanced Analytics e IA", "en": "Advanced Analytics and AI Consultant" }, "start": "2026-04-06", "end": "2026-10-31" }
+      ],
+      "summary": {
+        "pt": "Liderança da área de Advanced Analytics e IA, com foco em experimentação em IA generativa, desenvolvimento de componentes e arquétipos reutilizáveis, e definição de arquiteturas, boas práticas, segurança e performance.",
+        "en": "Leading the Advanced Analytics and AI area, focusing on generative AI experimentation, reusable components and archetypes, and defining architectures, best practices, security and performance."
+      },
+      "highlights": []
+    },
+    {
+      "id": "safra",
+      "company": "Banco Safra",
+      "logo": "/images/experience/sm/safra.png",
+      "start": "2020-09-16",
+      "end": "2026-03-31",
+      "sector": { "pt": "Banco", "en": "Banking" },
+      "roles": [
+        { "id": "specialist", "title": { "pt": "Especialista de Sistemas II", "en": "Systems Specialist II" }, "start": "2020-09-16", "end": "2026-03-31" }
+      ],
+      "summary": {
+        "pt": "Atuei na área core de Big Data, onde desenvolvi componentes e ferramentas que facilitavam e democratizavam o uso dos dados. Participei da implantação da plataforma de dados Cloudera, totalmente na cloud (AWS), e liderei tecnicamente um time que construiu uma plataforma DaaS para automatizar processos que o Cloudera não atendia nativamente.",
+        "en": "Worked in the core Big Data area, developing components and tools that facilitated and democratized data usage. Contributed to the implementation of the Cloudera data platform fully on AWS cloud, and technically led a team that built a DaaS platform to automate processes not natively covered by Cloudera."
+      },
+      "highlights": []
+    },
+    {
+      "id": "everis",
+      "company": "everis Brasil",
+      "logo": "/images/experience/sm/everis.png",
+      "start": "2017-05-16",
+      "end": "2020-09-14",
+      "sector": { "pt": "Consultoria (cliente: Santander)", "en": "Consulting (client: Santander)" },
+      "roles": [
+        { "id": "developer", "title": { "pt": "Desenvolvedor", "en": "Developer" }, "start": "2017-05-16", "end": "2020-09-14" }
+      ],
+      "summary": {
+        "pt": "Desenvolvimento na plataforma de Big Data do Santander, em engenharia de dados e arquitetura.",
+        "en": "Development on Santander's Big Data platform, across data engineering and architecture."
+      },
+      "highlights": [
+        {
+          "title": { "pt": "Engenharia de Dados", "en": "Data Engineering" },
+          "text": {
+            "pt": "Desenvolvimento da plataforma de descentralização de ingestões e manipulação de dados no Santander, desenhando a arquitetura e fluxos para Squads integrarem dados ao Big Data de forma automatizada.",
+            "en": "Development of the decentralization platform for ingestions and data handling at Santander, designing architecture and data flows for Squads to integrate data into Big Data in an automated way."
+          }
+        },
+        {
+          "title": { "pt": "Arquitetura", "en": "Architecture" },
+          "text": {
+            "pt": "Desenvolvimento na plataforma de Big Data do Santander, criando produtos arquiteturais para ingestão, consumo e manipulação de dados, automação de tarefas e configuração de collectors.",
+            "en": "Development on Santander's Big Data platform, creating architectural products for ingestion, consumption and data handling, task automation tools and collector configurations."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ibm",
+      "company": "IBM Brasil",
+      "logo": "/images/experience/sm/ibm.png",
+      "start": "2016-04-04",
+      "end": "2017-05-14",
+      "sector": { "pt": "Tecnologia (cliente: Produban / Grupo Santander)", "en": "Technology (client: Produban / Santander Group)" },
+      "roles": [
+        { "id": "specialist", "title": { "pt": "Especialista em Sistemas", "en": "Systems Specialist" }, "start": "2016-04-04", "end": "2017-05-14" }
+      ],
+      "summary": {
+        "pt": "Desenvolvimento na plataforma de Big Data na Produban Brasil (Grupo Santander), com collectors, ferramentas de automação e configuração para facilitar o uso da plataforma.",
+        "en": "Development on the Big Data platform at Produban Brasil (Santander Group), building collectors, automation tools and configurations to facilitate platform usability."
+      },
+      "highlights": []
+    },
+    {
+      "id": "tecnoplast",
+      "company": "Tecnoplast Indústria e Comércio Ltda",
+      "logo": "/images/experience/sm/tecnoplast.png",
+      "start": "2012-07-18",
+      "end": "2016-04-02",
+      "sector": { "pt": "Indústria", "en": "Manufacturing" },
+      "roles": [
+        { "id": "support", "title": { "pt": "Analista de Suporte Técnico", "en": "Technical Support Analyst" }, "start": "2012-07-18", "end": "2016-04-02" }
+      ],
+      "summary": {
+        "pt": "Suporte ao usuário, manutenção de servidores, bancos Oracle e SQL Server, rede e computadores, suporte ao ERP (LOGIX - TOTVS), criação e manutenção do site e sistemas de Intranet.",
+        "en": "User support, server maintenance, Oracle and SQL Server databases, network and computer maintenance, ERP support (LOGIX - TOTVS), website and Intranet systems creation and maintenance."
+      },
+      "highlights": []
+    }
+  ]
+}

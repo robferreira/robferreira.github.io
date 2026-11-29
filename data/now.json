@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-28",
+  "approved": false,
+  "note": {
+    "pt": "Conteúdo inicial derivado de informações já públicas (site e GitHub). Aguarda revisão do Robinson.",
+    "en": "Initial content derived from already public information (website and GitHub). Pending Robinson's review."
+  },
+  "sections": [
+    {
+      "id": "working",
+      "items": [
+        {
+          "title": { "pt": "Liderando Engenharia de Dados e IA na Cielo", "en": "Leading Data and AI Engineering at Cielo" },
+          "text": { "pt": "IA generativa, componentes reutilizáveis, arquiteturas de referência, segurança e performance.", "en": "Generative AI, reusable components, reference architectures, security and performance." },
+          "ref": { "type": "career", "id": "cielo" }
+        }
+      ]
+    },
+    {
+      "id": "building",
+      "items": [
+        {
+          "title": { "pt": "RF Ecosystem", "en": "RF Ecosystem" },
+          "text": { "pt": "Este site: RF Labs, AI Playground e o assistente Robinson AI rodando no navegador.", "en": "This website: RF Labs, AI Playground and the Robinson AI assistant running in the browser." },
+          "ref": { "type": "project", "id": "robferreira-github-io" }
+        },
+        {
+          "title": { "pt": "DreamTeam", "en": "DreamTeam" },
+          "text": { "pt": "Plataforma multi-agentes com LangGraph e seleção de modelo em runtime.", "en": "Multi-agent platform with LangGraph and runtime model selection." },
+          "ref": { "type": "project", "id": "dreamteam" }
+        },
+        {
+          "title": { "pt": "Homelab com UmbrelOS", "en": "UmbrelOS homelab" },
+          "text": { "pt": "Scripts de automação e integração de serviços.", "en": "Automation and service integration scripts." },
+          "ref": { "type": "project", "id": "umbrel-scripts" }
+        }
+      ]
+    },
+    { "id": "learning", "items": [] },
+    { "id": "exploring", "items": [] },
+    {
+      "id": "interests",
+      "items": [
+        { "title": { "pt": "Música", "en": "Music" }, "text": { "pt": "Violão, guitarra e ukulele.", "en": "Acoustic guitar, electric guitar and ukulele." } },
+        { "title": { "pt": "Muay thai", "en": "Muay Thai" }, "text": null },
+        { "title": { "pt": "Investimentos", "en": "Investing" }, "text": { "pt": "Estudo e prática desde 2016.", "en": "Studying and practicing since 2016." } }
+      ]
+    }
+  ]
+}

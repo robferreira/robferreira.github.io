@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-28",
+  "source": "Conteúdo publicado em robinsonferreira.com.br (versão anterior do site) e perfil público do GitHub",
+  "name": "Robinson Ferreira",
+  "shortName": "Robinson",
+  "birthDate": "1993-07-28",
+  "techStartAge": 17,
+  "location": { "pt": "São Paulo, Brasil", "en": "São Paulo, Brazil" },
+  "headline": { "pt": "Dados & IA", "en": "Data & AI" },
+  "currentRoleRef": { "career": "cielo", "role": "manager" },
+  "typewriter": {
+    "pt": ["Advanced Analytics", "IA Generativa", "Big Data", "Fast Data"],
+    "en": ["Advanced Analytics", "Generative AI", "Big Data", "Fast Data"]
+  },
+  "bio": {
+    "pt": "Tenho {age} anos e atuo na área de tecnologia desde os 17. Atualmente, lidero iniciativas de Advanced Analytics e Inteligência Artificial na Cielo, com foco em IA generativa, desenvolvimento de componentes reutilizáveis, arquiteturas de referência, segurança e performance. Minha experiência com dados e Big Data, construída desde 2016, sustenta minha atuação em grandes projetos no setor financeiro.",
+    "en": "I'm {age} years old and have worked in technology since I was 17. I currently lead Advanced Analytics and Artificial Intelligence initiatives at Cielo, focusing on generative AI, reusable component development, reference architectures, security and performance. My experience with data and Big Data, built since 2016, supports my work on large projects in the financial sector."
+  },
+  "about": [
+    {
+      "pt": "Sou formado em Sistemas de Informação desde dezembro de 2015. Ao longo da minha carreira, sempre trabalhei próximo aos usuários, entendendo suas necessidades, solucionando problemas e transformando demandas em soluções práticas.",
+      "en": "I hold a degree in Information Systems, earned in December 2015. Throughout my career, I have always worked closely with users—understanding their needs, solving problems, and turning requirements into practical solutions."
+    },
+    {
+      "pt": "Gosto de acompanhar as novidades do universo da tecnologia e estou sempre buscando novos conhecimentos para aplicá-los de forma efetiva nas áreas em que atuo. Tenho um perfil curioso e resolutivo: quando não sei algo, procuro aprender, compreender e encontrar a melhor solução. Sou especialmente apaixonado por desenvolvimento de software, dados e inteligência artificial.",
+      "en": "I enjoy keeping up with new developments in the technology world and am always seeking new knowledge to apply effectively in the areas where I work. I have a curious and resourceful mindset: when I don't know something, I look to learn, understand, and find the best solution. I am especially passionate about software development, data, and artificial intelligence."
+    },
+    {
+      "pt": "Fora do ambiente profissional, sou pai do Enrico e apaixonado por música. Toco instrumentos de corda desde os 12 anos, principalmente violão, guitarra e ukulele. Também me interesso por investimentos, tema que estudo e pratico desde 2016, sempre com \"skin in the game\".",
+      "en": "Outside of work, I am Enrico's father and passionate about music. I have played string instruments since I was 12, mainly acoustic guitar, electric guitar, and ukulele. I am also interested in investments—a topic I have studied and practiced since 2016, always with \"skin in the game.\""
+    },
+    {
+      "pt": "Os esportes também fazem parte da minha vida. Pratiquei patins street durante alguns anos, sempre gostei de jogar futebol e frequentar a academia e, atualmente, pratico muay thai.",
+      "en": "Sports are also part of my life. I practiced street inline skating for several years, have always enjoyed playing soccer and going to the gym, and currently practice Muay Thai."
+    }
+  ],
+  "pillars": [
+    {
+      "id": "leadership",
+      "icon": "sparkles",
+      "title": { "pt": "Advanced Analytics & IA", "en": "Advanced Analytics & AI Leadership" },
+      "text": {
+        "pt": "Lidero a área de Advanced Analytics e IA, conduzindo experimentação, desenvolvimento e a adoção de soluções de inteligência artificial com impacto institucional.",
+        "en": "I lead the Advanced Analytics and AI area, driving experimentation, development and adoption of artificial intelligence solutions with institutional impact."
+      }
+    },
+    {
+      "id": "genai",
+      "icon": "bot",
+      "title": { "pt": "IA Generativa & Prototipagem", "en": "Generative AI & Prototyping" },
+      "text": {
+        "pt": "Desenvolvo PoCs, arquétipos e componentes reutilizáveis que servem de base para toda a organização, acelerando a inovação com IA generativa.",
+        "en": "I build PoCs, archetypes and reusable components that serve as a foundation for the entire organization, accelerating innovation with generative AI."
+      }
+    },
+    {
+      "id": "architecture",
+      "icon": "shield",
+      "title": { "pt": "Arquitetura, Segurança & Performance", "en": "Architecture, Security & Performance" },
+      "text": {
+        "pt": "Defino arquiteturas de referência e melhores práticas, priorizando segurança, performance e escalabilidade nas soluções de analytics e IA.",
+        "en": "I define reference architectures and best practices, prioritizing security, performance and scalability in analytics and AI solutions."
+      }
+    }
+  ],
+  "education": [
+    {
+      "id": "si",
+      "degree": { "pt": "Bacharelado em Sistemas de Informação", "en": "B.Sc. in Information Systems" },
+      "completed": "2015-12"
+    }
+  ],
+  "links": [
+    { "id": "linkedin", "label": "LinkedIn", "icon": "linkedin", "url": "https://link.robinsonferreira.com.br/linkedIn" },
+    { "id": "github", "label": "GitHub", "icon": "github", "url": "https://github.com/robferreira" },
+    { "id": "medium", "label": "Medium", "icon": "book", "url": "https://medium.com/@robinson_ferreira" },
+    { "id": "youtube", "label": "YouTube", "icon": "youtube", "url": "https://link.robinsonferreira.com.br/youtube" },
+    { "id": "instagram", "label": "Instagram", "icon": "instagram", "url": "https://link.robinsonferreira.com.br/instagram" }
+  ],
+  "contact": {
+    "form": true,
+    "note": { "pt": "O contato é feito pelo formulário do site e pelas redes sociais.", "en": "Contact is made through the website form and social media." }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-28",
+  "approved": false,
+  "photo": {
+    "src": null,
+    "alt": { "pt": "Foto do setup", "en": "Setup photo" },
+    "width": null,
+    "height": null
+  },
+  "categories": [
+    { "id": "monitors", "icon": "monitor", "label": { "pt": "Monitores", "en": "Monitors" } },
+    { "id": "computers", "icon": "cpu", "label": { "pt": "Computadores", "en": "Computers" } },
+    { "id": "audio", "icon": "headphones", "label": { "pt": "Áudio", "en": "Audio" } },
+    { "id": "peripherals", "icon": "keyboard", "label": { "pt": "Periféricos", "en": "Peripherals" } },
+    { "id": "lighting", "icon": "lightbulb", "label": { "pt": "Iluminação", "en": "Lighting" } },
+    { "id": "connectivity", "icon": "wifi", "label": { "pt": "Conectividade", "en": "Connectivity" } },
+    { "id": "wearables", "icon": "watch", "label": { "pt": "Wearables", "en": "Wearables" } },
+    { "id": "home-automation", "icon": "home", "label": { "pt": "Automação residencial", "en": "Home automation" } }
+  ],
+  "itemSchema": {
+    "id": "string (único)",
+    "name": "string",
+    "brand": "string",
+    "model": "string",
+    "category": "id de categories",
+    "description": "{ pt, en }",
+    "image": "caminho em /images/setup/ ou null",
+    "purpose": "{ pt, en }",
+    "rating": "1 a 5 ou null",
+    "buyUrl": "URL opcional (https)",
+    "status": "in-use | retired | wishlist",
+    "hotspot": "{ x, y } em % sobre a foto, opcional"
+  },
+  "items": []
+}

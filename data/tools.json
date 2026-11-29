@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-28",
+  "categories": [
+    { "id": "ai", "icon": "sparkles", "label": { "pt": "Inteligência Artificial", "en": "Artificial Intelligence" } },
+    { "id": "developer", "icon": "code", "label": { "pt": "Developer Tools", "en": "Developer Tools" } },
+    { "id": "data", "icon": "database", "label": { "pt": "Engenharia de Dados", "en": "Data Engineering" } },
+    { "id": "architecture", "icon": "workflow", "label": { "pt": "Arquitetura", "en": "Architecture" } },
+    { "id": "productivity", "icon": "rocket", "label": { "pt": "Produtividade", "en": "Productivity" } },
+    { "id": "experiments", "icon": "compass", "label": { "pt": "Experimentos", "en": "Experiments" } }
+  ],
+  "tools": [
+    {
+      "id": "json-formatter", "path": "/labs/tools/json-formatter/", "module": "json-formatter", "icon": "braces",
+      "categories": ["developer", "data"], "status": "stable", "offline": "full", "privacy": true,
+      "title": { "pt": "JSON Formatter", "en": "JSON Formatter" },
+      "description": { "pt": "Formate, minifique e valide JSON com destaque de sintaxe e localização de erros.", "en": "Format, minify and validate JSON with syntax highlighting and error location." },
+      "keywords": ["json", "format", "minify", "validate", "pretty"]
+    },
+    {
+      "id": "jwt-decoder", "path": "/labs/tools/jwt-decoder/", "module": "jwt-decoder", "icon": "key",
+      "categories": ["developer"], "status": "stable", "offline": "full", "privacy": true,
+      "title": { "pt": "JWT Decoder", "en": "JWT Decoder" },
+      "description": { "pt": "Decodifique header e payload de tokens JWT localmente e veja datas de expiração.", "en": "Decode JWT header and payload locally and inspect expiration dates." },
+      "keywords": ["jwt", "token", "decode", "oauth", "exp"]
+    },
+    {
+      "id": "base64", "path": "/labs/tools/base64/", "module": "base64", "icon": "binary",
+      "categories": ["developer"], "status": "stable", "offline": "full", "privacy": true,
+      "title": { "pt": "Base64 Encoder/Decoder", "en": "Base64 Encoder/Decoder" },
+      "description": { "pt": "Codifique e decodifique Base64 e Base64URL com suporte completo a UTF-8.", "en": "Encode and decode Base64 and Base64URL with full UTF-8 support." },
+      "keywords": ["base64", "encode", "decode", "utf-8", "base64url"]
+    },
+    {
+      "id": "regex-tester", "path": "/labs/tools/regex-tester/", "module": "regex-tester", "icon": "regex",
+      "categories": ["developer"], "status": "stable", "offline": "full", "privacy": true,
+      "title": { "pt": "Regex Tester", "en": "Regex Tester" },
+      "description": { "pt": "Teste expressões regulares com destaque de correspondências e grupos, executadas em um worker isolado.", "en": "Test regular expressions with match and group highlighting, executed in an isolated worker." },
+      "keywords": ["regex", "regexp", "regular expression", "match", "groups"]
+    },
+    {
+      "id": "cron-builder", "path": "/labs/tools/cron-builder/", "module": "cron-builder", "icon": "calendarClock",
+      "categories": ["developer", "data"], "status": "stable", "offline": "full", "privacy": false,
+      "title": { "pt": "Cron Expression Builder", "en": "Cron Expression Builder" },
+      "description": { "pt": "Monte expressões cron de 5 campos, leia em linguagem natural e veja as próximas execuções por timezone, inclusive no modo GitHub Actions.", "en": "Build 5-field cron expressions, read them in plain language and preview next runs per timezone, including a GitHub Actions mode." },
+      "keywords": ["cron", "schedule", "crontab", "github actions", "timezone"]
+    },
+    {
+      "id": "diff-viewer", "path": "/labs/tools/diff-viewer/", "module": "diff-viewer", "icon": "diff",
+      "categories": ["developer"], "status": "stable", "offline": "full", "privacy": true,
+      "title": { "pt": "Diff Viewer", "en": "Diff Viewer" },
+      "description": { "pt": "Compare textos, código e JSON lado a lado com destaque de alterações.", "en": "Compare text, code and JSON side by side with highlighted changes." },
+      "keywords": ["diff", "compare", "text", "json", "changes"]
+    },
+    {
+      "id": "uuid-generator", "path": "/labs/tools/uuid-generator/", "module": "uuid-generator", "icon": "fingerprint",
+      "categories": ["developer", "productivity"], "status": "stable", "offline": "full", "privacy": false,
+      "title": { "pt": "UUID Generator", "en": "UUID Generator" },
+      "description": { "pt": "Gere UUIDs v4 e v7 em lote com APIs criptograficamente seguras do navegador.", "en": "Generate v4 and v7 UUIDs in bulk with the browser's cryptographically secure APIs." },
+      "keywords": ["uuid", "guid", "v4", "v7", "random"]
+    },
+    {
+      "id": "hash-generator", "path": "/labs/tools/hash-generator/", "module": "hash-generator", "icon": "hash",
+      "categories": ["developer"], "status": "stable", "offline": "full", "privacy": true,
+      "title": { "pt": "Hash Generator", "en": "Hash Generator" },
+      "description": { "pt": "Calcule SHA-256, SHA-384 e SHA-512 de textos e arquivos via Web Crypto API.", "en": "Compute SHA-256, SHA-384 and SHA-512 of text and files via the Web Crypto API." },
+      "keywords": ["hash", "sha256", "sha512", "checksum", "web crypto"]
+    },
+    {
+      "id": "timestamp-converter", "path": "/labs/tools/timestamp-converter/", "module": "timestamp-converter", "icon": "timer",
+      "categories": ["developer", "data"], "status": "stable", "offline": "full", "privacy": false,
+      "title": { "pt": "Timestamp Converter", "en": "Timestamp Converter" },
+      "description": { "pt": "Converta entre Unix timestamp (s/ms), ISO 8601, UTC e horário local.", "en": "Convert between Unix timestamps (s/ms), ISO 8601, UTC and local time." },
+      "keywords": ["timestamp", "unix", "epoch", "iso 8601", "utc", "date"]
+    },
+    {
+      "id": "url-encoder", "path": "/labs/tools/url-encoder/", "module": "url-encoder", "icon": "link",
+      "categories": ["developer"], "status": "stable", "offline": "full", "privacy": true,
+      "title": { "pt": "URL Encoder/Decoder", "en": "URL Encoder/Decoder" },
+      "description": { "pt": "Codifique e decodifique URLs e analise componentes e query parameters.", "en": "Encode and decode URLs and inspect components and query parameters." },
+      "keywords": ["url", "encode", "decode", "query string", "percent encoding"]
+    },
+    {
+      "id": "mermaid-editor", "path": "/labs/tools/mermaid-editor/", "module": "mermaid-editor", "icon": "workflow",
+      "categories": ["architecture", "developer"], "status": "stable", "offline": "cached", "privacy": true,
+      "title": { "pt": "Mermaid Editor", "en": "Mermaid Editor" },
+      "description": { "pt": "Edite diagramas Mermaid com preview em tempo real, exemplos e exportação SVG.", "en": "Edit Mermaid diagrams with live preview, examples and SVG export." },
+      "keywords": ["mermaid", "diagram", "flowchart", "sequence", "svg"]
+    },
+    {
+      "id": "llm-cost-calculator", "path": "/labs/ai/llm-cost-calculator/", "module": "llm-cost-calculator", "icon": "calculator",
+      "categories": ["ai"], "status": "stable", "offline": "full", "privacy": false,
+      "title": { "pt": "LLM Cost Calculator", "en": "LLM Cost Calculator" },
+      "description": { "pt": "Estime custos de LLMs por requisição, dia, mês e ano, em USD e BRL, e compare modelos.", "en": "Estimate LLM costs per request, day, month and year, in USD and BRL, and compare models." },
+      "keywords": ["llm", "cost", "pricing", "tokens", "openai", "anthropic", "gemini"]
+    },
+    {
+      "id": "token-counter", "path": "/labs/ai/token-counter/", "module": "token-counter", "icon": "coins",
+      "categories": ["ai"], "status": "stable", "offline": "cached", "privacy": true,
+      "title": { "pt": "Token Counter", "en": "Token Counter" },
+      "description": { "pt": "Conte tokens com tokenizadores BPE no navegador e estime o custo do texto.", "en": "Count tokens with in-browser BPE tokenizers and estimate text cost." },
+      "keywords": ["tokens", "tokenizer", "tiktoken", "o200k", "cl100k"]
+    },
+    {
+      "id": "prompt-builder", "path": "/labs/ai/prompt-builder/", "module": "prompt-builder", "icon": "wand",
+      "categories": ["ai", "productivity"], "status": "stable", "offline": "full", "privacy": true,
+      "title": { "pt": "Prompt Builder", "en": "Prompt Builder" },
+      "description": { "pt": "Construa prompts estruturados com templates e exporte em Markdown ou JSON.", "en": "Build structured prompts with templates and export to Markdown or JSON." },
+      "keywords": ["prompt", "engineering", "template", "markdown", "llm"]
+    },
+    {
+      "id": "rag-simulator", "path": "/labs/ai/rag-simulator/", "module": "rag-simulator", "icon": "layers",
+      "categories": ["ai", "data"], "status": "beta", "offline": "full", "privacy": true,
+      "title": { "pt": "RAG Simulator", "en": "RAG Simulator" },
+      "description": { "pt": "Visualize cada etapa de um pipeline RAG: chunking, embeddings, busca, contexto e prompt.", "en": "Visualize each step of a RAG pipeline: chunking, embeddings, retrieval, context and prompt." },
+      "keywords": ["rag", "retrieval", "chunking", "embeddings", "vector search"]
+    },
+    {
+      "id": "agent-simulator", "path": "/labs/ai/agent-simulator/", "module": "agent-simulator", "icon": "network",
+      "categories": ["ai", "experiments"], "status": "beta", "offline": "full", "privacy": false,
+      "title": { "pt": "Agent Simulator", "en": "Agent Simulator" },
+      "description": { "pt": "Demonstração visual do ciclo de um agente: planejamento, ferramentas, observação e resultado.", "en": "Visual demonstration of an agent loop: planning, tools, observation and result." },
+      "keywords": ["agent", "tools", "react", "planning", "llm"]
+    },
+    {
+      "id": "model-parameters", "path": "/labs/ai/model-parameters/", "module": "model-parameters", "icon": "sliders",
+      "categories": ["ai"], "status": "stable", "offline": "full", "privacy": false,
+      "title": { "pt": "Model Parameters Playground", "en": "Model Parameters Playground" },
+      "description": { "pt": "Veja como temperature, top-p, top-k e max tokens alteram a distribuição de probabilidades.", "en": "See how temperature, top-p, top-k and max tokens reshape the probability distribution." },
+      "keywords": ["temperature", "top-p", "top-k", "sampling", "softmax"]
+    },
+    {
+      "id": "embedding-visualizer", "path": "/labs/ai/embedding-visualizer/", "module": "embedding-visualizer", "icon": "scatter",
+      "categories": ["ai", "data"], "status": "beta", "offline": "cached", "privacy": true,
+      "title": { "pt": "Embedding Visualizer", "en": "Embedding Visualizer" },
+      "description": { "pt": "Gere embeddings multilíngues no navegador e visualize similaridade, clusters e projeção 2D.", "en": "Generate multilingual embeddings in the browser and visualize similarity, clusters and 2D projection." },
+      "keywords": ["embeddings", "pca", "cosine similarity", "transformers.js", "semantic"]
+    },
+    {
+      "id": "contact-card", "path": "/labs/tools/contact-card/", "module": "contact-card", "icon": "qr",
+      "categories": ["productivity"], "status": "stable", "offline": "cached", "privacy": false,
+      "title": { "pt": "Cartão digital & QR Code", "en": "Digital card & QR Code" },
+      "description": { "pt": "Baixe meu cartão de contato (vCard) e gere QR Codes para compartilhar o portfólio.", "en": "Download my contact card (vCard) and generate QR Codes to share the portfolio." },
+      "keywords": ["vcard", "qr code", "contact", "share"]
+    },
+    {
+      "id": "robinson-ai", "path": "/assistant/", "icon": "bot", "external": true,
+      "categories": ["ai", "experiments"], "status": "beta", "offline": "full", "privacy": true,
+      "title": { "pt": "Robinson AI", "en": "Robinson AI" },
+      "description": { "pt": "Assistente sobre minha trajetória pública: busca textual, semântica e geração local opcional.", "en": "Assistant about my public career: lexical, semantic and optional local generation." },
+      "keywords": ["assistant", "chat", "webllm", "rag"]
+    },
+    {
+      "id": "architecture-explorer", "path": "/architecture/", "icon": "workflow", "external": true,
+      "categories": ["architecture"], "status": "stable", "offline": "cached", "privacy": false,
+      "title": { "pt": "Architecture Explorer", "en": "Architecture Explorer" },
+      "description": { "pt": "Diagramas interativos dos projetos e da arquitetura deste portfólio.", "en": "Interactive diagrams of the projects and of this portfolio's architecture." },
+      "keywords": ["architecture", "diagram", "components"]
+    },
+    {
+      "id": "knowledge-graph", "path": "/graph/", "icon": "network", "external": true,
+      "categories": ["experiments", "data"], "status": "stable", "offline": "cached", "privacy": false,
+      "title": { "pt": "Knowledge Graph", "en": "Knowledge Graph" },
+      "description": { "pt": "Grafo que relaciona tecnologias, competências, projetos, artigos e experiências.", "en": "Graph relating technologies, skills, projects, articles and experiences." },
+      "keywords": ["graph", "skills", "network", "cytoscape"]
+    },
+    {
+      "id": "terminal", "path": "/terminal/", "icon": "terminal", "external": true,
+      "categories": ["experiments"], "status": "stable", "offline": "full", "privacy": false,
+      "title": { "pt": "Terminal", "en": "Terminal" },
+      "description": { "pt": "Explore o portfólio por um terminal simulado inspirado em Unix.", "en": "Explore the portfolio through a simulated Unix-inspired terminal." },
+      "keywords": ["terminal", "cli", "shell", "commands"]
+    }
+  ]
+}

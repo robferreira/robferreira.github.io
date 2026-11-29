@@ -4,7 +4,11 @@
   "type": "module",
   "scripts": {
     "fetch:medium": "node scripts/fetch-medium-posts.mjs",
-    "build": "npm run fetch:medium"
+    "fetch:github": "node scripts/fetch-github.mjs",
+    "build:pages": "node scripts/build-pages.mjs",
+    "check:pages": "node scripts/build-pages.mjs --check",
+    "test": "node --test tests/unit/*.test.mjs",
+    "build": "npm run fetch:medium && npm run fetch:github && npm run build:pages"
   },
   "dependencies": {
     "rss-parser": "^3.13.0"

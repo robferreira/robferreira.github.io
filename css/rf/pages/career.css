@@ -1,0 +1,4 @@
+/* Career page reuses home timeline styles via home.css when needed. */
+.page-hero + .container .timeline {
+  margin-top: 0;
+}
