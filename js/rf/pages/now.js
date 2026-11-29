@@ -21,7 +21,7 @@ function draw() {
     <p class="text-subtle">${t('common.updatedAt', { date: formatDate(data.updatedAt) })}${data.approved === false ? html` · <span class="badge badge-warning">${t('status.planned')}</span>` : ''}</p>
     <div class="stack" style="margin-top:var(--space-8)">${data.sections.filter((s) => s.items.length).map((s) => html`<section class="card">
       <h2 class="card-title">${pick(SECTION_KEYS[s.id]) || s.id}</h2>
-      <ul class="now-list">${s.items.map((i) => html`<li><strong>${pick(i.title)}</strong>${i.text ? html`<span>${pick(i.text)}</span>` : ''}</li>`)}</ul>
+      <ul class="now-list">${s.items.map((i) => html`<li><div class="now-item-title">${pick(i.title)}</div>${i.text ? html`<div class="now-item-text" style="margin-top:0.35rem">${pick(i.text)}</div>` : ''}</li>`)}</ul>
     </section>`)}</div>
   `);
 }

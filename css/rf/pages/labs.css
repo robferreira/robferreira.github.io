@@ -1,13 +1,25 @@
 .labs-toolbar {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-3);
+  gap: var(--space-4);
   align-items: center;
 }
 
 .labs-toolbar .field,
 .labs-toolbar .input {
   flex: 1 1 260px;
+}
+
+@media (max-width: 720px) {
+  .labs-toolbar {
+    align-items: stretch;
+  }
+
+  .labs-toolbar > .btn,
+  .labs-toolbar > a.btn,
+  .labs-toolbar > button.btn {
+    margin-top: var(--space-1);
+  }
 }
 
 .tool-card-top {

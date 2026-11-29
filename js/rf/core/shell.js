@@ -80,6 +80,7 @@ function setupHeader() {
   qs('[data-action="theme"]')?.addEventListener('click', () => theme.toggle());
   qs('[data-action="lang"]')?.addEventListener('click', () => i18n.setLang(i18n.lang() === 'pt' ? 'en' : 'pt'));
   qs('[data-action="palette"]')?.addEventListener('click', () => openPalette());
+  qs('[data-action="terminal"]')?.addEventListener('click', () => toggleTerminal());
 }
 
 function updateThemeButton() {
@@ -137,10 +138,48 @@ function setupAnalytics() {
   document.head.appendChild(s);
 }
 
+function headerIsStale() {
+  return !!document.querySelector('.search-trigger, .header-actions .search-label');
+}
+
+async function purgeSiteCache() {
+  const regs = 'serviceWorker' in navigator ? await navigator.serviceWorker.getRegistrations() : [];
+  await Promise.all(regs.map((reg) => reg.unregister()));
+  if (!window.caches) return;
+  const keys = await caches.keys();
+  await Promise.all(keys.map((key) => caches.delete(key)));
+}
+
+/** Drop cached documents so every route paints the same header. */
+async function dropCachedDocuments() {
+  if (!window.caches) return;
+  const keys = await caches.keys();
+  await Promise.all(keys.map(async (key) => {
+    const cache = await caches.open(key);
+    const requests = await cache.keys();
+    await Promise.all(requests.filter((request) => {
+      const path = new URL(request.url).pathname;
+      return request.destination === 'document' || path.endsWith('/') || path.endsWith('.html');
+    }).map((request) => cache.delete(request)));
+  }));
+}
+
 function setupServiceWorker() {
-  if (!('serviceWorker' in navigator) || location.protocol !== 'https:' && location.hostname !== 'localhost') return;
+  const local = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+  if (!('serviceWorker' in navigator) || (location.protocol !== 'https:' && !local)) return;
+
+  // Old shells cached HTML cache-first, so some routes still paint the previous header.
+  if (headerIsStale()) {
+    if (sessionStorage.getItem('rf-header-purge') === '1') return;
+    sessionStorage.setItem('rf-header-purge', '1');
+    purgeSiteCache().finally(() => location.reload());
+    return;
+  }
+  sessionStorage.removeItem('rf-header-purge');
+  dropCachedDocuments().catch(() => {});
+
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').catch(() => {});
+    navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).catch(() => {});
   });
 }
 

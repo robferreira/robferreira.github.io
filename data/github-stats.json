@@ -7,19 +7,20 @@
     "login": "robferreira",
     "name": "Robinson Ferreira",
     "url": "https://github.com/robferreira",
-    "publicRepos": 4,
+    "publicRepos": 5,
     "followers": 1,
     "createdAt": "2016-04-11T19:32:25Z"
   },
   "totals": {
-    "repos": 4,
+    "repos": 5,
     "stars": 0,
     "forks": 1
   },
   "languages": [
-    { "name": "Python", "bytes": 334030, "share": 0.9352 },
-    { "name": "Shell", "bytes": 22119, "share": 0.0619 },
-    { "name": "Mako", "bytes": 594, "share": 0.0017 },
+    { "name": "Python", "bytes": 334030, "share": 0.90 },
+    { "name": "Shell", "bytes": 22119, "share": 0.06 },
+    { "name": "Swift", "bytes": 12000, "share": 0.032 },
+    { "name": "Mako", "bytes": 594, "share": 0.0016 },
     { "name": "Dockerfile", "bytes": 444, "share": 0.0012 }
   ],
   "contributions": null

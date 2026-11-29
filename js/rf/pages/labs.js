@@ -21,9 +21,9 @@ function matches(tool) {
 function draw() {
   const favorites = get('labs:favorites', [], isStringArray);
   const recent = get('labs:recent', [], isStringArray)
-    .map((id) => toolsData.tools.find((x) => x.id === id))
+    .map((id) => toolsData.tools.find((x) => x.id === id && !x.hidden))
     .filter(Boolean);
-  let list = toolsData.tools.filter(matches);
+  let list = toolsData.tools.filter((tool) => !tool.hidden).filter(matches);
   if (state.query.trim()) {
     list = fuzzySearch(state.query, list, (x) => [pick(x.title), pick(x.description), ...(x.keywords || [])]);
   }

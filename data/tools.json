@@ -55,6 +55,7 @@
     {
       "id": "uuid-generator", "path": "/labs/tools/uuid-generator/", "module": "uuid-generator", "icon": "fingerprint",
       "categories": ["developer", "productivity"], "status": "stable", "offline": "full", "privacy": false,
+      "hidden": true,
       "title": { "pt": "UUID Generator", "en": "UUID Generator" },
       "description": { "pt": "Gere UUIDs v4 e v7 em lote com APIs criptograficamente seguras do navegador.", "en": "Generate v4 and v7 UUIDs in bulk with the browser's cryptographically secure APIs." },
       "keywords": ["uuid", "guid", "v4", "v7", "random"]
@@ -125,6 +126,7 @@
     {
       "id": "model-parameters", "path": "/labs/ai/model-parameters/", "module": "model-parameters", "icon": "sliders",
       "categories": ["ai"], "status": "stable", "offline": "full", "privacy": false,
+      "hidden": true,
       "title": { "pt": "Model Parameters Playground", "en": "Model Parameters Playground" },
       "description": { "pt": "Veja como temperature, top-p, top-k e max tokens alteram a distribuição de probabilidades.", "en": "See how temperature, top-p, top-k and max tokens reshape the probability distribution." },
       "keywords": ["temperature", "top-p", "top-k", "sampling", "softmax"]

@@ -218,30 +218,7 @@
   }
 }
 
-.now-list {
-  display: grid;
-  gap: var(--space-3);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.now-list li {
-  display: grid;
-  gap: 2px;
-  padding-left: var(--space-3);
-  border-left: 2px solid var(--color-accent-soft);
-  font-size: var(--text-sm);
-}
-
-.now-list strong {
-  color: var(--color-text);
-  font-weight: var(--weight-medium);
-}
-
-.now-list span {
-  color: var(--color-text-muted);
-}
+/* now-list styles live in components.css */
 
 /* Activity */
 .activity-stats {
@@ -458,6 +435,11 @@
   display: block;
 }
 
+.timeline-row > span > .timeline-company {
+  display: flex;
+  gap: var(--space-2);
+}
+
 .heatmap {
   margin: var(--space-4) 0 0;
 }
@@ -668,20 +650,24 @@
   gap: var(--space-4);
   overflow: hidden;
   mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
 }
 
 .marquee-row {
   display: flex;
   gap: var(--space-4);
   width: max-content;
+  will-change: transform;
 }
 
 .marquee-row.is-animated {
+  /* Same as master: cross the viewport without cloning cards. */
   animation: marquee 50s linear infinite;
 }
 
 .marquee-row.is-reverse {
-  animation-direction: reverse;
+  animation-duration: 65s;
+  animation-delay: -18s;
 }
 
 .testimonials-marquee:hover .marquee-row,
@@ -691,12 +677,27 @@
 
 .marquee-row.is-static {
   width: auto;
+  max-width: 100%;
+  flex-wrap: wrap;
   justify-content: center;
   padding-inline: var(--space-5);
 }
 
 @keyframes marquee {
-  to { transform: translateX(-50%); }
+  from { transform: translateX(100vw); }
+  to { transform: translateX(-100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-row.is-animated,
+  .marquee-row.is-reverse {
+    animation: none;
+  }
+
+  .testimonials-marquee {
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
 }
 
 .testimonial-card {

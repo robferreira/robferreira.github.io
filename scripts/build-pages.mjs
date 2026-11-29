@@ -10,7 +10,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { PAGES, NAV_PRIMARY, NAV_MORE, SITE } from '../js/rf/core/site.js';
+import { PAGES, NAV_PRIMARY, NAV_MORE_VISIBLE, SITE } from '../js/rf/core/site.js';
 import coreStrings from '../js/rf/i18n/core.js';
 import { icon } from '../js/rf/core/icons.js';
 import { ageOn } from '../js/rf/lib/dates.js';
@@ -58,8 +58,8 @@ function header(section) {
     const current = item.id === section ? ' aria-current="page"' : '';
     return `<li><a class="nav-link" href="${item.href}"${current} data-i18n="${item.key}">${esc(tr(item.key))}</a></li>`;
   }).join('\n          ');
-  const moreCurrent = NAV_MORE.some((m) => m.id === section);
-  const more = NAV_MORE.map((item) => {
+  const moreCurrent = NAV_MORE_VISIBLE.some((m) => m.id === section);
+  const more = NAV_MORE_VISIBLE.map((item) => {
     const current = item.id === section ? ' aria-current="page"' : '';
     return `<li><a href="${item.href}"${current}><strong data-i18n="${item.key}">${esc(tr(item.key))}</strong><span data-i18n="${item.descKey}">${esc(tr(item.descKey))}</span></a></li>`;
   }).join('\n              ');
@@ -73,6 +73,7 @@ function header(section) {
       </a>
       <nav id="site-nav" class="nav" aria-label="${esc(tr('nav.menu'))}">
         <ul class="nav-list">
+          <li><a class="icon-btn nav-home" href="/" aria-label="${esc(tr('nav.home'))}" data-i18n-attr="aria-label:nav.home;title:nav.home" title="${esc(tr('nav.home'))}"${section === 'home' ? ' aria-current="page"' : ''}>${icon('home')}<span class="sr-only" data-i18n="nav.home">${esc(tr('nav.home'))}</span></a></li>
           ${primary}
           <li class="nav-more">
             <button type="button" class="nav-link" aria-expanded="false" aria-controls="nav-more-menu"${moreCurrent ? ' data-current="true"' : ''}><span data-i18n="nav.more">${esc(tr('nav.more'))}</span>${icon('chevronDown')}</button>
@@ -83,7 +84,8 @@ function header(section) {
         </ul>
       </nav>
       <div class="header-actions">
-        <button type="button" class="search-trigger" data-action="palette" aria-label="${esc(tr('nav.searchAria'))}" data-i18n-attr="aria-label:nav.searchAria">${icon('search')}<span class="search-label" data-i18n="nav.search">${esc(tr('nav.search'))}</span><kbd data-kbd-mod>Ctrl</kbd><kbd>K</kbd></button>
+        <button type="button" class="icon-btn" data-action="palette" aria-label="${esc(tr('nav.searchAria'))}" data-i18n-attr="aria-label:nav.searchAria;title:nav.searchAria" title="${esc(tr('nav.searchAria'))}">${icon('search')}</button>
+        <button type="button" class="icon-btn" data-action="terminal" aria-label="${esc(tr('palette.openTerminal'))}" data-i18n-attr="aria-label:palette.openTerminal;title:palette.openTerminal" title="${esc(tr('palette.openTerminal'))}">${icon('terminal')}</button>
         <button type="button" class="icon-btn lang-btn" data-action="lang" aria-label="${esc(tr('nav.langToggle'))}" data-i18n-attr="aria-label:nav.langToggle;title:nav.langToggle" title="${esc(tr('nav.langToggle'))}"><span data-i18n="nav.langShort">${esc(tr('nav.langShort'))}</span></button>
         <button type="button" class="icon-btn" data-action="theme" aria-label="${esc(tr('nav.themeToggle'))}" data-i18n-attr="aria-label:nav.themeToggle;title:nav.themeToggle" title="${esc(tr('nav.themeToggle'))}" aria-pressed="false">${icon('sun', { className: 'icon-sun' })}${icon('moon', { className: 'icon-moon' })}</button>
         <button type="button" class="icon-btn nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="${esc(tr('nav.openMenu'))}">${icon('menu')}</button>
@@ -100,7 +102,6 @@ function footer() {
         <div class="stack-sm">
           <a class="brand" href="/"><img src="/images/logo-rf-72.png" width="36" height="36" alt=""><span class="brand-name">Robinson Ferreira</span></a>
           <p data-i18n="footer.tagline">${esc(tr('footer.tagline'))}</p>
-          <ul class="row footer-social">${socialLinks()}</ul>
         </div>
         <div>
           <h2 data-i18n="footer.explore">${esc(tr('footer.explore'))}</h2>
@@ -109,7 +110,6 @@ function footer() {
             ${link('/projects/', 'nav.projects')}
             ${link('/blog/', 'nav.blog')}
             ${link('/now/', 'nav.now')}
-            ${link('/setup/', 'nav.setup')}
             ${link('/resume/', 'nav.resume')}
           </ul>
         </div>

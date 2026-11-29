@@ -1,1 +1,64 @@
-/* Robinson AI chat UI (Fase 5). */
+.assistant-layout {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: minmax(14rem, 18rem) minmax(0, 1fr);
+  grid-template-areas:
+    "header header"
+    "controls chat"
+    "controls form";
+  align-items: start;
+}
+
+.assistant-header { grid-area: header; }
+.assistant-controls { grid-area: controls; display: grid; gap: var(--space-3); }
+.assistant-chat { grid-area: chat; display: grid; gap: var(--space-4); min-height: 18rem; }
+.assistant-form { grid-area: form; display: grid; gap: var(--space-3); }
+
+.assistant-controls fieldset {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  display: grid;
+  gap: var(--space-2);
+}
+
+.assistant-controls .row {
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.chat-bubble {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.chat-user {
+  border-color: color-mix(in srgb, var(--color-accent) 35%, transparent);
+}
+
+.chat-assistant {
+  background: var(--color-bg-subtle);
+}
+
+.chat-sources {
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.chat-sources ul {
+  margin: var(--space-2) 0 0;
+  padding-left: 1.1rem;
+}
+
+@media (max-width: 900px) {
+  .assistant-layout {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "controls"
+      "chat"
+      "form";
+  }
+}

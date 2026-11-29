@@ -11,7 +11,7 @@ function draw() {
   if (category) list = list.filter((p) => p.category === category);
   if (query.trim()) list = fuzzySearch(query, list, (p) => [p.name, pick(p.description), ...(p.technologies || [])]);
   render('#app', html`
-    <div class="labs-toolbar">
+    <div class="projects-filters">
       <input class="input" type="search" id="projects-search" value="${query}" placeholder="${t('common.search')}…" aria-label="${t('common.search')}">
       <div class="chip-list" role="group">${[{ id: '', label: t('common.all') }, ...data.categories.map((c) => ({ id: c.id, label: pick(c.label) }))].map((c) => html`<button type="button" class="chip ${category === (c.id || null) ? 'is-active' : ''}" data-cat="${c.id}">${c.label}</button>`)}</div>
     </div>

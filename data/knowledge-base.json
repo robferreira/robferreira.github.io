@@ -1,0 +1,1359 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-29",
+  "hash": "820519e6641c297a",
+  "count": 68,
+  "docs": [
+    {
+      "id": "profile-bio",
+      "type": "profile",
+      "source": "profile.json",
+      "title": {
+        "pt": "Biografia",
+        "en": "Biography"
+      },
+      "text": {
+        "pt": "Tenho {age} anos e atuo na área de tecnologia desde os 17. Atualmente, lidero iniciativas de Advanced Analytics e Inteligência Artificial na Cielo, com foco em IA generativa, desenvolvimento de componentes reutilizáveis, arquiteturas de referência, segurança e performance. Minha experiência com dados e Big Data, construída desde 2016, sustenta minha atuação em grandes projetos no setor financeiro.",
+        "en": "I'm {age} years old and have worked in technology since I was 17. I currently lead Advanced Analytics and Artificial Intelligence initiatives at Cielo, focusing on generative AI, reusable component development, reference architectures, security and performance. My experience with data and Big Data, built since 2016, supports my work on large projects in the financial sector."
+      },
+      "url": "/",
+      "tags": [
+        "profile",
+        "about"
+      ]
+    },
+    {
+      "id": "profile-about-0",
+      "type": "profile",
+      "source": "profile.json",
+      "title": {
+        "pt": "Sobre (1)",
+        "en": "About (1)"
+      },
+      "text": {
+        "pt": "Sou formado em Sistemas de Informação desde dezembro de 2015. Ao longo da minha carreira, sempre trabalhei próximo aos usuários, entendendo suas necessidades, solucionando problemas e transformando demandas em soluções práticas.",
+        "en": "I hold a degree in Information Systems, earned in December 2015. Throughout my career, I have always worked closely with users—understanding their needs, solving problems, and turning requirements into practical solutions."
+      },
+      "url": "/#about",
+      "tags": [
+        "profile",
+        "about"
+      ]
+    },
+    {
+      "id": "profile-about-1",
+      "type": "profile",
+      "source": "profile.json",
+      "title": {
+        "pt": "Sobre (2)",
+        "en": "About (2)"
+      },
+      "text": {
+        "pt": "Gosto de acompanhar as novidades do universo da tecnologia e estou sempre buscando novos conhecimentos para aplicá-los de forma efetiva nas áreas em que atuo. Tenho um perfil curioso e resolutivo: quando não sei algo, procuro aprender, compreender e encontrar a melhor solução. Sou especialmente apaixonado por desenvolvimento de software, dados e inteligência artificial.",
+        "en": "I enjoy keeping up with new developments in the technology world and am always seeking new knowledge to apply effectively in the areas where I work. I have a curious and resourceful mindset: when I don't know something, I look to learn, understand, and find the best solution. I am especially passionate about software development, data, and artificial intelligence."
+      },
+      "url": "/#about",
+      "tags": [
+        "profile",
+        "about"
+      ]
+    },
+    {
+      "id": "profile-about-2",
+      "type": "profile",
+      "source": "profile.json",
+      "title": {
+        "pt": "Sobre (3)",
+        "en": "About (3)"
+      },
+      "text": {
+        "pt": "Fora do ambiente profissional, sou pai do Enrico e apaixonado por música. Toco instrumentos de corda desde os 12 anos, principalmente violão, guitarra e ukulele. Também me interesso por investimentos, tema que estudo e pratico desde 2016, sempre com \"skin in the game\".",
+        "en": "Outside of work, I am Enrico's father and passionate about music. I have played string instruments since I was 12, mainly acoustic guitar, electric guitar, and ukulele. I am also interested in investments—a topic I have studied and practiced since 2016, always with \"skin in the game.\""
+      },
+      "url": "/#about",
+      "tags": [
+        "profile",
+        "about"
+      ]
+    },
+    {
+      "id": "profile-about-3",
+      "type": "profile",
+      "source": "profile.json",
+      "title": {
+        "pt": "Sobre (4)",
+        "en": "About (4)"
+      },
+      "text": {
+        "pt": "Os esportes também fazem parte da minha vida. Pratiquei patins street durante alguns anos, sempre gostei de jogar futebol e frequentar a academia e, atualmente, pratico muay thai.",
+        "en": "Sports are also part of my life. I practiced street inline skating for several years, have always enjoyed playing soccer and going to the gym, and currently practice Muay Thai."
+      },
+      "url": "/#about",
+      "tags": [
+        "profile",
+        "about"
+      ]
+    },
+    {
+      "id": "pillar-leadership",
+      "type": "profile",
+      "source": "profile.json",
+      "title": {
+        "pt": "Advanced Analytics & IA",
+        "en": "Advanced Analytics & AI Leadership"
+      },
+      "text": {
+        "pt": "Lidero a área de Advanced Analytics e IA, conduzindo experimentação, desenvolvimento e a adoção de soluções de inteligência artificial com impacto institucional.",
+        "en": "I lead the Advanced Analytics and AI area, driving experimentation, development and adoption of artificial intelligence solutions with institutional impact."
+      },
+      "url": "/#about",
+      "tags": [
+        "pillar",
+        "leadership"
+      ]
+    },
+    {
+      "id": "pillar-genai",
+      "type": "profile",
+      "source": "profile.json",
+      "title": {
+        "pt": "IA Generativa & Prototipagem",
+        "en": "Generative AI & Prototyping"
+      },
+      "text": {
+        "pt": "Desenvolvo PoCs, arquétipos e componentes reutilizáveis que servem de base para toda a organização, acelerando a inovação com IA generativa.",
+        "en": "I build PoCs, archetypes and reusable components that serve as a foundation for the entire organization, accelerating innovation with generative AI."
+      },
+      "url": "/#about",
+      "tags": [
+        "pillar",
+        "genai"
+      ]
+    },
+    {
+      "id": "pillar-architecture",
+      "type": "profile",
+      "source": "profile.json",
+      "title": {
+        "pt": "Arquitetura, Segurança & Performance",
+        "en": "Architecture, Security & Performance"
+      },
+      "text": {
+        "pt": "Defino arquiteturas de referência e melhores práticas, priorizando segurança, performance e escalabilidade nas soluções de analytics e IA.",
+        "en": "I define reference architectures and best practices, prioritizing security, performance and scalability in analytics and AI solutions."
+      },
+      "url": "/#about",
+      "tags": [
+        "pillar",
+        "architecture"
+      ]
+    },
+    {
+      "id": "career-cielo",
+      "type": "career",
+      "source": "career.json",
+      "title": {
+        "pt": "Cielo S.A. — carreira",
+        "en": "Cielo S.A. — career"
+      },
+      "text": {
+        "pt": "Cielo S.A.. Cargos: Gerente de Engenharia de Dados e IA; Consultor de Advanced Analytics e IA. Liderança da área de Advanced Analytics e IA, com foco em experimentação em IA generativa, desenvolvimento de componentes e arquétipos reutilizáveis, e definição de arquiteturas, boas práticas, segurança e performance.",
+        "en": "Cielo S.A.. Roles: Data and AI Engineering Manager; Advanced Analytics and AI Consultant. Leading the Advanced Analytics and AI area, focusing on generative AI experimentation, reusable components and archetypes, and defining architectures, best practices, security and performance."
+      },
+      "url": "/career/",
+      "tags": [
+        "career",
+        "cielo"
+      ]
+    },
+    {
+      "id": "career-safra",
+      "type": "career",
+      "source": "career.json",
+      "title": {
+        "pt": "Banco Safra — carreira",
+        "en": "Banco Safra — career"
+      },
+      "text": {
+        "pt": "Banco Safra. Cargos: Especialista de Sistemas II. Atuei na área core de Big Data, onde desenvolvi componentes e ferramentas que facilitavam e democratizavam o uso dos dados. Participei da implantação da plataforma de dados Cloudera, totalmente na cloud (AWS), e liderei tecnicamente um time que construiu uma plataforma DaaS para automatizar processos que o Cloudera não atendia nativamente.",
+        "en": "Banco Safra. Roles: Systems Specialist II. Worked in the core Big Data area, developing components and tools that facilitated and democratized data usage. Contributed to the implementation of the Cloudera data platform fully on AWS cloud, and technically led a team that built a DaaS platform to automate processes not natively covered by Cloudera."
+      },
+      "url": "/career/",
+      "tags": [
+        "career",
+        "safra"
+      ]
+    },
+    {
+      "id": "career-everis",
+      "type": "career",
+      "source": "career.json",
+      "title": {
+        "pt": "everis Brasil — carreira",
+        "en": "everis Brasil — career"
+      },
+      "text": {
+        "pt": "everis Brasil. Cargos: Desenvolvedor. Desenvolvimento na plataforma de Big Data do Santander, em engenharia de dados e arquitetura.",
+        "en": "everis Brasil. Roles: Developer. Development on Santander's Big Data platform, across data engineering and architecture."
+      },
+      "url": "/career/",
+      "tags": [
+        "career",
+        "everis"
+      ]
+    },
+    {
+      "id": "career-ibm",
+      "type": "career",
+      "source": "career.json",
+      "title": {
+        "pt": "IBM Brasil — carreira",
+        "en": "IBM Brasil — career"
+      },
+      "text": {
+        "pt": "IBM Brasil. Cargos: Especialista em Sistemas. Desenvolvimento na plataforma de Big Data na Produban Brasil (Grupo Santander), com collectors, ferramentas de automação e configuração para facilitar o uso da plataforma.",
+        "en": "IBM Brasil. Roles: Systems Specialist. Development on the Big Data platform at Produban Brasil (Santander Group), building collectors, automation tools and configurations to facilitate platform usability."
+      },
+      "url": "/career/",
+      "tags": [
+        "career",
+        "ibm"
+      ]
+    },
+    {
+      "id": "career-tecnoplast",
+      "type": "career",
+      "source": "career.json",
+      "title": {
+        "pt": "Tecnoplast Indústria e Comércio Ltda — carreira",
+        "en": "Tecnoplast Indústria e Comércio Ltda — career"
+      },
+      "text": {
+        "pt": "Tecnoplast Indústria e Comércio Ltda. Cargos: Analista de Suporte Técnico. Suporte ao usuário, manutenção de servidores, bancos Oracle e SQL Server, rede e computadores, suporte ao ERP (LOGIX - TOTVS), criação e manutenção do site e sistemas de Intranet.",
+        "en": "Tecnoplast Indústria e Comércio Ltda. Roles: Technical Support Analyst. User support, server maintenance, Oracle and SQL Server databases, network and computer maintenance, ERP support (LOGIX - TOTVS), website and Intranet systems creation and maintenance."
+      },
+      "url": "/career/",
+      "tags": [
+        "career",
+        "tecnoplast"
+      ]
+    },
+    {
+      "id": "skill-generative-ai",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "IA Generativa",
+        "en": "Generative AI"
+      },
+      "text": {
+        "pt": "Competência: IA Generativa. Evidências públicas: career:cielo.",
+        "en": "Skill: Generative AI. Public evidence: career:cielo."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "ai"
+      ]
+    },
+    {
+      "id": "skill-advanced-analytics",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Advanced Analytics",
+        "en": "Advanced Analytics"
+      },
+      "text": {
+        "pt": "Competência: Advanced Analytics. Evidências públicas: career:cielo.",
+        "en": "Skill: Advanced Analytics. Public evidence: career:cielo."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "ai"
+      ]
+    },
+    {
+      "id": "skill-ai-agents",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Agentes de IA / Multi-agentes",
+        "en": "AI Agents / Multi-agent systems"
+      },
+      "text": {
+        "pt": "Competência: Agentes de IA / Multi-agentes. Evidências públicas: project:dreamteam.",
+        "en": "Skill: AI Agents / Multi-agent systems. Public evidence: project:dreamteam."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "ai"
+      ]
+    },
+    {
+      "id": "skill-langgraph",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "LangGraph",
+        "en": "LangGraph"
+      },
+      "text": {
+        "pt": "Competência: LangGraph. Evidências públicas: project:dreamteam.",
+        "en": "Skill: LangGraph. Public evidence: project:dreamteam."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "ai"
+      ]
+    },
+    {
+      "id": "skill-pgvector",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "pgvector",
+        "en": "pgvector"
+      },
+      "text": {
+        "pt": "Competência: pgvector. Evidências públicas: project:dreamteam.",
+        "en": "Skill: pgvector. Public evidence: project:dreamteam."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "ai"
+      ]
+    },
+    {
+      "id": "skill-reusable-components",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Componentes e arquétipos reutilizáveis",
+        "en": "Reusable components and archetypes"
+      },
+      "text": {
+        "pt": "Competência: Componentes e arquétipos reutilizáveis. Evidências públicas: career:cielo, career:safra.",
+        "en": "Skill: Reusable components and archetypes. Public evidence: career:cielo, career:safra."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "architecture"
+      ]
+    },
+    {
+      "id": "skill-reference-architecture",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Arquiteturas de referência",
+        "en": "Reference architectures"
+      },
+      "text": {
+        "pt": "Competência: Arquiteturas de referência. Evidências públicas: career:cielo, career:everis.",
+        "en": "Skill: Reference architectures. Public evidence: career:cielo, career:everis."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "architecture"
+      ]
+    },
+    {
+      "id": "skill-security-performance",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Segurança e performance",
+        "en": "Security and performance"
+      },
+      "text": {
+        "pt": "Competência: Segurança e performance. Evidências públicas: career:cielo.",
+        "en": "Skill: Security and performance. Public evidence: career:cielo."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "architecture"
+      ]
+    },
+    {
+      "id": "skill-big-data",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Big Data",
+        "en": "Big Data"
+      },
+      "text": {
+        "pt": "Competência: Big Data. Evidências públicas: career:ibm, career:everis, career:safra, article:https://medium.com/p/25ed21d940ca.",
+        "en": "Skill: Big Data. Public evidence: career:ibm, career:everis, career:safra, article:https://medium.com/p/25ed21d940ca."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "data"
+      ]
+    },
+    {
+      "id": "skill-data-ingestion",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Ingestão e plataformas de dados",
+        "en": "Data ingestion and data platforms"
+      },
+      "text": {
+        "pt": "Competência: Ingestão e plataformas de dados. Evidências públicas: career:everis, career:safra.",
+        "en": "Skill: Data ingestion and data platforms. Public evidence: career:everis, career:safra."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "data"
+      ]
+    },
+    {
+      "id": "skill-cloudera",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Cloudera",
+        "en": "Cloudera"
+      },
+      "text": {
+        "pt": "Competência: Cloudera. Evidências públicas: career:safra.",
+        "en": "Skill: Cloudera. Public evidence: career:safra."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "data"
+      ]
+    },
+    {
+      "id": "skill-fast-data",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Fast Data / Streaming",
+        "en": "Fast Data / Streaming"
+      },
+      "text": {
+        "pt": "Competência: Fast Data / Streaming. Evidências públicas: project:fast-nifi, article:https://medium.com/p/25ed21d940ca.",
+        "en": "Skill: Fast Data / Streaming. Public evidence: project:fast-nifi, article:https://medium.com/p/25ed21d940ca."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "data"
+      ]
+    },
+    {
+      "id": "skill-apache-nifi",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Apache NiFi",
+        "en": "Apache NiFi"
+      },
+      "text": {
+        "pt": "Competência: Apache NiFi. Evidências públicas: project:fast-nifi, article:https://medium.com/p/25ed21d940ca.",
+        "en": "Skill: Apache NiFi. Public evidence: project:fast-nifi, article:https://medium.com/p/25ed21d940ca."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "data"
+      ]
+    },
+    {
+      "id": "skill-apache-kafka",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Apache Kafka",
+        "en": "Apache Kafka"
+      },
+      "text": {
+        "pt": "Competência: Apache Kafka. Evidências públicas: project:fast-nifi.",
+        "en": "Skill: Apache Kafka. Public evidence: project:fast-nifi."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "data"
+      ]
+    },
+    {
+      "id": "skill-elasticsearch",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Elasticsearch / Kibana",
+        "en": "Elasticsearch / Kibana"
+      },
+      "text": {
+        "pt": "Competência: Elasticsearch / Kibana. Evidências públicas: project:fast-nifi.",
+        "en": "Skill: Elasticsearch / Kibana. Public evidence: project:fast-nifi."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "data"
+      ]
+    },
+    {
+      "id": "skill-postgresql",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "PostgreSQL",
+        "en": "PostgreSQL"
+      },
+      "text": {
+        "pt": "Competência: PostgreSQL. Evidências públicas: project:dreamteam.",
+        "en": "Skill: PostgreSQL. Public evidence: project:dreamteam."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "data"
+      ]
+    },
+    {
+      "id": "skill-oracle-sqlserver",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Oracle / SQL Server",
+        "en": "Oracle / SQL Server"
+      },
+      "text": {
+        "pt": "Competência: Oracle / SQL Server. Evidências públicas: career:tecnoplast.",
+        "en": "Skill: Oracle / SQL Server. Public evidence: career:tecnoplast."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "data"
+      ]
+    },
+    {
+      "id": "skill-python",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Python",
+        "en": "Python"
+      },
+      "text": {
+        "pt": "Competência: Python. Evidências públicas: project:dreamteam.",
+        "en": "Skill: Python. Public evidence: project:dreamteam."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "development"
+      ]
+    },
+    {
+      "id": "skill-fastapi",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "FastAPI",
+        "en": "FastAPI"
+      },
+      "text": {
+        "pt": "Competência: FastAPI. Evidências públicas: project:dreamteam.",
+        "en": "Skill: FastAPI. Public evidence: project:dreamteam."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "development"
+      ]
+    },
+    {
+      "id": "skill-javascript",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "JavaScript / HTML / CSS",
+        "en": "JavaScript / HTML / CSS"
+      },
+      "text": {
+        "pt": "Competência: JavaScript / HTML / CSS. Evidências públicas: project:robferreira-github-io, career:tecnoplast.",
+        "en": "Skill: JavaScript / HTML / CSS. Public evidence: project:robferreira-github-io, career:tecnoplast."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "development"
+      ]
+    },
+    {
+      "id": "skill-shell",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Shell Script",
+        "en": "Shell Script"
+      },
+      "text": {
+        "pt": "Competência: Shell Script. Evidências públicas: project:umbrel-scripts, project:fast-nifi.",
+        "en": "Skill: Shell Script. Public evidence: project:umbrel-scripts, project:fast-nifi."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "development"
+      ]
+    },
+    {
+      "id": "skill-automation",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Automação de processos e tarefas",
+        "en": "Process and task automation"
+      },
+      "text": {
+        "pt": "Competência: Automação de processos e tarefas. Evidências públicas: career:ibm, career:everis, career:safra, project:umbrel-scripts.",
+        "en": "Skill: Process and task automation. Public evidence: career:ibm, career:everis, career:safra, project:umbrel-scripts."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "development"
+      ]
+    },
+    {
+      "id": "skill-aws",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "AWS",
+        "en": "AWS"
+      },
+      "text": {
+        "pt": "Competência: AWS. Evidências públicas: career:safra.",
+        "en": "Skill: AWS. Public evidence: career:safra."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "skill-docker",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Docker / Docker Compose",
+        "en": "Docker / Docker Compose"
+      },
+      "text": {
+        "pt": "Competência: Docker / Docker Compose. Evidências públicas: project:fast-nifi, project:dreamteam.",
+        "en": "Skill: Docker / Docker Compose. Public evidence: project:fast-nifi, project:dreamteam."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "skill-github-actions",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "GitHub Actions / GitHub Pages",
+        "en": "GitHub Actions / GitHub Pages"
+      },
+      "text": {
+        "pt": "Competência: GitHub Actions / GitHub Pages. Evidências públicas: project:robferreira-github-io.",
+        "en": "Skill: GitHub Actions / GitHub Pages. Public evidence: project:robferreira-github-io."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "skill-homelab",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Homelab (UmbrelOS)",
+        "en": "Homelab (UmbrelOS)"
+      },
+      "text": {
+        "pt": "Competência: Homelab (UmbrelOS). Evidências públicas: project:umbrel-scripts.",
+        "en": "Skill: Homelab (UmbrelOS). Public evidence: project:umbrel-scripts."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "skill-servers-networks",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Servidores e redes",
+        "en": "Servers and networks"
+      },
+      "text": {
+        "pt": "Competência: Servidores e redes. Evidências públicas: career:tecnoplast.",
+        "en": "Skill: Servers and networks. Public evidence: career:tecnoplast."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "skill-erp-totvs",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "ERP LOGIX (TOTVS)",
+        "en": "ERP LOGIX (TOTVS)"
+      },
+      "text": {
+        "pt": "Competência: ERP LOGIX (TOTVS). Evidências públicas: career:tecnoplast.",
+        "en": "Skill: ERP LOGIX (TOTVS). Public evidence: career:tecnoplast."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "skill-technical-leadership",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Liderança técnica",
+        "en": "Technical leadership"
+      },
+      "text": {
+        "pt": "Competência: Liderança técnica. Evidências públicas: career:safra, career:cielo.",
+        "en": "Skill: Technical leadership. Public evidence: career:safra, career:cielo."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "leadership"
+      ]
+    },
+    {
+      "id": "skill-user-focus",
+      "type": "skill",
+      "source": "skills.json",
+      "title": {
+        "pt": "Foco no usuário",
+        "en": "User focus"
+      },
+      "text": {
+        "pt": "Competência: Foco no usuário. Evidências públicas: career:tecnoplast, career:safra.",
+        "en": "Skill: User focus. Public evidence: career:tecnoplast, career:safra."
+      },
+      "url": "/career/",
+      "tags": [
+        "skill",
+        "leadership"
+      ]
+    },
+    {
+      "id": "project-robferreira-github-io",
+      "type": "project",
+      "source": "projects.json",
+      "title": {
+        "pt": "RF Ecosystem",
+        "en": "RF Ecosystem"
+      },
+      "text": {
+        "pt": "RF Ecosystem. Este site: portfólio e ecossistema de ferramentas client-side hospedado no GitHub Pages, com dados atualizados por GitHub Actions, RF Labs e o assistente Robinson AI executado no navegador. Tecnologias: JavaScript, HTML, CSS, GitHub Actions, GitHub Pages, Transformers.js, WebLLM. Arquitetura estática orientada a dados com JSON versionado. Processamento local no navegador para preservar a privacidade das entradas.",
+        "en": "RF Ecosystem. This website: a portfolio and client-side tools ecosystem hosted on GitHub Pages, with data refreshed by GitHub Actions, RF Labs and the Robinson AI assistant running in the browser. Technologies: JavaScript, HTML, CSS, GitHub Actions, GitHub Pages, Transformers.js, WebLLM. Data-driven static architecture with versioned JSON. In-browser processing to keep user input private."
+      },
+      "url": "/projects/rf-ecosystem/",
+      "tags": [
+        "project",
+        "web",
+        "javascript",
+        "html",
+        "css",
+        "github actions",
+        "github pages",
+        "transformers.js",
+        "webllm"
+      ]
+    },
+    {
+      "id": "project-dreamteam",
+      "type": "project",
+      "source": "projects.json",
+      "title": {
+        "pt": "DreamTeam",
+        "en": "DreamTeam"
+      },
+      "text": {
+        "pt": "DreamTeam. Plataforma multi-agentes em Python que recebe uma demanda em linguagem natural e executa um time de agentes de IA (requisitos, arquiteto, planner, frontend, backend, QA, reviewer) em sequência via LangGraph, gerando código, documentação e testes E2E, com seleção de modelo em runtime. Tecnologias: Python, FastAPI, LangGraph, Pydantic, PostgreSQL, pgvector, Redis, Docker. ",
+        "en": "DreamTeam. Python multi-agent platform that takes a natural-language request and runs a team of AI agents (requirements, architect, planner, frontend, backend, QA, reviewer) in sequence via LangGraph, generating code, documentation and E2E tests, with runtime model selection. Technologies: Python, FastAPI, LangGraph, Pydantic, PostgreSQL, pgvector, Redis, Docker. "
+      },
+      "url": "/projects/dreamteam/",
+      "tags": [
+        "project",
+        "ai",
+        "python",
+        "fastapi",
+        "langgraph",
+        "pydantic",
+        "postgresql",
+        "pgvector",
+        "redis",
+        "docker"
+      ]
+    },
+    {
+      "id": "project-umbrel-scripts",
+      "type": "project",
+      "source": "projects.json",
+      "title": {
+        "pt": "umbrel-scripts",
+        "en": "umbrel-scripts"
+      },
+      "text": {
+        "pt": "umbrel-scripts. Coleção de scripts para automação, manutenção, configuração e integração de serviços no meu homelab com UmbrelOS, como o compartilhamento de uma mesma pasta de mídia entre File Browser e Jellyfin. Tecnologias: Shell, UmbrelOS, Jellyfin, File Browser, systemd. ",
+        "en": "umbrel-scripts. Collection of scripts for automation, maintenance, configuration and service integration in my UmbrelOS homelab, such as sharing the same media folder between File Browser and Jellyfin. Technologies: Shell, UmbrelOS, Jellyfin, File Browser, systemd. "
+      },
+      "url": "/projects/umbrel-scripts/",
+      "tags": [
+        "project",
+        "homelab",
+        "shell",
+        "umbrelos",
+        "jellyfin",
+        "file browser",
+        "systemd"
+      ]
+    },
+    {
+      "id": "project-dev-watch-json",
+      "type": "project",
+      "source": "projects.json",
+      "title": {
+        "pt": "DevWatch JSON",
+        "en": "DevWatch JSON"
+      },
+      "text": {
+        "pt": "DevWatch JSON. Watch face / app watchOS que exibe um status.json no Apple Watch (data, passos, temperatura e bateria), com temas claro/escuro, complicação Modular e prévia web para desenvolvimento no Windows. Tecnologias: Swift, SwiftUI, watchOS, HealthKit, WeatherKit, WidgetKit. ",
+        "en": "DevWatch JSON. watchOS app/watch face that renders a status.json on Apple Watch (date, steps, temperature and battery), with light/dark themes, a Modular complication and a web preview for Windows-based development. Technologies: Swift, SwiftUI, watchOS, HealthKit, WeatherKit, WidgetKit. "
+      },
+      "url": "/projects/dev-watch-json/",
+      "tags": [
+        "project",
+        "web",
+        "swift",
+        "swiftui",
+        "watchos",
+        "healthkit",
+        "weatherkit",
+        "widgetkit"
+      ]
+    },
+    {
+      "id": "project-fast-nifi",
+      "type": "project",
+      "source": "projects.json",
+      "title": {
+        "pt": "FAST-NIFI",
+        "en": "FAST-NIFI"
+      },
+      "text": {
+        "pt": "FAST-NIFI. Projeto de estudo de arquitetura fast data: um mini-cluster em Docker Compose com NiFi, Kafka, Schema Registry, Elasticsearch e Kibana, e um template de fluxo NiFi que recebe HTTP, publica no Kafka e indexa no Elasticsearch. Tecnologias: Apache NiFi, Apache Kafka, Elasticsearch, Kibana, Zookeeper, Docker Compose. ",
+        "en": "FAST-NIFI. Fast data architecture study: a Docker Compose mini-cluster with NiFi, Kafka, Schema Registry, Elasticsearch and Kibana, plus a NiFi flow template that receives HTTP, publishes to Kafka and indexes into Elasticsearch. Technologies: Apache NiFi, Apache Kafka, Elasticsearch, Kibana, Zookeeper, Docker Compose. "
+      },
+      "url": "/projects/fast-nifi/",
+      "tags": [
+        "project",
+        "data",
+        "apache nifi",
+        "apache kafka",
+        "elasticsearch",
+        "kibana",
+        "zookeeper",
+        "docker compose"
+      ]
+    },
+    {
+      "id": "tool-json-formatter",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "JSON Formatter",
+        "en": "JSON Formatter"
+      },
+      "text": {
+        "pt": "Formate, minifique e valide JSON com destaque de sintaxe e localização de erros.",
+        "en": "Format, minify and validate JSON with syntax highlighting and error location."
+      },
+      "url": "/labs/tools/json-formatter/",
+      "tags": [
+        "tool",
+        "developer",
+        "data",
+        "json",
+        "format",
+        "minify",
+        "validate",
+        "pretty"
+      ]
+    },
+    {
+      "id": "tool-jwt-decoder",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "JWT Decoder",
+        "en": "JWT Decoder"
+      },
+      "text": {
+        "pt": "Decodifique header e payload de tokens JWT localmente e veja datas de expiração.",
+        "en": "Decode JWT header and payload locally and inspect expiration dates."
+      },
+      "url": "/labs/tools/jwt-decoder/",
+      "tags": [
+        "tool",
+        "developer",
+        "jwt",
+        "token",
+        "decode",
+        "oauth",
+        "exp"
+      ]
+    },
+    {
+      "id": "tool-base64",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "Base64 Encoder/Decoder",
+        "en": "Base64 Encoder/Decoder"
+      },
+      "text": {
+        "pt": "Codifique e decodifique Base64 e Base64URL com suporte completo a UTF-8.",
+        "en": "Encode and decode Base64 and Base64URL with full UTF-8 support."
+      },
+      "url": "/labs/tools/base64/",
+      "tags": [
+        "tool",
+        "developer",
+        "base64",
+        "encode",
+        "decode",
+        "utf-8",
+        "base64url"
+      ]
+    },
+    {
+      "id": "tool-regex-tester",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "Regex Tester",
+        "en": "Regex Tester"
+      },
+      "text": {
+        "pt": "Teste expressões regulares com destaque de correspondências e grupos, executadas em um worker isolado.",
+        "en": "Test regular expressions with match and group highlighting, executed in an isolated worker."
+      },
+      "url": "/labs/tools/regex-tester/",
+      "tags": [
+        "tool",
+        "developer",
+        "regex",
+        "regexp",
+        "regular expression",
+        "match",
+        "groups"
+      ]
+    },
+    {
+      "id": "tool-cron-builder",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "Cron Expression Builder",
+        "en": "Cron Expression Builder"
+      },
+      "text": {
+        "pt": "Monte expressões cron de 5 campos, leia em linguagem natural e veja as próximas execuções por timezone, inclusive no modo GitHub Actions.",
+        "en": "Build 5-field cron expressions, read them in plain language and preview next runs per timezone, including a GitHub Actions mode."
+      },
+      "url": "/labs/tools/cron-builder/",
+      "tags": [
+        "tool",
+        "developer",
+        "data",
+        "cron",
+        "schedule",
+        "crontab",
+        "github actions",
+        "timezone"
+      ]
+    },
+    {
+      "id": "tool-diff-viewer",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "Diff Viewer",
+        "en": "Diff Viewer"
+      },
+      "text": {
+        "pt": "Compare textos, código e JSON lado a lado com destaque de alterações.",
+        "en": "Compare text, code and JSON side by side with highlighted changes."
+      },
+      "url": "/labs/tools/diff-viewer/",
+      "tags": [
+        "tool",
+        "developer",
+        "diff",
+        "compare",
+        "text",
+        "json",
+        "changes"
+      ]
+    },
+    {
+      "id": "tool-hash-generator",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "Hash Generator",
+        "en": "Hash Generator"
+      },
+      "text": {
+        "pt": "Calcule SHA-256, SHA-384 e SHA-512 de textos e arquivos via Web Crypto API.",
+        "en": "Compute SHA-256, SHA-384 and SHA-512 of text and files via the Web Crypto API."
+      },
+      "url": "/labs/tools/hash-generator/",
+      "tags": [
+        "tool",
+        "developer",
+        "hash",
+        "sha256",
+        "sha512",
+        "checksum",
+        "web crypto"
+      ]
+    },
+    {
+      "id": "tool-timestamp-converter",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "Timestamp Converter",
+        "en": "Timestamp Converter"
+      },
+      "text": {
+        "pt": "Converta entre Unix timestamp (s/ms), ISO 8601, UTC e horário local.",
+        "en": "Convert between Unix timestamps (s/ms), ISO 8601, UTC and local time."
+      },
+      "url": "/labs/tools/timestamp-converter/",
+      "tags": [
+        "tool",
+        "developer",
+        "data",
+        "timestamp",
+        "unix",
+        "epoch",
+        "iso 8601",
+        "utc",
+        "date"
+      ]
+    },
+    {
+      "id": "tool-url-encoder",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "URL Encoder/Decoder",
+        "en": "URL Encoder/Decoder"
+      },
+      "text": {
+        "pt": "Codifique e decodifique URLs e analise componentes e query parameters.",
+        "en": "Encode and decode URLs and inspect components and query parameters."
+      },
+      "url": "/labs/tools/url-encoder/",
+      "tags": [
+        "tool",
+        "developer",
+        "url",
+        "encode",
+        "decode",
+        "query string",
+        "percent encoding"
+      ]
+    },
+    {
+      "id": "tool-mermaid-editor",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "Mermaid Editor",
+        "en": "Mermaid Editor"
+      },
+      "text": {
+        "pt": "Edite diagramas Mermaid com preview em tempo real, exemplos e exportação SVG.",
+        "en": "Edit Mermaid diagrams with live preview, examples and SVG export."
+      },
+      "url": "/labs/tools/mermaid-editor/",
+      "tags": [
+        "tool",
+        "architecture",
+        "developer",
+        "mermaid",
+        "diagram",
+        "flowchart",
+        "sequence",
+        "svg"
+      ]
+    },
+    {
+      "id": "tool-llm-cost-calculator",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "LLM Cost Calculator",
+        "en": "LLM Cost Calculator"
+      },
+      "text": {
+        "pt": "Estime custos de LLMs por requisição, dia, mês e ano, em USD e BRL, e compare modelos.",
+        "en": "Estimate LLM costs per request, day, month and year, in USD and BRL, and compare models."
+      },
+      "url": "/labs/ai/llm-cost-calculator/",
+      "tags": [
+        "tool",
+        "ai",
+        "llm",
+        "cost",
+        "pricing",
+        "tokens",
+        "openai",
+        "anthropic",
+        "gemini"
+      ]
+    },
+    {
+      "id": "tool-token-counter",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "Token Counter",
+        "en": "Token Counter"
+      },
+      "text": {
+        "pt": "Conte tokens com tokenizadores BPE no navegador e estime o custo do texto.",
+        "en": "Count tokens with in-browser BPE tokenizers and estimate text cost."
+      },
+      "url": "/labs/ai/token-counter/",
+      "tags": [
+        "tool",
+        "ai",
+        "tokens",
+        "tokenizer",
+        "tiktoken",
+        "o200k",
+        "cl100k"
+      ]
+    },
+    {
+      "id": "tool-prompt-builder",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "Prompt Builder",
+        "en": "Prompt Builder"
+      },
+      "text": {
+        "pt": "Construa prompts estruturados com templates e exporte em Markdown ou JSON.",
+        "en": "Build structured prompts with templates and export to Markdown or JSON."
+      },
+      "url": "/labs/ai/prompt-builder/",
+      "tags": [
+        "tool",
+        "ai",
+        "productivity",
+        "prompt",
+        "engineering",
+        "template",
+        "markdown",
+        "llm"
+      ]
+    },
+    {
+      "id": "tool-rag-simulator",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "RAG Simulator",
+        "en": "RAG Simulator"
+      },
+      "text": {
+        "pt": "Visualize cada etapa de um pipeline RAG: chunking, embeddings, busca, contexto e prompt.",
+        "en": "Visualize each step of a RAG pipeline: chunking, embeddings, retrieval, context and prompt."
+      },
+      "url": "/labs/ai/rag-simulator/",
+      "tags": [
+        "tool",
+        "ai",
+        "data",
+        "rag",
+        "retrieval",
+        "chunking",
+        "embeddings",
+        "vector search"
+      ]
+    },
+    {
+      "id": "tool-agent-simulator",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "Agent Simulator",
+        "en": "Agent Simulator"
+      },
+      "text": {
+        "pt": "Demonstração visual do ciclo de um agente: planejamento, ferramentas, observação e resultado.",
+        "en": "Visual demonstration of an agent loop: planning, tools, observation and result."
+      },
+      "url": "/labs/ai/agent-simulator/",
+      "tags": [
+        "tool",
+        "ai",
+        "experiments",
+        "agent",
+        "tools",
+        "react",
+        "planning",
+        "llm"
+      ]
+    },
+    {
+      "id": "tool-embedding-visualizer",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "Embedding Visualizer",
+        "en": "Embedding Visualizer"
+      },
+      "text": {
+        "pt": "Gere embeddings multilíngues no navegador e visualize similaridade, clusters e projeção 2D.",
+        "en": "Generate multilingual embeddings in the browser and visualize similarity, clusters and 2D projection."
+      },
+      "url": "/labs/ai/embedding-visualizer/",
+      "tags": [
+        "tool",
+        "ai",
+        "data",
+        "embeddings",
+        "pca",
+        "cosine similarity",
+        "transformers.js",
+        "semantic"
+      ]
+    },
+    {
+      "id": "tool-contact-card",
+      "type": "tool",
+      "source": "tools.json",
+      "title": {
+        "pt": "Cartão digital & QR Code",
+        "en": "Digital card & QR Code"
+      },
+      "text": {
+        "pt": "Baixe meu cartão de contato (vCard) e gere QR Codes para compartilhar o portfólio.",
+        "en": "Download my contact card (vCard) and generate QR Codes to share the portfolio."
+      },
+      "url": "/labs/tools/contact-card/",
+      "tags": [
+        "tool",
+        "productivity",
+        "vcard",
+        "qr code",
+        "contact",
+        "share"
+      ]
+    },
+    {
+      "id": "article-https://medium.com/p/e7cc6582c254",
+      "type": "article",
+      "source": "medium-posts.json",
+      "title": {
+        "pt": "Transforme seu Homelab em uma Central de Mídia com UmbrelOS, Jellyfin e File Browser",
+        "en": "Transforme seu Homelab em uma Central de Mídia com UmbrelOS, Jellyfin e File Browser"
+      },
+      "text": {
+        "pt": "No artigo Dê uma Nova Vida ao Seu PC Antigo com UmbrelOS , vimos como transformar um computador antigo em um servidor homelab. Agora, vamos aproveitar os…",
+        "en": "No artigo Dê uma Nova Vida ao Seu PC Antigo com UmbrelOS , vimos como transformar um computador antigo em um servidor homelab. Agora, vamos aproveitar os…"
+      },
+      "url": "https://medium.com/@robinson_ferreira/transforme-seu-homelab-em-uma-central-de-m%C3%ADdia-com-umbrelos-jellyfin-e-file-browser-e7cc6582c254?source=rss-8b49f9f92571------2",
+      "tags": [
+        "article",
+        "medium"
+      ]
+    },
+    {
+      "id": "article-https://medium.com/p/c3bc729f427f",
+      "type": "article",
+      "source": "medium-posts.json",
+      "title": {
+        "pt": "Dê uma Nova Vida ao seu PC Antigo com UmbrelOS",
+        "en": "Dê uma Nova Vida ao seu PC Antigo com UmbrelOS"
+      },
+      "text": {
+        "pt": "Uma das coisas mais legais que se pode fazer com um computador antigo que talvez você não veja mais utilidade, é transformá-lo em um self-hosting. Self-hosting…",
+        "en": "Uma das coisas mais legais que se pode fazer com um computador antigo que talvez você não veja mais utilidade, é transformá-lo em um self-hosting. Self-hosting…"
+      },
+      "url": "https://medium.com/@robinson_ferreira/d%C3%AA-uma-nova-vida-ao-seu-pc-antigo-com-umbrelos-c3bc729f427f?source=rss-8b49f9f92571------2",
+      "tags": [
+        "article",
+        "medium"
+      ]
+    },
+    {
+      "id": "article-https://medium.com/p/25ed21d940ca",
+      "type": "article",
+      "source": "medium-posts.json",
+      "title": {
+        "pt": "Introdução ao apache nifi montando fluxo fast data",
+        "en": "Introdução ao apache nifi montando fluxo fast data"
+      },
+      "text": {
+        "pt": "Bom o objetivo deste texto, é dar uma introdução ao NiFi e mostrar na pratica como podemos usa-lo “substituindo” algumas ferramentas de stream utilizadas em…",
+        "en": "Bom o objetivo deste texto, é dar uma introdução ao NiFi e mostrar na pratica como podemos usa-lo “substituindo” algumas ferramentas de stream utilizadas em…"
+      },
+      "url": "https://medium.com/introdu%C3%A7%C3%A3o-ao-apache-nifi-montando-fluxo-fast-data/%C3%A9-dar-uma-introdu%C3%A7%C3%A3o-ao-nifi-e-mostrar-na-pratica-como-podemos-usa-lo-25ed21d940ca?source=rss-8b49f9f92571------2",
+      "tags": [
+        "article",
+        "medium"
+      ]
+    }
+  ]
+}

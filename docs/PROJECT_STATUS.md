@@ -4,7 +4,7 @@
 
 - **Branch de trabalho:** `feat/modern` (criada a partir de `feat/new_version` @ `043231b`)
 - **Publicação:** nenhum push/merge/deploy realizado; aguarda autorização.
-- **Última atualização:** 28/11/2026
+- **Última atualização:** 29/11/2026
 
 ## Fase 0 — Diagnóstico e fundação
 - [x] Análise do repositório e documentação (`ARCHITECTURE.md`, `IMPLEMENTATION_PLAN.md`, `ROADMAP.md`)
@@ -12,7 +12,7 @@
 - [x] Núcleo JS: i18n, tema, DOM seguro (`html`/`escapeHtml`), store, data loader, shell (header/footer/atalhos), ícones, toast/clipboard
 - [x] Dados iniciais: `profile`, `career`, `skills`, `projects`, `now`, `setup`, `tools`, `testimonials`, `llm-prices`, `github-*`
 - [x] Gerador de páginas (`scripts/build-pages.mjs`) + sitemap + CSP + OG/Twitter/JSON-LD
-- [x] Testes unitários (`npm test` — 21 passando): dates, json, fuzzy, validation, terminal
+- [x] Testes unitários (`npm test`)
 
 ## Fase 1 — Modernização do portfólio (em andamento)
 - [x] Home Bento Grid (Hero, Career Overview, Featured Projects, GitHub Activity, Articles, Now, Labs, Explore)
@@ -29,41 +29,61 @@
 - [x] RF Labs (`/labs/`) com busca, filtros, favoritos e recentes
 - [x] Projetos (`/projects/` + `/projects/<slug>/`)
 - [x] Now / Setup / Resume / Changelog / Status (estruturas; setup sem itens inventados)
-- [ ] Architecture Explorer (stub)
-- [ ] Knowledge Graph (stub)
+- [x] Architecture Explorer (Mermaid sob demanda)
+- [x] Knowledge Graph (Cytoscape sob demanda)
 
-## Fase 3 — Developer Tools (iniciada)
-- [x] JSON Formatter (formatar, minificar, validar, highlight, copiar, download)
-- [ ] JWT, Base64, Regex, Cron, Diff, UUID, Hash, Timestamp, URL, Mermaid
+## Fase 3 — Developer Tools
+- [x] JSON Formatter
+- [x] JWT Decoder (decode only, aviso explícito)
+- [x] Base64 Encoder/Decoder (+ URL-safe)
+- [x] Regex Tester (Web Worker + limite de matches)
+- [x] Cron Expression Builder (UTC + notas GitHub Actions)
+- [x] Diff Viewer (Myers line diff + modo JSON)
+- [x] UUID Generator (v4 / v7)
+- [x] Hash Generator (SHA-256/384/512, texto e arquivo)
+- [x] Timestamp Converter
+- [x] URL Encoder/Decoder + analyze
+- [x] Mermaid Editor (CDN sob demanda)
+- [x] Contact Card / QR (vCard + qrcode-generator)
 
 ## Fase 4 — AI Playground
-- [ ] Pendente (`llm-prices.json` já versionado)
+- [x] LLM Cost Calculator (`llm-prices.json` com fonte/data)
+- [x] Token Counter (gpt-tokenizer CDN + heurística fallback)
+- [x] Prompt Builder
+- [x] RAG Simulator (simulação rotulada, embeddings toy)
+- [x] Agent Simulator (ciclo simulado)
+- [x] Model Parameters Playground (softmax / top-k / top-p)
+- [x] Embedding Visualizer (toy local + Transformers.js com consentimento)
 
 ## Fase 5 — Robinson AI
-- [ ] Stub em `/assistant/`
+- [x] Knowledge base (`scripts/build-knowledge.mjs` → `data/knowledge-base.json`)
+- [x] Nível 1: BM25 lexical + fontes
+- [x] Nível 2: Transformers.js + IndexedDB (consentimento)
+- [x] Nível 3: WebLLM grounded (WebGPU + consentimento)
+- [x] Markdown seguro nas respostas
 
 ## Fase 6 — Consolidação
-- [ ] Pendente
+- [x] Workflow `update-data.yml` (Medium + GitHub + knowledge + pages)
+- [ ] Heatmap / Lighthouse / a11y / remoção de legado
+- [ ] Push / deploy (após autorização)
 
 ## Decisões arquiteturais
 - Sem framework; ES Modules nativos; páginas HTML geradas e commitadas.
 - Dados em `data/*.json` com `schemaVersion` e textos `{pt,en}`.
 - Logos das empresas reduzidos para `/images/experience/sm/` (~15 KB); originais preservados.
-- Bibliotecas pesadas apenas sob demanda via jsDelivr com versão fixa.
+- Bibliotecas pesadas apenas sob demanda via jsDelivr com versão fixa + consentimento quando aplicável.
 - Branch usada: `feat/modern` (não `feature/rf-ecosystem`).
 
 ## Problemas conhecidos
 - Rate limit anônimo da API do GitHub no ambiente local; snapshot inicial commitado. O workflow autenticado atualizará.
 - Calendário de contribuições ainda `null` (precisa de token GraphQL).
-- Algumas ferramentas do `tools.json` ainda não têm módulo JS (o loader mostra erro amigável).
 - Site legado (Bootstrap/jQuery) permanece no repositório, mas a nova home não o carrega.
 - Conteúdo de `/now/` e `/setup/` aguarda aprovação explícita (`approved: false`).
 
 ## Testes executados
 ```text
-npm test  →  21/21 passing (dates, json, fuzzy, validation, terminal)
+npm test  →  59 testes unitários passando
 npm run check:pages  →  40 arquivos verificados
-Smoke visual: home carregando em http://127.0.0.1:8080/ (hero, stats, projetos, timeline, artigos)
 ```
 
 ## Pendências que dependem do Robinson
@@ -73,6 +93,6 @@ Smoke visual: home carregando em http://127.0.0.1:8080/ (hero, stats, projetos, 
 - [ ] Autorização para push da branch / deploy.
 
 ## Próxima tarefa recomendada
-1. Completar as Developer Tools restantes (JWT, Base64, Regex com worker, Cron, Diff, UUID, Hash, Timestamp, URL, Mermaid).
-2. Em paralelo: LLM Cost Calculator (dados já em `llm-prices.json`).
-3. Workflow `update-data.yml` centralizando Medium + GitHub.
+1. Heatmap de contribuições (token GraphQL) + Lighthouse registrado.
+2. Revisão a11y/mobile e limpeza do legado não usado.
+3. Push da `feat/modern` após autorização.

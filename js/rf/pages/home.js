@@ -70,7 +70,7 @@ function renderNow() {
   const sections = (now?.sections || []).filter((s) => ['working', 'building'].includes(s.id));
   const items = sections.flatMap((s) => s.items).slice(0, 3);
   render('#now-summary', items.length
-    ? html`<ul class="now-list">${items.map((i) => html`<li><strong>${pick(i.title)}</strong>${i.text ? html`<span>${pick(i.text)}</span>` : ''}</li>`)}</ul>`
+    ? html`<ul class="now-list">${items.map((i) => html`<li><div class="now-item-title">${pick(i.title)}</div>${i.text ? html`<div class="now-item-text" style="margin-top:0.35rem">${pick(i.text)}</div>` : ''}</li>`)}</ul>`
     : html`<p class="card-text">${t('common.empty')}</p>`);
 }
 

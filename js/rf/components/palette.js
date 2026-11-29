@@ -3,7 +3,7 @@ import { ic } from '../core/icons.js';
 import { t, pick, setLang, lang } from '../core/i18n.js';
 import { setTheme } from '../core/theme.js';
 import { loadMany } from '../core/data.js';
-import { NAV_PRIMARY, NAV_MORE, PAGES } from '../core/site.js';
+import { NAV_PRIMARY, NAV_MORE_VISIBLE, PAGES } from '../core/site.js';
 import { fuzzySearch } from '../lib/fuzzy.js';
 import { get, set, remove, isStringArray } from '../core/store.js';
 import { copyText } from '../core/ui.js';
@@ -26,7 +26,7 @@ const PAGE_ICONS = {
 async function buildItems() {
   const [tools, projects, posts] = await loadMany(['tools', 'projects', 'medium-posts']);
   const pageMap = new Map();
-  [{ id: 'home', href: '/', key: 'nav.home' }, ...NAV_PRIMARY, ...NAV_MORE].forEach((p) => pageMap.set(p.id, p));
+  [{ id: 'home', href: '/', key: 'nav.home' }, ...NAV_PRIMARY, ...NAV_MORE_VISIBLE].forEach((p) => pageMap.set(p.id, p));
   PAGES.forEach((p) => {
     if (!pageMap.has(p.id)) pageMap.set(p.id, { id: p.id, href: p.path, key: `meta.${p.meta}.title` });
   });
@@ -36,7 +36,7 @@ async function buildItems() {
     title: () => t(p.key), subtitle: () => (p.descKey ? t(p.descKey) : p.href), href: p.href, keywords: [p.id]
   }));
 
-  const toolItems = (tools?.tools || []).map((x) => ({
+  const toolItems = (tools?.tools || []).filter((x) => !x.hidden).map((x) => ({
     id: `tool:${x.id}`, group: 'tools', icon: x.icon,
     title: () => pick(x.title), subtitle: () => pick(x.description), href: x.path, keywords: x.keywords || []
   }));

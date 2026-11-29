@@ -1,0 +1,81 @@
+name: Update site data
+
+on:
+  schedule:
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/fetch-medium-posts.mjs'
+      - 'scripts/fetch-github.mjs'
+      - 'scripts/build-knowledge.mjs'
+      - 'scripts/build-pages.mjs'
+      - 'data/profile.json'
+      - 'data/career.json'
+      - 'data/skills.json'
+      - 'data/projects.json'
+      - 'data/tools.json'
+      - '.github/workflows/update-data.yml'
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Fetch Medium posts
+        run: npm run fetch:medium
+
+      - name: Fetch GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run fetch:github
+
+      - name: Build knowledge base
+        run: npm run build:knowledge
+
+      - name: Rebuild pages
+        run: npm run build:pages
+
+      - name: Detect changes
+        id: changes
+        run: |
+          if git diff --quiet -- data sitemap.xml; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit data updates
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data sitemap.xml
+          git commit -m "chore: refresh Medium, GitHub and knowledge data"
+          git push
+
+      - name: Request Pages build
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

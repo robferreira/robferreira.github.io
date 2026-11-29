@@ -25,6 +25,7 @@ export default {
       projects: 'Projetos',
       labs: 'RF Labs',
       blog: 'Artigos',
+      testimonials: 'Depoimentos',
       contact: 'Contato',
       more: 'Explorar',
       setup: 'My Setup',
@@ -51,6 +52,7 @@ export default {
       skip: 'Pular para o conteúdo',
       search: 'Buscar…',
       searchAria: 'Abrir busca e comandos (Ctrl+K)',
+      terminalAria: 'Abrir terminal',
       themeToggle: 'Alternar tema claro/escuro',
       langToggle: 'Switch to English',
       langShort: 'EN'
@@ -173,6 +175,7 @@ export default {
       projects: 'Projects',
       labs: 'RF Labs',
       blog: 'Articles',
+      testimonials: 'Testimonials',
       contact: 'Contact',
       more: 'Explore',
       setup: 'My Setup',
@@ -199,6 +202,7 @@ export default {
       skip: 'Skip to content',
       search: 'Search…',
       searchAria: 'Open search and commands (Ctrl+K)',
+      terminalAria: 'Open terminal',
       themeToggle: 'Toggle light/dark theme',
       langToggle: 'Mudar para Português',
       langShort: 'PT'
