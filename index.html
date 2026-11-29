@@ -1,363 +1,392 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="pt-BR" data-theme="dark" data-title-key="meta.home.title" data-desc-key="meta.home.desc">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VFWH539SGC"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-VFWH539SGC');
-    </script>
-
-    <title>Robinson Ferreira</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
-
-    <link rel="stylesheet" href="css/aos.css">
-
-    <link rel="stylesheet" href="css/ionicons.min.css">
-
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/theme-modern.css">
-    <link rel="icon" type="image/png" href="images/logo-robinson-ferreira.png" />
-    <link rel="shortcut icon" href="images/logo-robinson-ferreira.png" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-gNOn8cytDIlxhcVJgz1qqQ6oOuE6qRM+sppWXlaUazw=' 'wasm-unsafe-eval' https://cdn.jsdelivr.net https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://formspree.io https://cdn.jsdelivr.net https://huggingface.co https://*.huggingface.co https://*.hf.co https://raw.githubusercontent.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io; manifest-src 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Robinson Ferreira · Dados &amp; IA</title>
+  <meta name="description" content="Robinson Ferreira — liderança em Engenharia de Dados e Inteligência Artificial. Portfólio, carreira, projetos, artigos e RF Labs: ferramentas de desenvolvimento e IA que rodam no navegador.">
+  <link rel="canonical" href="https://robinsonferreira.com.br/">
+  <meta name="theme-color" content="#0a0f1e">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Robinson Ferreira">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Robinson Ferreira · Dados &amp; IA">
+  <meta property="og:description" content="Robinson Ferreira — liderança em Engenharia de Dados e Inteligência Artificial. Portfólio, carreira, projetos, artigos e RF Labs: ferramentas de desenvolvimento e IA que rodam no navegador.">
+  <meta property="og:url" content="https://robinsonferreira.com.br/">
+  <meta property="og:image" content="https://robinsonferreira.com.br/images/hero-profile.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="576">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Robinson Ferreira · Dados &amp; IA">
+  <meta name="twitter:description" content="Robinson Ferreira — liderança em Engenharia de Dados e Inteligência Artificial. Portfólio, carreira, projetos, artigos e RF Labs: ferramentas de desenvolvimento e IA que rodam no navegador.">
+  <meta name="twitter:image" content="https://robinsonferreira.com.br/images/hero-profile.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
+  <link rel="apple-touch-icon" href="/images/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="alternate" type="application/rss+xml" title="Robinson Ferreira — Medium" href="https://medium.com/feed/@robinson_ferreira">
+  <script>(function(){var d=document.documentElement;try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}d.dataset.theme=t;var l=localStorage.getItem('lang');if(l==='en'){d.lang='en-US'}}catch(e){d.dataset.theme='dark'}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/css/rf/tokens.css">
+  <link rel="stylesheet" href="/css/rf/base.css">
+  <link rel="stylesheet" href="/css/rf/layout.css">
+  <link rel="stylesheet" href="/css/rf/components.css">
+  <link rel="stylesheet" href="/css/rf/pages/home.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Robinson Ferreira","url":"https://robinsonferreira.com.br","image":"https://robinsonferreira.com.br/images/hero-profile.png","jobTitle":"Gerente de Engenharia de Dados e IA","worksFor":{"@type":"Organization","name":"Cielo S.A."},"address":{"@type":"PostalAddress","addressLocality":"São Paulo","addressCountry":"BR"},"knowsAbout":["Data Engineering","Big Data","Artificial Intelligence","Generative AI","Software Architecture"],"sameAs":["https://github.com/robferreira","https://medium.com/@robinson_ferreira"]}</script>
 </head>
-
-<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-
-    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light site-navbar-target" id="ftco-navbar">
-        <div class="container">
-            <a class="navbar-brand" href="#home-section"><img src="images/logo-robinson-ferreira.png" alt="Robinson Ferreira" width="70" height="70"></a>
-            <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="oi oi-menu"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="ftco-nav">
-                <ul class="navbar-nav nav ml-auto d-flex no-gutters align-items-center justify-content-center" id="menu">
-                </ul>
-                <span class="navbar-divider" aria-hidden="true"></span>
-                <div class="d-flex no-gutters align-items-center justify-content-center" id="socialMedia">
-                </div>
-                <div id="lang-switcher" class="lang-switcher d-flex flex-column align-items-center">
-                    <button type="button" data-lang="pt" aria-label="Português">PT</button>
-                    <button type="button" data-lang="en" aria-label="English">EN</button>
-                </div>
-            </div>
-        </div>
-    </nav>
-
-    <section id="home-section" class="hero hero-modern">
-        <div class="hero-bg-photo" aria-hidden="true">
-            <img src="images/hero-profile.png" alt="" width="1024" height="576" decoding="async" fetchpriority="high">
-        </div>
-        <div class="hero-bg-overlay" aria-hidden="true"></div>
-        <div class="container hero-content">
-            <div class="hero-copy">
-                <h1 class="ftco-animate">Robinson Ferreira</h1>
-                <p class="hero-role ftco-animate">
-                    <span data-i18n="hero.role">Dados & IA</span>
-                    <span class="hero-typewriter-sep">·</span>
-                    <span id="log" class="hero-typewriter"></span>
-                </p>
-                <p class="ftco-animate" id="desc-home" data-i18n="hero.bio" data-i18n-html="true">Olá! Tenho <span id="my-age"></span> anos e atuo na área de tecnologia desde os 17. Atualmente, lidero iniciativas de Advanced Analytics e Inteligência Artificial na Cielo, com foco em IA generativa, desenvolvimento de componentes reutilizáveis, arquiteturas de referência, segurança e performance. Minha experiência com dados e Big Data, construída desde 2016, sustenta minha atuação em grandes projetos no setor financeiro.</p>
-            </div>
-        </div>
-    </section>
-
-    <section class="ftco-about ftco-section section-dark" id="about-section">
-        <div class="container">
-            <div class="row d-flex align-items-center">
-                <div class="col-md-6 col-lg-5 d-flex mb-4 mb-md-0">
-                    <div class="img-about img d-flex align-items-stretch w-100">
-                        <div class="overlay"></div>
-                        <div class="img d-flex align-self-stretch align-items-center w-100" style="background-image:url(images/about-profile.png);">
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-7 pl-lg-5">
-                    <div class="about-intro heading-section ftco-animate">
-                        <span class="subheading" data-i18n="about.subheading">Welcome</span>
-                        <h2 class="mb-4" data-i18n="about.title">About Me</h2>
-                        <p data-i18n="about.p1">Sou formado em Sistemas de Informação desde dezembro de 2015. Ao longo da minha carreira, sempre trabalhei próximo aos usuários, entendendo suas necessidades, solucionando problemas e transformando demandas em soluções práticas.</p>
-                        <p data-i18n="about.p2">Gosto de acompanhar as novidades do universo da tecnologia e estou sempre buscando novos conhecimentos para aplicá-los de forma efetiva nas áreas em que atuo. Tenho um perfil curioso e resolutivo: quando não sei algo, procuro aprender, compreender e encontrar a melhor solução. Sou especialmente apaixonado por desenvolvimento de software, dados e inteligência artificial.</p>
-                        <p data-i18n="about.p3">Fora do ambiente profissional, sou pai do Enrico e apaixonado por música. Toco instrumentos de corda desde os 12 anos, principalmente violão, guitarra e ukulele. Também me interesso por investimentos, tema que estudo e pratico desde 2016, sempre com "skin in the game".</p>
-                        <p data-i18n="about.p4">Os esportes também fazem parte da minha vida. Pratiquei patins street durante alguns anos, sempre gostei de jogar futebol e frequentar a academia e, atualmente, pratico muay thai.</p>
-                    </div>
-                    <div class="pillars-carousel-shell">
-                        <div class="pillars-scroll" id="pillarsScroll">
-                            <div class="pillars-page">
-                                <div class="glass-card pillar-card">
-                                    <div class="icon mb-3"><span class="flaticon-analysis"></span></div>
-                                    <h3 class="heading mb-3" data-i18n="about.pillar1Title">Advanced Analytics & AI Leadership</h3>
-                                    <p data-i18n="about.pillar1Text">I lead the Advanced Analytics and AI area, driving experimentation, development and adoption of artificial intelligence solutions with institutional impact.</p>
-                                </div>
-                                <div class="glass-card pillar-card">
-                                    <div class="icon mb-3"><span class="flaticon-analysis"></span></div>
-                                    <h3 class="heading mb-3" data-i18n="about.pillar2Title">Generative AI & Prototyping</h3>
-                                    <p data-i18n="about.pillar2Text">I build PoCs, archetypes and reusable components that serve as a foundation for the entire organization, accelerating innovation with generative AI.</p>
-                                </div>
-                            </div>
-                            <div class="pillars-page pillars-page--last">
-                                <div class="glass-card pillar-card">
-                                    <div class="icon mb-3"><span class="flaticon-analysis"></span></div>
-                                    <h3 class="heading mb-3" data-i18n="about.pillar3Title">Architecture, Security & Performance</h3>
-                                    <p data-i18n="about.pillar3Text">I define reference architectures and best practices, prioritizing security, performance and scalability in analytics and AI solutions.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="pillars-carousel-dots" role="tablist" aria-label="Cards de competências"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="ftco-section ftco-project section-alt" id="professional-experience">
-        <div class="container">
-            <div class="row justify-content-center pb-5">
-                <div class="col-md-12 heading-section text-center ftco-animate">
-                    <span class="subheading" data-i18n="experience.subheading">Accomplishments</span>
-                    <h2 class="mb-4" data-i18n="experience.title">Professional experience</h2>
-                    <p data-i18n="experience.subtitle">Cada empresa teve um papel importante no meu desenvolvimento profissional e pessoal. Sou grato por todas as experiências, aprendizados e pessoas que fizeram parte dessa trajetória.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12" id="myTimeline"></div>
-            </div>
-        </div>
-    </section>
-
-    <div class="modal fade" id="experienceModal" tabindex="-1" role="dialog" aria-labelledby="experienceModalTitle" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
-            <div class="modal-content experience-modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="experienceModalTitle"></h5>
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                        <span aria-hidden="true">&times;</span>
-                    </button>
-                </div>
-                <div class="modal-body" id="experienceModalBody"></div>
-            </div>
-        </div>
+<body data-page="home" data-section="home">
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/" aria-label="Robinson Ferreira — Início">
+        <img src="/images/logo-rf-72.png" width="36" height="36" alt="">
+        <span class="brand-name">Robinson Ferreira</span>
+      </a>
+      <nav id="site-nav" class="nav" aria-label="Menu">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/#about" data-i18n="nav.about">Sobre</a></li>
+          <li><a class="nav-link" href="/career/" data-i18n="nav.career">Carreira</a></li>
+          <li><a class="nav-link" href="/projects/" data-i18n="nav.projects">Projetos</a></li>
+          <li><a class="nav-link" href="/labs/" data-i18n="nav.labs">RF Labs</a></li>
+          <li><a class="nav-link" href="/blog/" data-i18n="nav.blog">Artigos</a></li>
+          <li><a class="nav-link" href="/#contact" data-i18n="nav.contact">Contato</a></li>
+          <li class="nav-more">
+            <button type="button" class="nav-link" aria-expanded="false" aria-controls="nav-more-menu"><span data-i18n="nav.more">Explorar</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul id="nav-more-menu" class="nav-menu" hidden>
+              <li><a href="/assistant/"><strong data-i18n="nav.assistant">Robinson AI</strong><span data-i18n="nav.assistantDesc">Pergunte sobre minha trajetória</span></a></li>
+              <li><a href="/labs/ai/"><strong data-i18n="nav.ai">AI Playground</strong><span data-i18n="nav.aiDesc">Ferramentas educacionais de IA</span></a></li>
+              <li><a href="/now/"><strong data-i18n="nav.now">Now</strong><span data-i18n="nav.nowDesc">O que estou fazendo agora</span></a></li>
+              <li><a href="/setup/"><strong data-i18n="nav.setup">My Setup</strong><span data-i18n="nav.setupDesc">Meu ambiente de trabalho</span></a></li>
+              <li><a href="/architecture/"><strong data-i18n="nav.architecture">Arquitetura</strong><span data-i18n="nav.architectureDesc">Diagramas interativos</span></a></li>
+              <li><a href="/graph/"><strong data-i18n="nav.graph">Knowledge Graph</strong><span data-i18n="nav.graphDesc">Competências conectadas</span></a></li>
+              <li><a href="/terminal/"><strong data-i18n="nav.terminal">Terminal</strong><span data-i18n="nav.terminalDesc">Explore via linha de comando</span></a></li>
+              <li><a href="/resume/"><strong data-i18n="nav.resume">Currículo</strong><span data-i18n="nav.resumeDesc">Versão para impressão/PDF</span></a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="search-trigger" data-action="palette" aria-label="Abrir busca e comandos (Ctrl+K)" data-i18n-attr="aria-label:nav.searchAria"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="search-label" data-i18n="nav.search">Buscar…</span><kbd data-kbd-mod>Ctrl</kbd><kbd>K</kbd></button>
+        <button type="button" class="icon-btn lang-btn" data-action="lang" aria-label="Switch to English" data-i18n-attr="aria-label:nav.langToggle;title:nav.langToggle" title="Switch to English"><span data-i18n="nav.langShort">EN</span></button>
+        <button type="button" class="icon-btn" data-action="theme" aria-label="Alternar tema claro/escuro" data-i18n-attr="aria-label:nav.themeToggle;title:nav.themeToggle" title="Alternar tema claro/escuro" aria-pressed="false"><svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button>
+        <button type="button" class="icon-btn nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menu"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
     </div>
-
-    <section class="ftco-section section-dark" id="blog-section">
-        <div class="container">
-            <div class="row justify-content-center mb-5 pb-3">
-                <div class="col-md-7 heading-section text-center ftco-animate">
-                    <span class="subheading" data-i18n="blog.subheading">Blog</span>
-                    <h2 class="mb-4" data-i18n="blog.title">Artigos</h2>
-                    <p data-i18n="blog.subtitle">Compartilho aprendizados, experiências e reflexões sobre tecnologia, desenvolvimento de software, dados e inteligência artificial. Confira alguns dos conteúdos que publico no Medium.</p>
-                </div>
-            </div>
-
-            <div id="blog-loading" class="blog-loading" hidden>
-                <span class="blog-loading-spinner" aria-hidden="true"></span>
-            </div>
-
-            <div id="blog-empty" class="blog-empty" hidden>
-                <p data-i18n="blog.section.emptyText">Os artigos podem ser acessados diretamente no Medium.</p>
-                <a class="blog-btn blog-btn-primary" href="https://medium.com/@robinson_ferreira" target="_blank" rel="noopener noreferrer" data-i18n="blog.section.emptyCta">Ver artigos no Medium</a>
-            </div>
-
-            <div class="blog-carousel-shell">
-                <div id="blog-grid" class="blog-grid" role="list" hidden></div>
-                <div id="blog-carousel-dots" class="blog-carousel-dots" role="tablist" hidden aria-label="Artigos do blog"></div>
-            </div>
-
-            <div class="blog-section-footer text-center">
-                <a class="blog-btn blog-btn-secondary" href="https://medium.com/@robinson_ferreira" target="_blank" rel="noopener noreferrer" data-i18n="blog.section.viewAll">Ver todos os artigos no Medium</a>
-            </div>
+  </header>
+<main id="main" tabindex="-1">
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <span id="home-section" class="anchor-alias" aria-hidden="true"></span>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow">
+          <span class="pulse" aria-hidden="true"></span>
+          <span data-i18n="home.greeting">Olá! Eu sou</span>
+        </p>
+        <h1 id="hero-title">Robinson Ferreira</h1>
+        <p class="hero-role">
+          <span data-profile="headline">Dados &amp; IA</span>
+          <span class="hero-sep" aria-hidden="true">·</span>
+          <span class="hero-typewriter" id="typewriter" aria-hidden="true"></span>
+          <span class="sr-only" id="typewriter-sr"></span>
+        </p>
+        <p class="hero-current" id="hero-current" hidden></p>
+        <p class="hero-bio" id="hero-bio">Tenho 33 anos e atuo na área de tecnologia desde os 17. Atualmente, lidero iniciativas de Advanced Analytics e Inteligência Artificial na Cielo, com foco em IA generativa, desenvolvimento de componentes reutilizáveis, arquiteturas de referência, segurança e performance. Minha experiência com dados e Big Data, construída desde 2016, sustenta minha atuação em grandes projetos no setor financeiro.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="/projects/"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg><span data-i18n="home.ctaProjects">Explorar projetos</span></a>
+          <a class="btn btn-lg" href="/labs/"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span data-i18n="home.ctaLabs">Acessar RF Labs</span></a>
+          <a class="btn btn-ghost btn-lg" href="/assistant/"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></svg><span data-i18n="home.ctaAssistant">Conversar com Robinson AI</span></a>
         </div>
-    </section>
-
-    <section class="ftco-section section-alt" id="testimonials-section">
-        <div class="container">
-            <div class="row align-items-center testimonials-intro-grid mb-5">
-                <div class="col-md-6 heading-section testimonials-intro-copy ftco-animate mb-4 mb-md-0">
-                    <span class="subheading" data-i18n="testimonials.subheading">Depoimentos</span>
-                    <h2 class="mb-4" data-i18n="testimonials.title">O que dizem sobre o meu trabalho</h2>
-                    <p data-i18n="testimonials.subtitle">Se você trabalha ou já trabalhou comigo, ficarei muito feliz em receber seu depoimento ou feedback. Vou ler cada mensagem com muito carinho, e sua opinião certamente contribuirá para o meu crescimento profissional. Obrigado pelo apoio!</p>
-                </div>
-                <div class="col-md-6">
-                    <div class="testimonial-form-panel">
-                        <button
-                            type="button"
-                            id="testimonial-form-toggle"
-                            class="testimonial-form-toggle"
-                            aria-expanded="false"
-                            aria-controls="testimonial-form-collapse"
-                        >
-                            <span data-i18n="testimonials.form.openCta">Deixar meu depoimento</span>
-                            <span class="testimonial-form-toggle-icon" aria-hidden="true"></span>
-                        </button>
-
-                        <div id="testimonial-form-collapse" class="testimonial-form-collapse" hidden>
-                            <form id="testimonial-form" class="testimonial-form" novalidate>
-                                <div class="testimonial-form-field">
-                                    <label class="testimonial-form-label" for="testimonial-name" data-i18n="testimonials.form.nameLabel">Nome</label>
-                                    <input type="text" id="testimonial-name" name="name" class="testimonial-form-input" autocomplete="name" required aria-describedby="testimonial-name-error" data-i18n-placeholder="testimonials.form.namePlaceholder" placeholder="Seu nome">
-                                    <span id="testimonial-name-error" class="testimonial-form-error" role="alert" hidden></span>
-                                </div>
-
-                                <div class="testimonial-form-field">
-                                    <label class="testimonial-form-label" for="testimonial-quote" data-i18n="testimonials.form.quoteLabel">Depoimento</label>
-                                    <textarea id="testimonial-quote" name="quote" class="testimonial-form-textarea" rows="5" autocomplete="off" required maxlength="240" aria-describedby="testimonial-quote-error testimonial-quote-count" data-i18n-placeholder="testimonials.form.quotePlaceholder" placeholder="Escreva seu depoimento (até 240 caracteres)"></textarea>
-                                    <span id="testimonial-quote-count" class="testimonial-form-char-count" hidden></span>
-                                    <span id="testimonial-quote-error" class="testimonial-form-error" role="alert" hidden></span>
-                                </div>
-
-                                <div class="testimonial-form-field">
-                                    <label class="testimonial-form-label" for="testimonial-linkedin-slug" data-i18n="testimonials.form.linkedinLabel">LinkedIn (opcional)</label>
-                                    <div class="testimonial-linkedin-field">
-                                        <span class="testimonial-linkedin-prefix" aria-hidden="true">https://www.linkedin.com/in/</span>
-                                        <input type="text" id="testimonial-linkedin-slug" name="linkedin_slug" class="testimonial-form-input testimonial-linkedin-slug" autocomplete="username" spellcheck="false" data-i18n-placeholder="testimonials.form.linkedinPlaceholder" placeholder="seu-usuario">
-                                    </div>
-                                    <p class="testimonial-form-hint" data-i18n="testimonials.form.linkedinHint">Informe apenas o usuário do perfil. O restante do link já está preenchido.</p>
-                                </div>
-
-                                <div class="testimonial-form-honeypot" aria-hidden="true">
-                                    <label for="testimonial-website">Website</label>
-                                    <input type="text" id="testimonial-website" name="website" tabindex="-1" autocomplete="off">
-                                </div>
-
-                                <div id="testimonial-form-status" class="testimonial-form-status" role="status" aria-live="off" tabindex="-1" hidden></div>
-
-                                <button type="submit" id="testimonial-submit" class="testimonial-form-submit" aria-busy="false">
-                                    <span class="testimonial-form-submit-spinner" aria-hidden="true"></span>
-                                    <span class="testimonial-form-submit-label" data-i18n="testimonials.form.submit">Enviar depoimento</span>
-                                </button>
-                            </form>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <ul class="hero-links" id="hero-links" aria-label="Links profissionais"><li><a class="icon-btn" href="https://link.robinsonferreira.com.br/linkedIn" target="_blank" rel="noopener noreferrer me" aria-label="LinkedIn" title="LinkedIn"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a></li><li><a class="icon-btn" href="https://github.com/robferreira" target="_blank" rel="noopener noreferrer me" aria-label="GitHub" title="GitHub"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a></li><li><a class="icon-btn" href="https://medium.com/@robinson_ferreira" target="_blank" rel="noopener noreferrer me" aria-label="Medium" title="Medium"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></a></li><li><a class="icon-btn" href="https://link.robinsonferreira.com.br/youtube" target="_blank" rel="noopener noreferrer me" aria-label="YouTube" title="YouTube"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a></li><li><a class="icon-btn" href="https://link.robinsonferreira.com.br/instagram" target="_blank" rel="noopener noreferrer me" aria-label="Instagram" title="Instagram"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37Z"/><path d="M17.5 6.5h.01"/></svg></a></li></ul>
+      </div>
+      <div class="hero-visual">
+        <figure class="hero-photo">
+          <img src="/images/hero-profile.png" width="1024" height="576" alt="Foto de Robinson Ferreira" data-i18n-attr="alt:home.photoAlt" fetchpriority="high" decoding="async">
+        </figure>
+        <div class="hero-shortcuts" aria-hidden="true">
+          <span><kbd data-kbd-mod>Ctrl</kbd><kbd>K</kbd> <span data-i18n="palette.title">Busca e comandos</span></span>
+          <span><kbd>`</kbd> <span data-i18n="nav.terminal">Terminal</span></span>
         </div>
-        <div class="testimonials-marquee" id="testimonialsMarquee" aria-label="Depoimentos"></div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <section class="ftco-section contact-section ftco-no-pb section-dark" id="contact-section">
-        <div class="container">
-            <div class="row justify-content-center mb-5 pb-3">
-                <div class="col-md-7 heading-section text-center ftco-animate">
-                    <span class="subheading" data-i18n="contact.subheading">Contact</span>
-                    <h2 class="mb-4" data-i18n="contact.title">Contact Me</h2>
-                    <p data-i18n="contact.subtitle">In addition to social media, you can reach me through this form.</p>
-                </div>
-            </div>
-
-            <div class="row contact-grid no-gutters">
-                <div class="col-md-6 order-md-last d-flex">
-                    <form id="contact-form" class="contact-form w-100" novalidate>
-                        <div class="contact-field">
-                            <label class="contact-label" for="contact-name" data-i18n="contact.form.nameLabel">Nome</label>
-                            <input type="text" id="contact-name" name="name" class="contact-input" autocomplete="name" data-i18n-placeholder="contact.form.namePlaceholder" placeholder="Como posso chamar você?">
-                        </div>
-
-                        <div class="contact-field">
-                            <label class="contact-label" for="contact-email" data-i18n="contact.form.emailLabel">E-mail</label>
-                            <input type="email" id="contact-email" name="email" class="contact-input" autocomplete="email" required aria-describedby="contact-email-error" data-i18n-placeholder="contact.form.emailPlaceholder" placeholder="seuemail@exemplo.com">
-                            <span id="contact-email-error" class="contact-error" role="alert" hidden></span>
-                        </div>
-
-                        <div class="contact-field">
-                            <label class="contact-label" for="contact-message" data-i18n="contact.form.messageLabel">Mensagem</label>
-                            <textarea id="contact-message" name="message" class="contact-textarea" rows="5" autocomplete="off" required aria-describedby="contact-message-error contact-message-count" data-i18n-placeholder="contact.form.messagePlaceholder" placeholder="Escreva sua mensagem..."></textarea>
-                            <span id="contact-message-count" class="contact-char-count" hidden></span>
-                            <span id="contact-message-error" class="contact-error" role="alert" hidden></span>
-                        </div>
-
-                        <div class="contact-honeypot" aria-hidden="true">
-                            <label for="contact-website">Website</label>
-                            <input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off">
-                        </div>
-
-                        <div id="contact-form-status" class="contact-status" role="status" aria-live="off" tabindex="-1" hidden></div>
-
-                        <button type="submit" id="contact-submit" class="contact-submit" aria-busy="false">
-                            <span class="contact-submit-spinner" aria-hidden="true"></span>
-                            <span class="contact-submit-label" data-i18n="contact.form.submit">Enviar mensagem</span>
-                        </button>
-
-                        <p class="contact-privacy" data-i18n="contact.form.privacy">Seus dados serão utilizados somente para responder ao seu contato.</p>
-                    </form>
-                </div>
-                <div class="col-md-6 d-flex">
-                    <div class="img contact-image w-100" style="background-image: url(images/contact-profile.png);">
-                    </div>
-                </div>
-            </div>
+  <section class="section" id="overview" aria-labelledby="overview-title">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow" data-i18n="home.overview.eyebrow">Visão geral</p>
+          <h2 id="overview-title" data-i18n="home.overview.title">Carreira em números</h2>
+          <p data-i18n="home.overview.subtitle">Indicadores calculados automaticamente a partir dos dados públicos do site, do GitHub e do Medium.</p>
         </div>
-    </section>
+      </div>
+      <div class="bento" id="home-bento">
+        <article class="card span-8 overview-card" aria-labelledby="overview-title">
+          <div class="stats-grid" id="career-stats" aria-live="polite">
+            <div class="skeleton" style="height:84px"></div>
+            <div class="skeleton" style="height:84px"></div>
+            <div class="skeleton" style="height:84px"></div>
+          </div>
+        </article>
+        <article class="card span-4 now-card" aria-labelledby="now-title">
+          <p class="card-label" data-i18n="home.now.eyebrow">Now</p>
+          <h3 id="now-title" class="card-title" data-i18n="home.now.title">O que estou fazendo agora</h3>
+          <div id="now-summary"></div>
+          <div class="card-footer"><a class="btn btn-sm" href="/now/"><span data-i18n="home.now.more">Ver página Now</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
+        </article>
 
-    <footer class="ftco-footer ftco-section">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12 text-center">
-                    <p>
-                        Copyright &copy;
-                        <script>
-                            document.write(new Date().getFullYear());
-                        </script> <span data-i18n="footer.rights">All rights reserved</span> | <a href="https://robinsonferreira.com.br">Robinson Ferreira</a>
-                    </p>
-                </div>
+        <article class="card span-7 activity-card" aria-labelledby="activity-title">
+          <div class="row-between">
+            <div>
+              <p class="card-label" data-i18n="home.activity.eyebrow">Developer Activity</p>
+              <h3 id="activity-title" class="card-title" data-i18n="home.activity.title">Atividade pública no GitHub</h3>
             </div>
+            <a class="btn btn-sm" href="https://github.com/robferreira" target="_blank" rel="noopener noreferrer"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg><span data-i18n="home.activity.profile">Ver perfil</span></a>
+          </div>
+          <div id="github-activity"></div>
+        </article>
+        <article class="card span-5 labs-card" aria-labelledby="labs-title">
+          <p class="card-label" data-i18n="home.labs.eyebrow">RF Labs</p>
+          <h3 id="labs-title" class="card-title" data-i18n="home.labs.title">Ferramentas que rodam no seu navegador</h3>
+          <p class="card-text" data-i18n="home.labs.text">Developer tools e AI Playground com processamento local: nada do que você digita é enviado a servidores.</p>
+          <ul class="labs-mini" id="labs-mini"></ul>
+          <div class="card-footer"><a class="btn btn-sm btn-primary" href="/labs/"><span data-i18n="home.labs.cta">Abrir RF Labs</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="featured" aria-labelledby="featured-title">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow" data-i18n="home.featured.eyebrow">Projetos</p>
+          <h2 id="featured-title" data-i18n="home.featured.title">Projetos em destaque</h2>
         </div>
-    </footer>
+        <a class="btn" href="/projects/"><span data-i18n="home.featured.all">Todos os projetos</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="grid grid-3" id="featured-projects"></div>
+    </div>
+  </section>
 
-    <!-- loader -->
-    <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px">
-            <circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#60a5fa" />
-            <circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
-                stroke="#60a5fa" /></svg></div>
+  <section class="section" id="about" aria-labelledby="about-title">
+    <span id="about-section" class="anchor-alias" aria-hidden="true"></span>
+    <div class="container about-grid">
+      <div class="about-photo">
+        <img src="/images/about-profile.png" alt="" width="640" height="800" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <p class="eyebrow" data-i18n="home.about.eyebrow">Sobre</p>
+        <h2 id="about-title" data-i18n="home.about.title">Sobre mim</h2>
+        <div class="about-text" id="about-text"><p>Sou formado em Sistemas de Informação desde dezembro de 2015. Ao longo da minha carreira, sempre trabalhei próximo aos usuários, entendendo suas necessidades, solucionando problemas e transformando demandas em soluções práticas.</p>
+          <p>Gosto de acompanhar as novidades do universo da tecnologia e estou sempre buscando novos conhecimentos para aplicá-los de forma efetiva nas áreas em que atuo. Tenho um perfil curioso e resolutivo: quando não sei algo, procuro aprender, compreender e encontrar a melhor solução. Sou especialmente apaixonado por desenvolvimento de software, dados e inteligência artificial.</p>
+          <p>Fora do ambiente profissional, sou pai do Enrico e apaixonado por música. Toco instrumentos de corda desde os 12 anos, principalmente violão, guitarra e ukulele. Também me interesso por investimentos, tema que estudo e pratico desde 2016, sempre com &quot;skin in the game&quot;.</p>
+          <p>Os esportes também fazem parte da minha vida. Pratiquei patins street durante alguns anos, sempre gostei de jogar futebol e frequentar a academia e, atualmente, pratico muay thai.</p></div>
+      </div>
+    </div>
+    <div class="container">
+      <h3 class="sr-only" data-i18n="home.about.pillars">Pilares de atuação</h3>
+      <div class="grid grid-3 pillars" id="pillars"><article class="card pillar"><span class="card-icon"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.14-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5l1.58-6.14a.5.5 0 0 1 .96 0L14.06 8.5A2 2 0 0 0 15.5 9.94l6.14 1.58a.5.5 0 0 1 0 .96L15.5 14.06a2 2 0 0 0-1.44 1.44l-1.58 6.14a.5.5 0 0 1-.96 0z"/><path d="M20 3v4M22 5h-4M4 17v2M5 18H3"/></svg></span><h3 class="card-title">Advanced Analytics &amp; IA</h3><p class="card-text">Lidero a área de Advanced Analytics e IA, conduzindo experimentação, desenvolvimento e a adoção de soluções de inteligência artificial com impacto institucional.</p></article><article class="card pillar"><span class="card-icon"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></svg></span><h3 class="card-title">IA Generativa &amp; Prototipagem</h3><p class="card-text">Desenvolvo PoCs, arquétipos e componentes reutilizáveis que servem de base para toda a organização, acelerando a inovação com IA generativa.</p></article><article class="card pillar"><span class="card-icon"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg></span><h3 class="card-title">Arquitetura, Segurança &amp; Performance</h3><p class="card-text">Defino arquiteturas de referência e melhores práticas, priorizando segurança, performance e escalabilidade nas soluções de analytics e IA.</p></article></div>
+    </div>
+  </section>
 
-    <script src="js/jquery.min.js"></script>
-    <script src="js/jquery-migrate-3.0.1.min.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/jquery.easing.1.3.js"></script>
-    <script src="js/jquery.waypoints.min.js"></script>
-    <script src="js/jquery.stellar.min.js"></script>
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/jquery.magnific-popup.min.js"></script>
-    <script src="js/aos.js"></script>
-    <script src="js/jquery.animateNumber.min.js"></script>
-    <script src="js/scrollax.min.js"></script>
-    <!-- i18n -->
-    <script src="js/i18n/translations.js"></script>
-    <script src="js/i18n/i18n.js"></script>
-    <!-- myCustom -->
-    <script src="js/writeAndClean.js"></script>
-    <script src="js/timeline/data-albe-timeline.js"></script>
-    <script src="js/myAge.js"></script>
-    <script src="js/social-media.js"></script>
-    <script src="js/menu.js"></script>
-    <script src="js/blog/posts-data.js"></script>
-    <script src="js/blog/blog-card.js"></script>
-    <script src="js/blog/blog-preview.js"></script>
-    <script src="js/testimonials/testimonials-data.js"></script>
-    <script src="js/testimonials/testimonials.js"></script>
-    <script src="js/config/testimonials.config.js"></script>
-    <script src="js/testimonials/testimonials-form.js"></script>
-    <script src="js/config/contact.config.js"></script>
-    <script src="js/contact-form.js"></script>
-    <!-- myCustom -->
-    <script src="js/main.js"></script>
+  <section class="section section-alt" id="career" aria-labelledby="career-title">
+    <span id="professional-experience" class="anchor-alias" aria-hidden="true"></span>
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow" data-i18n="home.career.eyebrow">Carreira</p>
+          <h2 id="career-title" data-i18n="home.career.title">Experiência profissional</h2>
+          <p data-i18n="home.career.subtitle">Cada empresa teve um papel importante no meu desenvolvimento profissional e pessoal.</p>
+        </div>
+        <a class="btn" href="/career/"><span data-i18n="home.career.full">Ver carreira completa</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div id="timeline"></div>
+    </div>
+  </section>
 
+  <section class="section" id="articles" aria-labelledby="articles-title">
+    <span id="blog-section" class="anchor-alias" aria-hidden="true"></span>
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow" data-i18n="home.articles.eyebrow">Artigos</p>
+          <h2 id="articles-title" data-i18n="home.articles.title">Últimos artigos</h2>
+        </div>
+        <a class="btn" href="/blog/"><span data-i18n="home.articles.all">Todos os artigos</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="grid grid-3" id="latest-articles"></div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="explore" aria-labelledby="explore-title">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow" data-i18n="home.explore.eyebrow">Explore</p>
+          <h2 id="explore-title" data-i18n="home.explore.title">Outras formas de navegar</h2>
+        </div>
+      </div>
+      <div class="bento">
+        <a class="card card-interactive span-3 explore-card" href="/assistant/">
+          <span class="card-icon"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></svg></span>
+          <strong>Robinson AI</strong>
+          <span class="card-text" data-i18n="home.explore.assistant">Pergunte ao Robinson AI sobre minha trajetória, com fontes.</span>
+        </a>
+        <a class="card card-interactive span-3 explore-card" href="/terminal/">
+          <span class="card-icon"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 17 6-6-6-6M12 19h8"/></svg></span>
+          <strong data-i18n="nav.terminal">Terminal</strong>
+          <span class="card-text" data-i18n="home.explore.terminal">Prefere a linha de comando? Pressione ` ou abra o terminal.</span>
+        </a>
+        <button type="button" class="card card-interactive span-3 explore-card" data-action="palette">
+          <span class="card-icon"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3"/></svg></span>
+          <strong>Command Palette</strong>
+          <span class="card-text" data-i18n="home.explore.palette">Use Ctrl/⌘ + K para buscar qualquer coisa no site.</span>
+        </button>
+        <a class="card card-interactive span-3 explore-card" href="/graph/">
+          <span class="card-icon"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/></svg></span>
+          <strong>Knowledge Graph</strong>
+          <span class="card-text" data-i18n="home.explore.graph">Veja como competências, projetos e experiências se conectam.</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="testimonials" aria-labelledby="testimonials-title">
+    <span id="testimonials-section" class="anchor-alias" aria-hidden="true"></span>
+    <div class="container testimonials-intro">
+      <div>
+        <p class="eyebrow" data-i18n="home.testimonials.eyebrow">Depoimentos</p>
+        <h2 id="testimonials-title" data-i18n="home.testimonials.title">O que dizem sobre o meu trabalho</h2>
+        <p class="text-muted" data-i18n="home.testimonials.subtitle">Se você trabalha ou já trabalhou comigo, ficarei muito feliz em receber seu depoimento ou feedback.</p>
+      </div>
+      <div class="card testimonial-form-card">
+        <button type="button" class="btn testimonial-toggle" id="testimonial-toggle" aria-expanded="false" aria-controls="testimonial-collapse">
+          <span data-i18n="home.testimonials.form.openCta">Deixar meu depoimento</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div id="testimonial-collapse" hidden>
+          <form id="testimonial-form" class="stack" novalidate>
+            <div class="field">
+              <label class="label" for="testimonial-name" data-i18n="home.testimonials.form.nameLabel">Nome</label>
+              <input class="input" type="text" id="testimonial-name" name="name" autocomplete="name" required aria-describedby="testimonial-name-error" data-i18n-attr="placeholder:home.testimonials.form.namePlaceholder" placeholder="Seu nome">
+              <p class="field-error" id="testimonial-name-error" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <label class="label" for="testimonial-quote" data-i18n="home.testimonials.form.quoteLabel">Depoimento</label>
+              <textarea class="textarea" id="testimonial-quote" name="quote" rows="4" maxlength="240" required aria-describedby="testimonial-quote-error testimonial-quote-count" data-i18n-attr="placeholder:home.testimonials.form.quotePlaceholder" placeholder="Escreva seu depoimento (até 240 caracteres)"></textarea>
+              <p class="hint" id="testimonial-quote-count" hidden></p>
+              <p class="field-error" id="testimonial-quote-error" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <label class="label" for="testimonial-linkedin" data-i18n="home.testimonials.form.linkedinLabel">LinkedIn (opcional)</label>
+              <div class="input-prefix">
+                <span aria-hidden="true">linkedin.com/in/</span>
+                <input class="input" type="text" id="testimonial-linkedin" name="linkedin_slug" autocomplete="username" spellcheck="false" aria-describedby="testimonial-linkedin-hint" data-i18n-attr="placeholder:home.testimonials.form.linkedinPlaceholder" placeholder="seu-usuario">
+              </div>
+              <p class="hint" id="testimonial-linkedin-hint" data-i18n="home.testimonials.form.linkedinHint">Informe apenas o usuário do perfil.</p>
+            </div>
+            <div class="honeypot" aria-hidden="true">
+              <label for="testimonial-website">Website</label>
+              <input type="text" id="testimonial-website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="notice" id="testimonial-status" role="status" tabindex="-1" hidden></div>
+            <button type="submit" class="btn btn-primary" id="testimonial-submit"><span data-i18n="home.testimonials.form.submit">Enviar depoimento</span></button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="testimonials-marquee" id="testimonials-marquee"></div>
+  </section>
+
+  <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+    <span id="contact-section" class="anchor-alias" aria-hidden="true"></span>
+    <div class="container contact-grid">
+      <div class="contact-aside">
+        <p class="eyebrow" data-i18n="home.contact.eyebrow">Contato</p>
+        <h2 id="contact-title" data-i18n="home.contact.title">Fale comigo</h2>
+        <p class="text-muted" data-i18n="home.contact.subtitle">Além das redes sociais, você pode entrar em contato por este formulário.</p>
+        <ul class="hero-links"><li><a class="icon-btn" href="https://link.robinsonferreira.com.br/linkedIn" target="_blank" rel="noopener noreferrer me" aria-label="LinkedIn" title="LinkedIn"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a></li><li><a class="icon-btn" href="https://github.com/robferreira" target="_blank" rel="noopener noreferrer me" aria-label="GitHub" title="GitHub"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a></li><li><a class="icon-btn" href="https://medium.com/@robinson_ferreira" target="_blank" rel="noopener noreferrer me" aria-label="Medium" title="Medium"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></a></li><li><a class="icon-btn" href="https://link.robinsonferreira.com.br/youtube" target="_blank" rel="noopener noreferrer me" aria-label="YouTube" title="YouTube"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a></li><li><a class="icon-btn" href="https://link.robinsonferreira.com.br/instagram" target="_blank" rel="noopener noreferrer me" aria-label="Instagram" title="Instagram"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37Z"/><path d="M17.5 6.5h.01"/></svg></a></li></ul>
+        <a class="btn btn-sm" href="/labs/tools/contact-card/"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3M21 21v.01M12 7v3a2 2 0 0 1-2 2H7M3 12h.01M12 3h.01M12 16v.01M16 12h1M21 12v.01M12 21v-1"/></svg><span data-i18n="home.contact.vcard">Baixar cartão de contato</span></a>
+        <img class="contact-photo" src="/images/contact-profile.png" alt="" width="640" height="480" loading="lazy" decoding="async">
+      </div>
+      <form id="contact-form" class="card stack" novalidate>
+        <div class="field">
+          <label class="label" for="contact-name" data-i18n="home.contact.form.nameLabel">Nome</label>
+          <input class="input" type="text" id="contact-name" name="name" autocomplete="name" data-i18n-attr="placeholder:home.contact.form.namePlaceholder" placeholder="Como posso chamar você?">
+        </div>
+        <div class="field">
+          <label class="label" for="contact-email" data-i18n="home.contact.form.emailLabel">E-mail</label>
+          <input class="input" type="email" id="contact-email" name="email" autocomplete="email" required aria-describedby="contact-email-error" data-i18n-attr="placeholder:home.contact.form.emailPlaceholder" placeholder="seuemail@exemplo.com">
+          <p class="field-error" id="contact-email-error" role="alert" hidden></p>
+        </div>
+        <div class="field">
+          <label class="label" for="contact-message" data-i18n="home.contact.form.messageLabel">Mensagem</label>
+          <textarea class="textarea" id="contact-message" name="message" rows="5" required aria-describedby="contact-message-error contact-message-count" data-i18n-attr="placeholder:home.contact.form.messagePlaceholder" placeholder="Escreva sua mensagem..."></textarea>
+          <p class="hint" id="contact-message-count" hidden></p>
+          <p class="field-error" id="contact-message-error" role="alert" hidden></p>
+        </div>
+        <div class="honeypot" aria-hidden="true">
+          <label for="contact-website">Website</label>
+          <input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="notice" id="contact-status" role="status" tabindex="-1" hidden></div>
+        <button type="submit" class="btn btn-primary btn-lg" id="contact-submit"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.54 21.69a.5.5 0 0 0 .94-.03l6.5-19a.5.5 0 0 0-.64-.64l-19 6.5a.5.5 0 0 0-.03.94l7.93 3.18a2 2 0 0 1 1.11 1.11zM21.85 2.15 10.91 13.09"/></svg><span data-i18n="home.contact.form.submit">Enviar mensagem</span></button>
+        <p class="hint" data-i18n="home.contact.form.privacy">Seus dados serão utilizados somente para responder ao seu contato.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="stack-sm">
+          <a class="brand" href="/"><img src="/images/logo-rf-72.png" width="36" height="36" alt=""><span class="brand-name">Robinson Ferreira</span></a>
+          <p data-i18n="footer.tagline">Dados, arquitetura e inteligência artificial. Site estático, ferramentas locais e código aberto.</p>
+          <ul class="row footer-social"><li><a class="icon-btn" href="https://link.robinsonferreira.com.br/linkedIn" target="_blank" rel="noopener noreferrer me" aria-label="LinkedIn" title="LinkedIn"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a></li><li><a class="icon-btn" href="https://github.com/robferreira" target="_blank" rel="noopener noreferrer me" aria-label="GitHub" title="GitHub"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a></li><li><a class="icon-btn" href="https://medium.com/@robinson_ferreira" target="_blank" rel="noopener noreferrer me" aria-label="Medium" title="Medium"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></a></li><li><a class="icon-btn" href="https://link.robinsonferreira.com.br/youtube" target="_blank" rel="noopener noreferrer me" aria-label="YouTube" title="YouTube"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a></li><li><a class="icon-btn" href="https://link.robinsonferreira.com.br/instagram" target="_blank" rel="noopener noreferrer me" aria-label="Instagram" title="Instagram"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37Z"/><path d="M17.5 6.5h.01"/></svg></a></li></ul>
+        </div>
+        <div>
+          <h2 data-i18n="footer.explore">Explorar</h2>
+          <ul>
+            <li><a href="/career/" data-i18n="nav.career">Carreira</a></li>
+            <li><a href="/projects/" data-i18n="nav.projects">Projetos</a></li>
+            <li><a href="/blog/" data-i18n="nav.blog">Artigos</a></li>
+            <li><a href="/now/" data-i18n="nav.now">Now</a></li>
+            <li><a href="/setup/" data-i18n="nav.setup">My Setup</a></li>
+            <li><a href="/resume/" data-i18n="nav.resume">Currículo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 data-i18n="footer.labs">RF Labs</h2>
+          <ul>
+            <li><a href="/labs/" data-i18n="nav.labs">RF Labs</a></li>
+            <li><a href="/labs/ai/" data-i18n="nav.ai">AI Playground</a></li>
+            <li><a href="/assistant/" data-i18n="nav.assistant">Robinson AI</a></li>
+            <li><a href="/architecture/" data-i18n="nav.architecture">Arquitetura</a></li>
+            <li><a href="/graph/" data-i18n="nav.graph">Knowledge Graph</a></li>
+            <li><a href="/terminal/" data-i18n="nav.terminal">Terminal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 data-i18n="footer.site">Site</h2>
+          <ul>
+            <li><a href="/changelog/" data-i18n="nav.changelog">Changelog</a></li>
+            <li><a href="/status/" data-i18n="nav.status">Status</a></li>
+            <li><a href="https://github.com/robferreira/robferreira.github.io" data-i18n="footer.source">Código-fonte</a></li>
+            <li><a href="https://medium.com/feed/@robinson_ferreira" data-i18n="footer.rss">RSS dos artigos</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Robinson Ferreira. <span data-i18n="footer.rights">Todos os direitos reservados.</span></span>
+        <span data-i18n="footer.builtWith">Hospedado no GitHub Pages · sem rastreamento do conteúdo digitado nas ferramentas</span>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="/js/rf/pages/home.js"></script>
 </body>
-
 </html>
