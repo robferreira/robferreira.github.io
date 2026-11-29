@@ -1,7 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T00:00:00.000Z",
+  "generatedAt": "2026-11-29T18:27:09.296Z",
   "source": "https://api.github.com/users/robferreira/events/public",
-  "note": "A API de eventos públicos cobre apenas os últimos 90 dias. Snapshot inicial vazio — preenchido pelo workflow quando houver eventos.",
-  "events": []
+  "note": "A API de eventos públicos cobre apenas os últimos 90 dias.",
+  "events": [
+    {
+      "id": "21616775096",
+      "createdAt": "2026-11-16T21:10:03Z",
+      "kind": "public",
+      "repo": "robferreira/dev-watch-json"
+    },
+    {
+      "id": "28306138747",
+      "createdAt": "2026-11-25T03:05:49Z",
+      "kind": "push",
+      "repo": "robferreira/robferreira.github.io",
+      "count": null
+    },
+    {
+      "id": "28297248327",
+      "createdAt": "2026-11-25T03:05:03Z",
+      "kind": "push",
+      "repo": "robferreira/robferreira.github.io",
+      "count": null
+    },
+    {
+      "id": "28269129250",
+      "createdAt": "2026-11-25T03:00:53Z",
+      "kind": "create",
+      "repo": "robferreira/robferreira.github.io",
+      "ref": "branch"
+    },
+    {
+      "id": "21212021346",
+      "createdAt": "2026-11-25T03:05:47Z",
+      "kind": "pull_request",
+      "repo": "robferreira/robferreira.github.io",
+      "action": "merged"
+    },
+    {
+      "id": "21212005002",
+      "createdAt": "2026-11-25T03:05:35Z",
+      "kind": "pull_request",
+      "repo": "robferreira/robferreira.github.io",
+      "action": "opened"
+    },
+    {
+      "id": "21211969754",
+      "createdAt": "2026-11-25T03:05:02Z",
+      "kind": "pull_request",
+      "repo": "robferreira/robferreira.github.io",
+      "action": "merged"
+    },
+    {
+      "id": "21211951548",
+      "createdAt": "2026-11-25T03:04:49Z",
+      "kind": "pull_request",
+      "repo": "robferreira/robferreira.github.io",
+      "action": "opened"
+    }
+  ]
 }

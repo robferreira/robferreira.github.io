@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-11-29",
-  "hash": "820519e6641c297a",
+  "hash": "50bbc15a2a55e4d3",
   "count": 68,
   "docs": [
     {
@@ -830,29 +830,6 @@
       ]
     },
     {
-      "id": "project-umbrel-scripts",
-      "type": "project",
-      "source": "projects.json",
-      "title": {
-        "pt": "umbrel-scripts",
-        "en": "umbrel-scripts"
-      },
-      "text": {
-        "pt": "umbrel-scripts. Coleção de scripts para automação, manutenção, configuração e integração de serviços no meu homelab com UmbrelOS, como o compartilhamento de uma mesma pasta de mídia entre File Browser e Jellyfin. Tecnologias: Shell, UmbrelOS, Jellyfin, File Browser, systemd. ",
-        "en": "umbrel-scripts. Collection of scripts for automation, maintenance, configuration and service integration in my UmbrelOS homelab, such as sharing the same media folder between File Browser and Jellyfin. Technologies: Shell, UmbrelOS, Jellyfin, File Browser, systemd. "
-      },
-      "url": "/projects/umbrel-scripts/",
-      "tags": [
-        "project",
-        "homelab",
-        "shell",
-        "umbrelos",
-        "jellyfin",
-        "file browser",
-        "systemd"
-      ]
-    },
-    {
       "id": "project-dev-watch-json",
       "type": "project",
       "source": "projects.json",
@@ -874,6 +851,29 @@
         "healthkit",
         "weatherkit",
         "widgetkit"
+      ]
+    },
+    {
+      "id": "project-umbrel-scripts",
+      "type": "project",
+      "source": "projects.json",
+      "title": {
+        "pt": "umbrel-scripts",
+        "en": "umbrel-scripts"
+      },
+      "text": {
+        "pt": "umbrel-scripts. Coleção de scripts para automação, manutenção, configuração e integração de serviços no meu homelab com UmbrelOS, como o compartilhamento de uma mesma pasta de mídia entre File Browser e Jellyfin. Tecnologias: Shell, UmbrelOS, Jellyfin, File Browser, systemd. ",
+        "en": "umbrel-scripts. Collection of scripts for automation, maintenance, configuration and service integration in my UmbrelOS homelab, such as sharing the same media folder between File Browser and Jellyfin. Technologies: Shell, UmbrelOS, Jellyfin, File Browser, systemd. "
+      },
+      "url": "/projects/umbrel-scripts/",
+      "tags": [
+        "project",
+        "homelab",
+        "shell",
+        "umbrelos",
+        "jellyfin",
+        "file browser",
+        "systemd"
       ]
     },
     {
