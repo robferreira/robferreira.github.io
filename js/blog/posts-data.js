@@ -1,5 +1,5 @@
 window.BLOG_POSTS_DATA = {
-  "generatedAt": "2026-07-22T02:24:25.544Z",
+  "generatedAt": "2026-11-29T11:46:21.939Z",
   "source": "https://medium.com/feed/@robinson_ferreira",
   "posts": [
     {

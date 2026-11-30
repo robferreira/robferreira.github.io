@@ -1,0 +1,161 @@
+/* RF Ecosystem — Design tokens */
+
+:root {
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: clamp(1.75rem, 1.4rem + 1.4vw, 2.25rem);
+  --text-4xl: clamp(2.25rem, 1.6rem + 2.8vw, 3.5rem);
+  --leading-tight: 1.2;
+  --leading-normal: 1.6;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --tracking-tight: -0.02em;
+
+  /* Spacing (4px scale) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 999px;
+
+  /* Layout */
+  --container: 1180px;
+  --container-narrow: 820px;
+  --header-height: 64px;
+
+  /* Breakpoints (reference only; CSS media queries can't read variables) */
+  --bp-sm: 640px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 360ms;
+
+  /* Z-index */
+  --z-header: 100;
+  --z-overlay: 900;
+  --z-dialog: 1000;
+  --z-toast: 1100;
+}
+
+/* Dark theme (default identity: deep navy + blue accent) */
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-bg: #0a0f1e;
+  --color-bg-subtle: #0d1426;
+  --color-surface: #111a2e;
+  --color-surface-2: #16213a;
+  --color-surface-hover: #1a2744;
+  --color-border: rgba(148, 163, 184, 0.14);
+  --color-border-strong: rgba(148, 163, 184, 0.28);
+  --color-text: #e6ebf4;
+  --color-text-muted: #9aa8be;
+  --color-text-subtle: #7b8aa3;
+  --color-accent: #60a5fa;
+  --color-accent-strong: #3b82f6;
+  --color-accent-contrast: #06101f;
+  --color-accent-soft: rgba(96, 165, 250, 0.14);
+  --color-success: #4ade80;
+  --color-success-soft: rgba(74, 222, 128, 0.14);
+  --color-warning: #fbbf24;
+  --color-warning-soft: rgba(251, 191, 36, 0.14);
+  --color-danger: #f87171;
+  --color-danger-soft: rgba(248, 113, 113, 0.14);
+  --color-info: #38bdf8;
+  --color-code-bg: #0b1222;
+  --syntax-key: #93c5fd;
+  --syntax-string: #86efac;
+  --syntax-number: #fcd34d;
+  --syntax-boolean: #f9a8d4;
+  --syntax-null: #c4b5fd;
+  --syntax-punct: #7b8aa3;
+  --heat-0: #16213a;
+  --heat-1: #1e3a6e;
+  --heat-2: #2556a8;
+  --heat-3: #3b82f6;
+  --heat-4: #93c5fd;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.5);
+  --focus-ring: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--color-accent);
+  --backdrop: rgba(3, 7, 18, 0.72);
+  --header-bg: rgba(10, 15, 30, 0.78);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --color-bg: #f7f9fc;
+  --color-bg-subtle: #eef2f8;
+  --color-surface: #ffffff;
+  --color-surface-2: #f3f6fb;
+  --color-surface-hover: #eaf0f9;
+  --color-border: #dfe5ee;
+  --color-border-strong: #c3ccd9;
+  --color-text: #0d1526;
+  --color-text-muted: #46536a;
+  --color-text-subtle: #5d6a80;
+  --color-accent: #1d4ed8;
+  --color-accent-strong: #1e40af;
+  --color-accent-contrast: #ffffff;
+  --color-accent-soft: rgba(37, 99, 235, 0.1);
+  --color-success: #15803d;
+  --color-success-soft: rgba(21, 128, 61, 0.1);
+  --color-warning: #a16207;
+  --color-warning-soft: rgba(161, 98, 7, 0.1);
+  --color-danger: #b91c1c;
+  --color-danger-soft: rgba(185, 28, 28, 0.08);
+  --color-info: #0369a1;
+  --color-code-bg: #f3f6fb;
+  --syntax-key: #1d4ed8;
+  --syntax-string: #15803d;
+  --syntax-number: #b45309;
+  --syntax-boolean: #be185d;
+  --syntax-null: #6d28d9;
+  --syntax-punct: #5d6a80;
+  --heat-0: #e7ecf3;
+  --heat-1: #bfdbfe;
+  --heat-2: #60a5fa;
+  --heat-3: #2563eb;
+  --heat-4: #1e3a8a;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 24px 64px rgba(15, 23, 42, 0.16);
+  --backdrop: rgba(15, 23, 42, 0.45);
+  --header-bg: rgba(247, 249, 252, 0.82);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+}

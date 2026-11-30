@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-29",
+  "source": "Repositórios públicos de github.com/robferreira e seus READMEs",
+  "categories": [
+    { "id": "ai", "label": { "pt": "Inteligência Artificial", "en": "Artificial Intelligence" } },
+    { "id": "data", "label": { "pt": "Engenharia de Dados", "en": "Data Engineering" } },
+    { "id": "homelab", "label": { "pt": "Homelab & Automação", "en": "Homelab & Automation" } },
+    { "id": "web", "label": { "pt": "Web & Ferramentas", "en": "Web & Tools" } }
+  ],
+  "projects": [
+    {
+      "id": "robferreira-github-io",
+      "slug": "rf-ecosystem",
+      "name": "RF Ecosystem",
+      "featured": true,
+      "category": "web",
+      "status": "active",
+      "createdAt": null,
+      "repository": "https://github.com/robferreira/robferreira.github.io",
+      "githubRepo": "robferreira.github.io",
+      "demo": "https://robinsonferreira.com.br/",
+      "docs": "https://github.com/robferreira/robferreira.github.io/tree/master/docs",
+      "image": null,
+      "technologies": ["JavaScript", "HTML", "CSS", "GitHub Actions", "GitHub Pages", "Transformers.js", "WebLLM"],
+      "description": {
+        "pt": "Este site: portfólio e ecossistema de ferramentas client-side hospedado no GitHub Pages, com dados atualizados por GitHub Actions, RF Labs e o assistente Robinson AI executado no navegador.",
+        "en": "This website: a portfolio and client-side tools ecosystem hosted on GitHub Pages, with data refreshed by GitHub Actions, RF Labs and the Robinson AI assistant running in the browser."
+      },
+      "architecture": "portfolio",
+      "learnings": {
+        "pt": ["Arquitetura estática orientada a dados com JSON versionado.", "Processamento local no navegador para preservar a privacidade das entradas."],
+        "en": ["Data-driven static architecture with versioned JSON.", "In-browser processing to keep user input private."]
+      },
+      "challenges": {
+        "pt": ["Oferecer IA sem backend, com degradação adequada em dispositivos sem WebGPU.", "Manter a home rápida carregando bibliotecas pesadas somente sob demanda."],
+        "en": ["Delivering AI without a backend, degrading gracefully on devices without WebGPU.", "Keeping the home page fast by loading heavy libraries only on demand."]
+      }
+    },
+    {
+      "id": "dreamteam",
+      "slug": "dreamteam",
+      "name": "DreamTeam",
+      "featured": false,
+      "category": "ai",
+      "status": "active",
+      "createdAt": "2026-05-29",
+      "repository": "https://github.com/robferreira/dreamteam",
+      "githubRepo": "dreamteam",
+      "demo": null,
+      "docs": "https://github.com/robferreira/dreamteam#readme",
+      "image": null,
+      "technologies": ["Python", "FastAPI", "LangGraph", "Pydantic", "PostgreSQL", "pgvector", "Redis", "Docker"],
+      "description": {
+        "pt": "Plataforma multi-agentes em Python que recebe uma demanda em linguagem natural e executa um time de agentes de IA (requisitos, arquiteto, planner, frontend, backend, QA, reviewer) em sequência via LangGraph, gerando código, documentação e testes E2E, com seleção de modelo em runtime.",
+        "en": "Python multi-agent platform that takes a natural-language request and runs a team of AI agents (requirements, architect, planner, frontend, backend, QA, reviewer) in sequence via LangGraph, generating code, documentation and E2E tests, with runtime model selection."
+      },
+      "architecture": "dreamteam",
+      "learnings": { "pt": [], "en": [] },
+      "challenges": { "pt": [], "en": [] }
+    },
+    {
+      "id": "dev-watch-json",
+      "slug": "dev-watch-json",
+      "name": "DevWatch JSON",
+      "featured": true,
+      "category": "web",
+      "status": "active",
+      "createdAt": "2026-11-16",
+      "repository": "https://github.com/robferreira/dev-watch-json",
+      "githubRepo": "dev-watch-json",
+      "demo": "https://github.com/robferreira/dev-watch-json/blob/master/Preview/index.html",
+      "docs": "https://github.com/robferreira/dev-watch-json#readme",
+      "image": null,
+      "technologies": ["Swift", "SwiftUI", "watchOS", "HealthKit", "WeatherKit", "WidgetKit"],
+      "description": {
+        "pt": "Watch face / app watchOS que exibe um status.json no Apple Watch (data, passos, temperatura e bateria), com temas claro/escuro, complicação Modular e prévia web para desenvolvimento no Windows.",
+        "en": "watchOS app/watch face that renders a status.json on Apple Watch (date, steps, temperature and battery), with light/dark themes, a Modular complication and a web preview for Windows-based development."
+      },
+      "architecture": "devwatch",
+      "learnings": { "pt": [], "en": [] },
+      "challenges": { "pt": [], "en": [] }
+    },
+    {
+      "id": "umbrel-scripts",
+      "slug": "umbrel-scripts",
+      "name": "umbrel-scripts",
+      "featured": true,
+      "category": "homelab",
+      "status": "active",
+      "createdAt": "2026-07-20",
+      "repository": "https://github.com/robferreira/umbrel-scripts",
+      "githubRepo": "umbrel-scripts",
+      "demo": null,
+      "docs": "https://github.com/robferreira/umbrel-scripts#readme",
+      "image": null,
+      "technologies": ["Shell", "UmbrelOS", "Jellyfin", "File Browser", "systemd"],
+      "description": {
+        "pt": "Coleção de scripts para automação, manutenção, configuração e integração de serviços no meu homelab com UmbrelOS, como o compartilhamento de uma mesma pasta de mídia entre File Browser e Jellyfin.",
+        "en": "Collection of scripts for automation, maintenance, configuration and service integration in my UmbrelOS homelab, such as sharing the same media folder between File Browser and Jellyfin."
+      },
+      "architecture": "umbrel",
+      "learnings": { "pt": [], "en": [] },
+      "challenges": { "pt": [], "en": [] }
+    },
+    {
+      "id": "fast-nifi",
+      "slug": "fast-nifi",
+      "name": "FAST-NIFI",
+      "featured": false,
+      "category": "data",
+      "status": "archived",
+      "createdAt": "2020-02-13",
+      "repository": "https://github.com/robferreira/FAST-NIFI",
+      "githubRepo": "FAST-NIFI",
+      "demo": null,
+      "docs": "https://github.com/robferreira/FAST-NIFI#readme",
+      "article": "https://medium.com/p/25ed21d940ca",
+      "image": null,
+      "technologies": ["Apache NiFi", "Apache Kafka", "Elasticsearch", "Kibana", "Zookeeper", "Docker Compose"],
+      "description": {
+        "pt": "Projeto de estudo de arquitetura fast data: um mini-cluster em Docker Compose com NiFi, Kafka, Schema Registry, Elasticsearch e Kibana, e um template de fluxo NiFi que recebe HTTP, publica no Kafka e indexa no Elasticsearch.",
+        "en": "Fast data architecture study: a Docker Compose mini-cluster with NiFi, Kafka, Schema Registry, Elasticsearch and Kibana, plus a NiFi flow template that receives HTTP, publishes to Kafka and indexes into Elasticsearch."
+      },
+      "architecture": "fastnifi",
+      "learnings": { "pt": [], "en": [] },
+      "challenges": { "pt": [], "en": [] }
+    }
+  ]
+}

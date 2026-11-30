@@ -7,24 +7,26 @@ Portfólio e site pessoal hospedado no [GitHub Pages](https://pages.github.com/)
 
 ## O que tem no site
 
-- **Home** — apresentação, idade dinâmica e typewriter (Dados & IA)
-- **Sobre** — biografia e cards de competências em carrossel
-- **Experiência** — timeline profissional interativa
-- **Blog** — preview dos artigos do Medium (atualização automática via RSS)
-- **Depoimentos** — marquee + formulário (Formspree), colapsável
-- **Contato** — formulário e redes sociais
+- **Home** — apresentação, visão geral, projetos, carreira, artigos, depoimentos e contato
+- **Carreira** — números e linha do tempo
+- **Projetos** — repositórios públicos
+- **RF Labs** — ferramentas e demonstrações que rodam no navegador
+- **Artigos** — prévia do Medium
+- **Meu Setup** — categorias do espaço de trabalho
+- **Terminal e busca** — paleta de comandos e terminal do portfólio
 
 ## Stack
 
-Site estático (HTML, CSS, JavaScript). Sem framework de build obrigatório para servir as páginas.
+Site estático (HTML, CSS, JavaScript), servido pelo GitHub Pages.
 
 | Parte | Tecnologia |
 | --- | --- |
-| UI | HTML + Bootstrap (legado) + tema em `css/theme-modern.css` |
-| i18n | PT/EN em `js/i18n/` |
+| UI | HTML + CSS em `css/rf/` |
+| Páginas | `scripts/build-pages.mjs` a partir de `data/` e `templates/` |
+| i18n | PT/EN em `js/rf/i18n/` |
 | Blog | RSS do Medium → `scripts/fetch-medium-posts.mjs` |
-| Depoimentos | Formspree (`js/config/testimonials.config.js`) |
-| Contato | formulário próprio + Formspree (conforme config) |
+| Depoimentos e contato | Formspree |
+| RF Labs | ferramentas no navegador, sem enviar o texto digitado |
 | CI | GitHub Actions (atualização dos posts do Medium) |
 
 ## Estrutura
@@ -84,10 +86,16 @@ No GitHub, o workflow **Update Medium posts** roda:
 - **Depoimentos:** endpoint Formspree em `js/config/testimonials.config.js`
 - **Idioma:** detectado pelo navegador / `localStorage`; troca pelo seletor PT/EN no menu
 
-## Branches
+## Branches e versões
 
 - `master` — branch publicada no GitHub Pages
-- `feat/*` / `develop` — desenvolvimento e PRs
+- `feat/*` — desenvolvimento, integrado só por pull request
+
+As versões seguem `vMAJOR.MINOR.PATCH`. A tag anotada aponta para o commit da `master` que publicou a entrega. O histórico está em `CHANGELOG.md`.
+
+- `v1.0.0` — primeiro pull request integrado à `master` (#3, 2026-07-12)
+- `v2.0.0` — `master` anterior à modernização (#21, 2026-11-25)
+- `v3.0.0` — reservada para o merge de `feat/modern`; ainda não publicada
 
 ## Licença
 
