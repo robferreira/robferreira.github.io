@@ -5,6 +5,8 @@ As versões seguem [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
 ## [Unreleased]
 
+## [3.1.0] - 2026-11-30
+
 ### Changed
 
 - Na Home, no celular, Visão geral, Projetos, Pilares, Artigos, Depoimentos e Outras formas de navegar passam a ser carrosséis horizontais. A experiência profissional permanece como está.
@@ -70,7 +72,8 @@ O pull request #1 foi fechado sem merge. O #2 entrou em `develop`, não diretame
 - Hero, redes sociais, seletor de idioma, logo e favicon.
 - Carrossel dos cards de Sobre e migração da medição para GA4.
 
-[Unreleased]: https://github.com/robferreira/robferreira.github.io/compare/v3.0.1...HEAD
+[Unreleased]: https://github.com/robferreira/robferreira.github.io/compare/v3.1.0...HEAD
+[3.1.0]: https://github.com/robferreira/robferreira.github.io/releases/tag/v3.1.0
 [3.0.1]: https://github.com/robferreira/robferreira.github.io/releases/tag/v3.0.1
 [3.0.0]: https://github.com/robferreira/robferreira.github.io/releases/tag/v3.0.0
 [2.0.0]: https://github.com/robferreira/robferreira.github.io/releases/tag/v2.0.0
