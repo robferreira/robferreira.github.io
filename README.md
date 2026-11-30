@@ -96,6 +96,7 @@ As versões seguem `vMAJOR.MINOR.PATCH`. A tag anotada aponta para o commit da `
 - `v1.0.0` — primeiro pull request integrado à `master` (#3, 2026-07-12)
 - `v2.0.0` — `master` anterior à modernização (#21, 2026-11-25)
 - `v3.0.0` — site modernizado, publicado na `master` em 2026-11-29
+- `v3.0.1` — menu do celular em tela cheia e correção do deslizar no iPhone
 
 ## Licença
 
