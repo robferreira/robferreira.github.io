@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-28",
+  "disclaimer": {
+    "pt": "Preços manuais com fonte e data. Não são cotações em tempo real. Edite os valores na ferramenta conforme necessário.",
+    "en": "Manual prices with source and date. Not real-time quotes. Edit the values in the tool as needed."
+  },
+  "currencyNote": {
+    "pt": "A cotação USD/BRL é informada manualmente pelo usuário.",
+    "en": "The USD/BRL rate is entered manually by the user."
+  },
+  "providers": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "models": [
+        {
+          "id": "gpt-4.1-mini",
+          "name": "GPT-4.1 mini",
+          "inputPerMillion": 0.4,
+          "outputPerMillion": 1.6,
+          "currency": "USD",
+          "source": "https://openai.com/api/pricing/",
+          "checkedAt": "2026-11-28",
+          "notes": "Valores publicados na página oficial de preços; confirme antes de orçar."
+        },
+        {
+          "id": "gpt-4.1",
+          "name": "GPT-4.1",
+          "inputPerMillion": 2.0,
+          "outputPerMillion": 8.0,
+          "currency": "USD",
+          "source": "https://openai.com/api/pricing/",
+          "checkedAt": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "models": [
+        {
+          "id": "claude-sonnet-4",
+          "name": "Claude Sonnet 4",
+          "inputPerMillion": 3.0,
+          "outputPerMillion": 15.0,
+          "currency": "USD",
+          "source": "https://www.anthropic.com/pricing",
+          "checkedAt": "2026-11-28"
+        },
+        {
+          "id": "claude-haiku-3.5",
+          "name": "Claude Haiku 3.5",
+          "inputPerMillion": 0.8,
+          "outputPerMillion": 4.0,
+          "currency": "USD",
+          "source": "https://www.anthropic.com/pricing",
+          "checkedAt": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "models": [
+        {
+          "id": "gemini-2.5-flash",
+          "name": "Gemini 2.5 Flash",
+          "inputPerMillion": 0.3,
+          "outputPerMillion": 2.5,
+          "currency": "USD",
+          "source": "https://ai.google.dev/pricing",
+          "checkedAt": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "custom",
+      "name": "Custom / Manual",
+      "models": [
+        {
+          "id": "custom",
+          "name": "Preços manuais",
+          "inputPerMillion": 1.0,
+          "outputPerMillion": 3.0,
+          "currency": "USD",
+          "source": "user",
+          "checkedAt": "2026-11-28",
+          "notes": "Use os campos editáveis da ferramenta."
+        }
+      ]
+    }
+  ]
+}

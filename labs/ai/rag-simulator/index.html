@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-gNOn8cytDIlxhcVJgz1qqQ6oOuE6qRM+sppWXlaUazw=' 'wasm-unsafe-eval' https://cdn.jsdelivr.net https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://formspree.io https://cdn.jsdelivr.net https://huggingface.co https://*.huggingface.co https://*.hf.co https://raw.githubusercontent.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; worker-src 'self' blob:; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io; manifest-src 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>RAG Simulator · RF Labs</title>
+  <meta name="description" content="Visualize cada etapa de um pipeline RAG: chunking, embeddings, busca, contexto e prompt.">
+  <link rel="canonical" href="https://robinsonferreira.com.br/labs/ai/rag-simulator/">
+  <meta name="theme-color" content="#0a0f1e">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Robinson Ferreira">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="RAG Simulator · RF Labs">
+  <meta property="og:description" content="Visualize cada etapa de um pipeline RAG: chunking, embeddings, busca, contexto e prompt.">
+  <meta property="og:url" content="https://robinsonferreira.com.br/labs/ai/rag-simulator/">
+  <meta property="og:image" content="https://robinsonferreira.com.br/images/hero-profile.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="576">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RAG Simulator · RF Labs">
+  <meta name="twitter:description" content="Visualize cada etapa de um pipeline RAG: chunking, embeddings, busca, contexto e prompt.">
+  <meta name="twitter:image" content="https://robinsonferreira.com.br/images/hero-profile.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
+  <link rel="apple-touch-icon" href="/images/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="alternate" type="application/rss+xml" title="Robinson Ferreira — Medium" href="https://medium.com/feed/@robinson_ferreira">
+  <script>(function(){var d=document.documentElement;try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}d.dataset.theme=t;var l=localStorage.getItem('lang');if(l==='en'){d.lang='en-US'}}catch(e){d.dataset.theme='dark'}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/css/rf/tokens.css">
+  <link rel="stylesheet" href="/css/rf/base.css">
+  <link rel="stylesheet" href="/css/rf/layout.css">
+  <link rel="stylesheet" href="/css/rf/components.css">
+  <link rel="stylesheet" href="/css/rf/pages/tools.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"RAG Simulator","description":"Visualize each step of a RAG pipeline: chunking, embeddings, retrieval, context and prompt.","url":"https://robinsonferreira.com.br/labs/ai/rag-simulator/","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Robinson Ferreira","url":"https://robinsonferreira.com.br"}}</script>
+</head>
+<body data-page="tool" data-section="labs" data-tool="rag-simulator">
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/" aria-label="Robinson Ferreira — Início">
+        <img src="/images/logo-rf-72.png" width="36" height="36" alt="">
+      </a>
+      <nav id="site-nav" class="nav" aria-label="Menu">
+        <ul class="nav-list">
+          <li><a class="icon-btn nav-home" href="/" aria-label="Início" data-i18n-attr="aria-label:nav.home;title:nav.home" title="Início"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg><span class="sr-only" data-i18n="nav.home">Início</span></a></li>
+          <li><a class="nav-link" href="/#about" data-i18n="nav.about">Sobre</a></li>
+          <li><a class="nav-link" href="/career/" data-i18n="nav.career">Carreira</a></li>
+          <li><a class="nav-link" href="/projects/" data-i18n="nav.projects">Projetos</a></li>
+          <li><a class="nav-link" href="/labs/" aria-current="page" data-i18n="nav.labs">RF Labs</a></li>
+          <li><a class="nav-link" href="/blog/" data-i18n="nav.blog">Artigos</a></li>
+          <li><a class="nav-link" href="/#testimonials" data-i18n="nav.testimonials">Depoimentos</a></li>
+          <li><a class="nav-link" href="/#contact" data-i18n="nav.contact">Contato</a></li>
+          <li class="nav-more">
+            <button type="button" class="nav-link" aria-expanded="false" aria-controls="nav-more-menu"><span data-i18n="nav.more">Explorar</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul id="nav-more-menu" class="nav-menu" hidden>
+              <li><a href="/assistant/"><strong data-i18n="nav.assistant">Robinson AI</strong><span data-i18n="nav.assistantDesc">Pergunte sobre minha trajetória</span></a></li>
+              <li><a href="/labs/ai/"><strong data-i18n="nav.ai">AI Playground</strong><span data-i18n="nav.aiDesc">Ferramentas educacionais de IA</span></a></li>
+              <li><a href="/now/"><strong data-i18n="nav.now">Now</strong><span data-i18n="nav.nowDesc">O que estou fazendo agora</span></a></li>
+              <li><a href="/setup/"><strong data-i18n="nav.setup">Meu Setup</strong><span data-i18n="nav.setupDesc">Tecnologia do meu dia a dia</span></a></li>
+              <li><a href="/architecture/"><strong data-i18n="nav.architecture">Arquitetura</strong><span data-i18n="nav.architectureDesc">Diagramas interativos</span></a></li>
+              <li><a href="/graph/"><strong data-i18n="nav.graph">Knowledge Graph</strong><span data-i18n="nav.graphDesc">Competências conectadas</span></a></li>
+              <li><a href="/terminal/"><strong data-i18n="nav.terminal">Terminal</strong><span data-i18n="nav.terminalDesc">Explore via linha de comando</span></a></li>
+              <li><a href="/resume/"><strong data-i18n="nav.resume">Currículo</strong><span data-i18n="nav.resumeDesc">Versão para impressão/PDF</span></a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-action="palette" aria-label="Abrir busca e comandos (Ctrl+K)" data-i18n-attr="aria-label:nav.searchAria;title:nav.searchAria" title="Abrir busca e comandos (Ctrl+K)"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+        <button type="button" class="icon-btn" data-action="terminal" aria-label="Abrir terminal" data-i18n-attr="aria-label:palette.openTerminal;title:palette.openTerminal" title="Abrir terminal"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 17 6-6-6-6M12 19h8"/></svg></button>
+        <button type="button" class="icon-btn lang-btn" data-action="lang" aria-label="EN, Switch to English" data-i18n-attr="aria-label:nav.langToggle;title:nav.langToggle" title="EN, Switch to English"><span data-i18n="nav.langShort">EN</span></button>
+        <button type="button" class="icon-btn" data-action="theme" aria-label="Alternar tema claro/escuro" data-i18n-attr="aria-label:nav.themeToggle;title:nav.themeToggle" title="Alternar tema claro/escuro" aria-pressed="false"><svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button>
+        <button type="button" class="icon-btn nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menu"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+<main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <nav aria-label="Breadcrumb"><ol class="breadcrumbs"><li><a href="/labs/" data-i18n="nav.labs">RF Labs</a></li><li><a href="/labs/ai/" data-i18n="nav.ai">AI Playground</a></li><li aria-current="page">RAG Simulator</li></ol></nav>
+        
+        
+        <h1>RAG Simulator</h1>
+        <p>Visualize cada etapa de um pipeline RAG: chunking, embeddings, busca, contexto e prompt.</p>
+        <div id="page-hero-extra"></div>
+      </div>
+    </section>
+    <div class="container section-sm" id="tool-root" data-tool="rag-simulator" aria-live="polite"><div class="tool-loading"><span class="spinner" aria-hidden="true"></span></div></div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="stack-sm">
+          <a class="brand" href="/"><img src="/images/logo-rf-72.png" width="36" height="36" alt=""><span class="brand-name">Robinson Ferreira</span></a>
+          <p data-i18n="footer.tagline">Dados, arquitetura e inteligência artificial. Site estático, ferramentas locais e código aberto.</p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.explore">Explorar</h2>
+          <ul>
+            <li><a href="/career/" data-i18n="nav.career">Carreira</a></li>
+            <li><a href="/projects/" data-i18n="nav.projects">Projetos</a></li>
+            <li><a href="/blog/" data-i18n="nav.blog">Artigos</a></li>
+            <li><a href="/now/" data-i18n="nav.now">Now</a></li>
+            <li><a href="/resume/" data-i18n="nav.resume">Currículo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 data-i18n="footer.labs">RF Labs</h2>
+          <ul>
+            <li><a href="/labs/" data-i18n="nav.labs">RF Labs</a></li>
+            <li><a href="/labs/ai/" data-i18n="nav.ai">AI Playground</a></li>
+            <li><a href="/assistant/" data-i18n="nav.assistant">Robinson AI</a></li>
+            <li><a href="/architecture/" data-i18n="nav.architecture">Arquitetura</a></li>
+            <li><a href="/graph/" data-i18n="nav.graph">Knowledge Graph</a></li>
+            <li><a href="/terminal/" data-i18n="nav.terminal">Terminal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 data-i18n="footer.site">Site</h2>
+          <ul>
+            <li><a href="/changelog/" data-i18n="nav.changelog">Changelog</a></li>
+            <li><a href="/status/" data-i18n="nav.status">Status</a></li>
+            <li><a href="https://github.com/robferreira/robferreira.github.io" data-i18n="footer.source">Código-fonte</a></li>
+            <li><a href="https://medium.com/feed/@robinson_ferreira" data-i18n="footer.rss">RSS dos artigos</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Robinson Ferreira. <span data-i18n="footer.rights">Todos os direitos reservados.</span></span>
+        <span data-i18n="footer.builtWith">Hospedado no GitHub Pages · sem rastreamento do conteúdo digitado nas ferramentas</span>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="/js/rf/pages/tool.js"></script>
+</body>
+</html>

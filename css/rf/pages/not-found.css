@@ -1,0 +1,17 @@
+.not-found {
+  padding-block: calc(var(--header-height) + var(--space-16)) var(--space-16);
+}
+
+.nf-terminal {
+  margin-bottom: var(--space-8);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-code-bg);
+  color: var(--color-text-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+}
+
+.nf-prompt { color: var(--color-accent); }
+.nf-error { color: var(--color-danger); }

@@ -1,0 +1,22 @@
+---
+description: Capas e categorias de Meu Setup. Use ao publicar ou alterar categorias, cards, heros ou ilustrações do setup.
+globs: data/setup.json,js/rf/components/setup-*.js,js/rf/pages/setup*.js,css/rf/pages/setup.css,scripts/build-pages.mjs
+alwaysApply: false
+---
+
+# Meu Setup — capas e categorias
+
+A capa de cada categoria segue `coverPriority` (padrão: `photo`, `collage`, `illustration`, `gradient`). A primeira fonte disponível vence. Defina `coverType` nos dados; não crie um visual novo por categoria.
+
+- `photo`: fotografia em `coverImage`. Monitores e Iluminação permanecem assim.
+- `collage`: composição local de thumbnails autorais, quando `coverType` é `collage`. Periféricos não usa foto: fica na ilustração, como as categorias sem imagem.
+- `illustration`: SVG em `js/rf/components/setup-illustrations.js`, uma cena por `id` da categoria. É a capa quando não há foto nem colagem.
+- `gradient`: último recurso, ou quando `coverType` é `gradient`.
+
+Ilustrações são SVG inline, geométricas, com gradiente e sombra suave, nas cores do tema escuro. Sem imagem externa e sem arte gerada. Servem no card e no hero full-width. Foto e colagem podem abrir no lightbox; ilustração e gradiente não.
+
+O card aprovado continua igual: imagem ou ilustração preenchendo a área, overlay, ícone no canto superior esquerdo, título e descrição sobrepostos, altura compacta, card inteiro clicável quando `status` é `published`.
+
+A grade de categorias é 3 colunas no desktop, 2 até 1023px e 1 até 767px.
+
+Não invente marca, modelo, especificação ou link de compra. Preserve as URLs de afiliados já publicadas. Equipamento novo só entra com texto e links confirmados pelo autor.

@@ -1,0 +1,248 @@
+<main id="main" tabindex="-1">
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <span id="home-section" class="anchor-alias" aria-hidden="true"></span>
+    <div class="hero-media">
+      <img src="/images/hero-profile.png" width="1024" height="576" alt="Foto de Robinson Ferreira" data-i18n-attr="alt:home.photoAlt" fetchpriority="high" decoding="async">
+    </div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow">
+          <span class="pulse" aria-hidden="true"></span>
+          <span data-i18n="home.greeting">Olá! Eu sou</span>
+        </p>
+        <h1 id="hero-title">Robinson Ferreira</h1>
+        <p class="hero-role">
+          <span data-profile="headline">Dados &amp; IA</span>
+          <span class="hero-sep" aria-hidden="true">·</span>
+          <span class="hero-typewriter" id="typewriter" aria-hidden="true"></span>
+          <span class="sr-only" id="typewriter-sr"></span>
+        </p>
+        <p class="hero-current" id="hero-current" hidden></p>
+        <p class="hero-bio" id="hero-bio">{{BIO}}</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="/projects/">{{ICON_FOLDER}}<span data-i18n="home.ctaProjects">Explorar projetos</span></a>
+          <a class="btn btn-lg" href="/labs/">{{ICON_LABS}}<span data-i18n="home.ctaLabs">Acessar RF Labs</span></a>
+          <a class="btn btn-ghost btn-lg" href="/assistant/">{{ICON_BOT}}<span data-i18n="home.ctaAssistant">Conversar com Robinson AI</span></a>
+        </div>
+        <ul class="hero-links" id="hero-links" aria-label="Links profissionais">{{SOCIAL_LINKS}}</ul>
+        <div class="hero-shortcuts" aria-hidden="true">
+          <span><kbd data-kbd-mod>Ctrl</kbd><kbd>K</kbd> <span data-i18n="palette.title">Busca e comandos</span></span>
+          <span><kbd>`</kbd> <span data-i18n="nav.terminal">Terminal</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="overview" aria-labelledby="overview-title">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 id="overview-title" data-i18n="home.overview.eyebrow">Visão geral</h2>
+        </div>
+      </div>
+      <div class="bento" id="home-bento">
+        <article class="card span-12 now-card" aria-labelledby="now-title">
+          <p class="card-label" data-i18n="home.now.eyebrow">Now</p>
+          <h3 id="now-title" class="card-title" data-i18n="home.now.title">O que estou fazendo agora</h3>
+          <div id="now-summary"></div>
+          <div class="card-footer"><a class="btn btn-sm" href="/now/"><span data-i18n="home.now.more">Ver página Now</span>{{ICON_ARROW}}</a></div>
+        </article>
+
+        <article class="card span-7 activity-card" aria-labelledby="activity-title">
+          <div class="row-between">
+            <div>
+              <p class="card-label" data-i18n="home.activity.eyebrow">Developer Activity</p>
+              <h3 id="activity-title" class="card-title" data-i18n="home.activity.title">Atividade pública no GitHub</h3>
+            </div>
+            <a class="btn btn-sm" href="https://github.com/robferreira" target="_blank" rel="noopener noreferrer">{{ICON_GITHUB}}<span data-i18n="home.activity.profile">Ver perfil</span></a>
+          </div>
+          <div id="github-activity"></div>
+        </article>
+        <article class="card span-5 labs-card" aria-labelledby="labs-title">
+          <p class="card-label" data-i18n="home.labs.eyebrow">RF Labs</p>
+          <h3 id="labs-title" class="card-title" data-i18n="home.labs.title">Ferramentas que rodam no seu navegador</h3>
+          <p class="card-text" data-i18n="home.labs.text">Developer tools e AI Playground com processamento local: nada do que você digita é enviado a servidores.</p>
+          <ul class="labs-mini" id="labs-mini"></ul>
+          <div class="card-footer"><a class="btn btn-sm btn-primary" href="/labs/"><span data-i18n="home.labs.cta">Abrir RF Labs</span>{{ICON_ARROW}}</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="featured" aria-labelledby="featured-title">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow" data-i18n="home.featured.eyebrow">Projetos</p>
+          <h2 id="featured-title" data-i18n="home.featured.title">Projetos em destaque</h2>
+        </div>
+        <a class="btn" href="/projects/"><span data-i18n="home.featured.all">Todos os projetos</span>{{ICON_ARROW}}</a>
+      </div>
+      <div class="grid grid-3" id="featured-projects"></div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <span id="about-section" class="anchor-alias" aria-hidden="true"></span>
+    <div class="container about-grid">
+      <div class="about-photo">
+        <img src="/images/about-profile.png" alt="" width="640" height="800" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <p class="eyebrow" data-i18n="home.about.eyebrow">Sobre</p>
+        <h2 id="about-title" data-i18n="home.about.title">Sobre mim</h2>
+        <div class="about-text" id="about-text">{{ABOUT}}</div>
+      </div>
+    </div>
+    <div class="container">
+      <h3 class="sr-only" data-i18n="home.about.pillars">Pilares de atuação</h3>
+      <div class="grid grid-3 pillars" id="pillars">{{PILLARS}}</div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="career" aria-labelledby="career-title">
+    <span id="professional-experience" class="anchor-alias" aria-hidden="true"></span>
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow" data-i18n="home.career.eyebrow">Carreira</p>
+          <h2 id="career-title" data-i18n="home.career.title">Experiência profissional</h2>
+          <p data-i18n="home.career.subtitle">Cada empresa teve um papel importante no meu desenvolvimento profissional e pessoal.</p>
+        </div>
+        <a class="btn" href="/career/"><span data-i18n="home.career.full">Ver carreira completa</span>{{ICON_ARROW}}</a>
+      </div>
+      <div id="timeline"></div>
+    </div>
+  </section>
+
+  <section class="section" id="articles" aria-labelledby="articles-title">
+    <span id="blog-section" class="anchor-alias" aria-hidden="true"></span>
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow" data-i18n="home.articles.eyebrow">Artigos</p>
+          <h2 id="articles-title" data-i18n="home.articles.title">Últimos artigos</h2>
+        </div>
+        <a class="btn" href="/blog/"><span data-i18n="home.articles.all">Todos os artigos</span>{{ICON_ARROW}}</a>
+      </div>
+      <div class="grid grid-3" id="latest-articles"></div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="explore" aria-labelledby="explore-title">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow" data-i18n="home.explore.eyebrow">Explore</p>
+          <h2 id="explore-title" data-i18n="home.explore.title">Outras formas de navegar</h2>
+        </div>
+      </div>
+      <div class="bento">
+        <a class="card card-interactive span-3 explore-card" href="/assistant/">
+          <span class="card-icon">{{ICON_BOT}}</span>
+          <strong>Robinson AI</strong>
+          <span class="card-text" data-i18n="home.explore.assistant">Pergunte ao Robinson AI sobre minha trajetória, com fontes.</span>
+        </a>
+        <a class="card card-interactive span-3 explore-card" href="/terminal/">
+          <span class="card-icon">{{ICON_TERMINAL}}</span>
+          <strong data-i18n="nav.terminal">Terminal</strong>
+          <span class="card-text" data-i18n="home.explore.terminal">Prefere a linha de comando? Pressione ` ou abra o terminal.</span>
+        </a>
+        <button type="button" class="card card-interactive span-3 explore-card" data-action="palette">
+          <span class="card-icon">{{ICON_COMMAND}}</span>
+          <strong>Command Palette</strong>
+          <span class="card-text" data-i18n="home.explore.palette">Use Ctrl/⌘ + K para buscar qualquer coisa no site.</span>
+        </button>
+        <a class="card card-interactive span-3 explore-card" href="/graph/">
+          <span class="card-icon">{{ICON_NETWORK}}</span>
+          <strong>Knowledge Graph</strong>
+          <span class="card-text" data-i18n="home.explore.graph">Veja como competências, projetos e experiências se conectam.</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="testimonials" aria-labelledby="testimonials-title">
+    <span id="testimonials-section" class="anchor-alias" aria-hidden="true"></span>
+    <div class="container testimonials-intro">
+      <div>
+        <p class="eyebrow" data-i18n="home.testimonials.eyebrow">Depoimentos</p>
+        <h2 id="testimonials-title" data-i18n="home.testimonials.title">O que dizem sobre o meu trabalho</h2>
+        <p class="text-muted" data-i18n="home.testimonials.subtitle">Se você trabalha ou já trabalhou comigo, ficarei muito feliz em receber seu depoimento ou feedback.</p>
+      </div>
+      <div class="card testimonial-form-card">
+        <button type="button" class="btn testimonial-toggle" id="testimonial-toggle" aria-expanded="false" aria-controls="testimonial-collapse">
+          <span data-i18n="home.testimonials.form.openCta">Deixar meu depoimento</span>{{ICON_CHEVRON}}
+        </button>
+        <div id="testimonial-collapse" hidden>
+          <form id="testimonial-form" class="stack" novalidate>
+            <div class="field">
+              <label class="label" for="testimonial-name" data-i18n="home.testimonials.form.nameLabel">Nome</label>
+              <input class="input" type="text" id="testimonial-name" name="name" autocomplete="name" required aria-describedby="testimonial-name-error" data-i18n-attr="placeholder:home.testimonials.form.namePlaceholder" placeholder="Seu nome">
+              <p class="field-error" id="testimonial-name-error" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <label class="label" for="testimonial-quote" data-i18n="home.testimonials.form.quoteLabel">Depoimento</label>
+              <textarea class="textarea" id="testimonial-quote" name="quote" rows="4" maxlength="240" required aria-describedby="testimonial-quote-error testimonial-quote-count" data-i18n-attr="placeholder:home.testimonials.form.quotePlaceholder" placeholder="Escreva seu depoimento (até 240 caracteres)"></textarea>
+              <p class="hint" id="testimonial-quote-count" hidden></p>
+              <p class="field-error" id="testimonial-quote-error" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <label class="label" for="testimonial-linkedin" data-i18n="home.testimonials.form.linkedinLabel">LinkedIn (opcional)</label>
+              <div class="input-prefix">
+                <span aria-hidden="true">linkedin.com/in/</span>
+                <input class="input" type="text" id="testimonial-linkedin" name="linkedin_slug" autocomplete="username" spellcheck="false" aria-describedby="testimonial-linkedin-hint" data-i18n-attr="placeholder:home.testimonials.form.linkedinPlaceholder" placeholder="seu-usuario">
+              </div>
+              <p class="hint" id="testimonial-linkedin-hint" data-i18n="home.testimonials.form.linkedinHint">Informe apenas o usuário do perfil.</p>
+            </div>
+            <div class="honeypot" aria-hidden="true">
+              <label for="testimonial-website">Website</label>
+              <input type="text" id="testimonial-website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="notice" id="testimonial-status" role="status" tabindex="-1" hidden></div>
+            <button type="submit" class="btn btn-primary" id="testimonial-submit"><span data-i18n="home.testimonials.form.submit">Enviar depoimento</span></button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="testimonials-marquee" id="testimonials-marquee"></div>
+  </section>
+
+  <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+    <span id="contact-section" class="anchor-alias" aria-hidden="true"></span>
+    <div class="container contact-grid">
+      <div class="contact-aside">
+        <p class="eyebrow" data-i18n="home.contact.eyebrow">Contato</p>
+        <h2 id="contact-title" data-i18n="home.contact.title">Fale comigo</h2>
+        <p class="text-muted" data-i18n="home.contact.subtitle">Além das redes sociais, você pode entrar em contato por este formulário.</p>
+        <ul class="hero-links">{{SOCIAL_LINKS}}</ul>
+        <a class="btn btn-sm" href="/labs/tools/contact-card/">{{ICON_QR}}<span data-i18n="home.contact.vcard">Baixar cartão de contato</span></a>
+        <img class="contact-photo" src="/images/contact-profile.png" alt="" width="640" height="480" loading="lazy" decoding="async">
+      </div>
+      <form id="contact-form" class="card stack" novalidate>
+        <div class="field">
+          <label class="label" for="contact-name" data-i18n="home.contact.form.nameLabel">Nome</label>
+          <input class="input" type="text" id="contact-name" name="name" autocomplete="name" data-i18n-attr="placeholder:home.contact.form.namePlaceholder" placeholder="Como posso chamar você?">
+        </div>
+        <div class="field">
+          <label class="label" for="contact-email" data-i18n="home.contact.form.emailLabel">E-mail</label>
+          <input class="input" type="email" id="contact-email" name="email" autocomplete="email" required aria-describedby="contact-email-error" data-i18n-attr="placeholder:home.contact.form.emailPlaceholder" placeholder="seuemail@exemplo.com">
+          <p class="field-error" id="contact-email-error" role="alert" hidden></p>
+        </div>
+        <div class="field">
+          <label class="label" for="contact-message" data-i18n="home.contact.form.messageLabel">Mensagem</label>
+          <textarea class="textarea" id="contact-message" name="message" rows="5" required aria-describedby="contact-message-error contact-message-count" data-i18n-attr="placeholder:home.contact.form.messagePlaceholder" placeholder="Escreva sua mensagem..."></textarea>
+          <p class="hint" id="contact-message-count" hidden></p>
+          <p class="field-error" id="contact-message-error" role="alert" hidden></p>
+        </div>
+        <div class="honeypot" aria-hidden="true">
+          <label for="contact-website">Website</label>
+          <input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="notice" id="contact-status" role="status" tabindex="-1" hidden></div>
+        <button type="submit" class="btn btn-primary btn-lg" id="contact-submit">{{ICON_SEND}}<span data-i18n="home.contact.form.submit">Enviar mensagem</span></button>
+        <p class="hint" data-i18n="home.contact.form.privacy">Seus dados serão utilizados somente para responder ao seu contato.</p>
+      </form>
+    </div>
+  </section>
+</main>

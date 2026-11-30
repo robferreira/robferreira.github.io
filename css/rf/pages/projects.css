@@ -1,0 +1,10 @@
+/* Projects listing uses shared card/grid components. */
+
+.projects-filters {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.projects-filters .chip-list {
+  align-items: flex-start;
+}
