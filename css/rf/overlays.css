@@ -203,6 +203,13 @@
   outline: none;
 }
 
+@media (max-width: 640px) {
+  .term-input {
+    min-height: 44px;
+    font-size: 1rem;
+  }
+}
+
 .terminal a {
   color: var(--term-link);
 }

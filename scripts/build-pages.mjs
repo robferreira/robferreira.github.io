@@ -520,7 +520,8 @@ emit('sitemap.xml', sitemapBody(sameUrls ? lastmod : today));
 let stale = [];
 for (const [file, content] of outputs) {
   const current = existsSync(file) ? readFileSync(file, 'utf8') : null;
-  if (current === content) continue;
+  const normalize = (value) => value.replace(/\r\n/g, '\n');
+  if (current != null && normalize(current) === normalize(content)) continue;
   if (CHECK) {
     stale.push(file.replace(ROOT, ''));
     continue;

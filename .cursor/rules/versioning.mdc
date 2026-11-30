@@ -1,0 +1,20 @@
+---
+description: Versionamento SemVer, branches e publicação no GitHub Pages
+alwaysApply: true
+---
+
+# Versionamento e publicação
+
+Use Semantic Versioning `vMAJOR.MINOR.PATCH`. Não crie uma versão nova a cada commit.
+
+- MAJOR: reformulação estrutural ou mudança incompatível.
+- MINOR: funcionalidade compatível, ferramenta, categoria ou expansão.
+- PATCH: correção, responsividade, ajuste pontual ou conteúdo.
+
+A tag anotada só aponta para um commit já integrado na `master`. Não tage a feature branch. Não publique `v3.0.0` antes do merge de `feat/modern`.
+
+Não sobrescreva, apague ou renomeie tags. Não faça force push e não reescreva o histórico.
+
+O trabalho entra por pull request. A `master` é a branch do GitHub Pages. Atualize `CHANGELOG.md` na entrega e só então mova `Unreleased` para a versão publicada.
+
+Mantenha o site mobile first, sem rolagem horizontal. Preserve links de afiliados originais e o processamento local do RF Labs.

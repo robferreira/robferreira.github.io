@@ -406,6 +406,22 @@ button.chip:hover {
   tab-size: 2;
 }
 
+@media (max-width: 640px) {
+  .input,
+  .select,
+  .textarea,
+  .btn-sm,
+  button.chip {
+    min-height: 40px;
+  }
+
+  .input,
+  .select,
+  .textarea {
+    font-size: 1rem;
+  }
+}
+
 .select {
   appearance: none;
   padding-right: var(--space-8);
