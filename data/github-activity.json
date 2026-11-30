@@ -1,9 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T01:34:46.057Z",
+  "generatedAt": "2026-11-30T01:52:10.283Z",
   "source": "https://api.github.com/users/robferreira/events/public",
   "note": "A API de eventos públicos cobre apenas os últimos 90 dias.",
   "events": [
+    {
+      "id": "21680354539",
+      "createdAt": "2026-11-30T01:51:56Z",
+      "kind": "pull_request",
+      "repo": "robferreira/robferreira.github.io",
+      "action": "merged"
+    },
+    {
+      "id": "21680340801",
+      "createdAt": "2026-11-30T01:51:43Z",
+      "kind": "pull_request",
+      "repo": "robferreira/robferreira.github.io",
+      "action": "opened"
+    },
     {
       "id": "21678878230",
       "createdAt": "2026-11-30T01:25:30Z",
