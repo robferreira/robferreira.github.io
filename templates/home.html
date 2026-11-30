@@ -40,7 +40,8 @@
           <h2 id="overview-title" data-i18n="home.overview.eyebrow">Visão geral</h2>
         </div>
       </div>
-      <div class="bento" id="home-bento">
+      <div class="card-carousel-wrap">
+      <div class="bento card-carousel" id="home-bento" data-card-carousel aria-labelledby="overview-title">
         <article class="card span-12 now-card" aria-labelledby="now-title">
           <p class="card-label" data-i18n="home.now.eyebrow">Now</p>
           <h3 id="now-title" class="card-title" data-i18n="home.now.title">O que estou fazendo agora</h3>
@@ -66,6 +67,7 @@
           <div class="card-footer"><a class="btn btn-sm btn-primary" href="/labs/"><span data-i18n="home.labs.cta">Abrir RF Labs</span>{{ICON_ARROW}}</a></div>
         </article>
       </div>
+      </div>
     </div>
   </section>
 
@@ -78,7 +80,9 @@
         </div>
         <a class="btn" href="/projects/"><span data-i18n="home.featured.all">Todos os projetos</span>{{ICON_ARROW}}</a>
       </div>
-      <div class="grid grid-3" id="featured-projects"></div>
+      <div class="card-carousel-wrap">
+        <div class="grid grid-3 card-carousel" id="featured-projects" data-card-carousel aria-labelledby="featured-title"></div>
+      </div>
     </div>
   </section>
 
@@ -95,8 +99,10 @@
       </div>
     </div>
     <div class="container">
-      <h3 class="sr-only" data-i18n="home.about.pillars">Pilares de atuação</h3>
-      <div class="grid grid-3 pillars" id="pillars">{{PILLARS}}</div>
+      <h3 class="sr-only" id="pillars-title" data-i18n="home.about.pillars">Pilares de atuação</h3>
+      <div class="card-carousel-wrap">
+        <div class="grid grid-3 pillars card-carousel" id="pillars" data-card-carousel aria-labelledby="pillars-title">{{PILLARS}}</div>
+      </div>
     </div>
   </section>
 
@@ -125,7 +131,9 @@
         </div>
         <a class="btn" href="/blog/"><span data-i18n="home.articles.all">Todos os artigos</span>{{ICON_ARROW}}</a>
       </div>
-      <div class="grid grid-3" id="latest-articles"></div>
+      <div class="card-carousel-wrap">
+        <div class="grid grid-3 card-carousel" id="latest-articles" data-card-carousel aria-labelledby="articles-title"></div>
+      </div>
     </div>
   </section>
 
@@ -137,27 +145,10 @@
           <h2 id="explore-title" data-i18n="home.explore.title">Outras formas de navegar</h2>
         </div>
       </div>
-      <div class="bento">
-        <a class="card card-interactive span-3 explore-card" href="/assistant/">
-          <span class="card-icon">{{ICON_BOT}}</span>
-          <strong>Robinson AI</strong>
-          <span class="card-text" data-i18n="home.explore.assistant">Pergunte ao Robinson AI sobre minha trajetória, com fontes.</span>
-        </a>
-        <a class="card card-interactive span-3 explore-card" href="/terminal/">
-          <span class="card-icon">{{ICON_TERMINAL}}</span>
-          <strong data-i18n="nav.terminal">Terminal</strong>
-          <span class="card-text" data-i18n="home.explore.terminal">Prefere a linha de comando? Pressione ` ou abra o terminal.</span>
-        </a>
-        <button type="button" class="card card-interactive span-3 explore-card" data-action="palette">
-          <span class="card-icon">{{ICON_COMMAND}}</span>
-          <strong>Command Palette</strong>
-          <span class="card-text" data-i18n="home.explore.palette">Use Ctrl/⌘ + K para buscar qualquer coisa no site.</span>
-        </button>
-        <a class="card card-interactive span-3 explore-card" href="/graph/">
-          <span class="card-icon">{{ICON_NETWORK}}</span>
-          <strong>Knowledge Graph</strong>
-          <span class="card-text" data-i18n="home.explore.graph">Veja como competências, projetos e experiências se conectam.</span>
-        </a>
+      <div class="card-carousel-wrap">
+        <div class="bento card-carousel" id="explore-cards" data-card-carousel aria-labelledby="explore-title">
+        {{EXPLORE_CARDS}}
+        </div>
       </div>
     </div>
   </section>

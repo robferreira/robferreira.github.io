@@ -11,6 +11,7 @@ import { projectCard, articleCard, bindImageFallbacks } from '../components/card
 import { activityPanel } from '../components/github.js';
 import { mountContactForm, mountTestimonialForm } from '../components/forms.js';
 import { mountTestimonials } from '../components/testimonials.js';
+import { mountResponsiveCardCarousels } from '../components/card-carousel.js';
 import { createTypewriter } from '../components/typewriter.js';
 
 boot(homeStrings, labsStrings);
@@ -76,6 +77,7 @@ function renderAll() {
   renderArticles();
   renderLabs();
   renderActivity();
+  mountResponsiveCardCarousels();
 }
 
 renderAll();

@@ -5,6 +5,11 @@ As versões seguem [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
 ## [Unreleased]
 
+### Changed
+
+- Na Home, no celular, Visão geral, Projetos, Pilares, Artigos, Depoimentos e Outras formas de navegar passam a ser carrosséis horizontais. A experiência profissional permanece como está.
+- Em Outras formas de navegar, o Terminal fica primeiro e o Robinson AI por último.
+
 ## [3.0.1] - 2026-11-29
 
 ### Fixed

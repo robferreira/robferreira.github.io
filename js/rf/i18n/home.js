@@ -68,6 +68,10 @@ export default {
         palette: 'Use Ctrl/⌘ + K para buscar qualquer coisa no site.',
         graph: 'Veja como competências, projetos e experiências se conectam.'
       },
+      carousel: {
+        position: 'Posição no carrossel',
+        goto: 'Ir para o item {n}'
+      },
       about: {
         eyebrow: 'Sobre',
         title: 'Sobre mim',
@@ -206,6 +210,10 @@ export default {
         terminal: 'Prefer the command line? Press ` or open the terminal.',
         palette: 'Use Ctrl/⌘ + K to search anything on the site.',
         graph: 'See how skills, projects and experiences connect.'
+      },
+      carousel: {
+        position: 'Carousel position',
+        goto: 'Go to item {n}'
       },
       about: {
         eyebrow: 'About',

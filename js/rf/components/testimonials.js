@@ -1,6 +1,7 @@
 import { html, render, safeUrl } from '../core/dom.js';
 import { ic } from '../core/icons.js';
 import { t, pick, onChange } from '../core/i18n.js';
+import { CARD_CAROUSEL_QUERY, mountResponsiveCardCarousels } from './card-carousel.js';
 
 const initials = (name) => String(name || '?').trim().split(/\s+/).slice(0, 2).map((p) => p[0].toUpperCase()).join('');
 
@@ -33,8 +34,14 @@ export function mountTestimonials(container, data) {
   const items = data?.testimonials || [];
   if (!container || !items.length) return;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const mobile = window.matchMedia(CARD_CAROUSEL_QUERY);
 
   const draw = () => {
+    if (mobile.matches) {
+      render(container, html`<div class="card-carousel" data-card-carousel aria-labelledby="testimonials-title">${items.map((i) => card(i))}</div>`);
+      mountResponsiveCardCarousels(container);
+      return;
+    }
     if (reduced) {
       render(container, html`<div class="marquee-row is-static">${items.map((i) => card(i))}</div>`);
       return;
@@ -47,4 +54,5 @@ export function mountTestimonials(container, data) {
   };
   draw();
   onChange(draw);
+  mobile.addEventListener('change', draw);
 }

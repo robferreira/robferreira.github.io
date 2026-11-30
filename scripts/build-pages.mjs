@@ -15,6 +15,7 @@ import coreStrings from '../js/rf/i18n/core.js';
 import { icon } from '../js/rf/core/icons.js';
 import { illustrationMarkup, resolveCover } from '../js/rf/components/setup-illustrations.js';
 import { ageOn } from '../js/rf/lib/dates.js';
+import { exploreCards } from '../js/rf/home/explore-cards.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CHECK = process.argv.includes('--check');
@@ -243,6 +244,25 @@ const personLd = {
   sameAs: profile.links.map((l) => l.url).filter((u) => !u.includes('link.robinsonferreira'))
 };
 
+function exploreMarkup() {
+  return exploreCards.map((card) => {
+    const title = card.titleKey
+      ? `<strong data-i18n="${card.titleKey}">${esc(card.title)}</strong>`
+      : `<strong>${esc(card.title)}</strong>`;
+    const body = `<span class="card-icon">${icon(card.icon)}</span>
+          ${title}
+          <span class="card-text" data-i18n="${card.textKey}">${esc(card.text)}</span>`;
+    if (card.tag === 'button') {
+      return `<button type="button" class="card card-interactive span-3 explore-card" data-action="${esc(card.action)}">
+          ${body}
+        </button>`;
+    }
+    return `<a class="card card-interactive span-3 explore-card" href="${esc(card.href)}">
+          ${body}
+        </a>`;
+  }).join('\n        ');
+}
+
 function homeBody() {
   const tpl = readFileSync(join(ROOT, 'templates', 'home.html'), 'utf8');
   const age = ageOn(profile.birthDate);
@@ -261,7 +281,8 @@ function homeBody() {
     ICON_NETWORK: icon('network'),
     ICON_CHEVRON: icon('chevronDown'),
     ICON_QR: icon('qr'),
-    ICON_SEND: icon('send')
+    ICON_SEND: icon('send'),
+    EXPLORE_CARDS: exploreMarkup()
   };
   return tpl.replace(/\{\{(\w+)\}\}/g, (m, key) => (key in replacements ? replacements[key] : m));
 }

@@ -784,3 +784,100 @@
     display: none;
   }
 }
+
+/* Card carousels — somente no mobile, abaixo de --bp-md (768px). */
+body[data-page='home'] .card-carousel-wrap {
+  min-width: 0;
+  max-width: 100%;
+}
+
+body[data-page='home'] .card-carousel-dots {
+  display: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 767px) {
+  body[data-page='home'] .card-carousel {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  body[data-page='home'] .card-carousel::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  body[data-page='home'] .card-carousel > * {
+    flex: 0 0 calc(100% - 3.25rem);
+    width: calc(100% - 3.25rem);
+    max-width: calc(100% - 3.25rem);
+    min-width: 0;
+    scroll-snap-align: start;
+    scroll-snap-stop: normal;
+  }
+
+  body[data-page='home'] .card-carousel > :only-child {
+    flex-basis: 100%;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  body[data-page='home'] .card-carousel-dots:not([hidden]) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: var(--space-3);
+  }
+
+  body[data-page='home'] .card-carousel-dot {
+    display: inline-grid;
+    place-items: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-full);
+    background: transparent;
+  }
+
+  body[data-page='home'] .card-carousel-dot::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: var(--radius-full);
+    background: var(--color-border-strong);
+    transition: width var(--duration-base) var(--ease-out), background-color var(--duration-base) ease;
+  }
+
+  body[data-page='home'] .card-carousel-dot[aria-current='true']::before {
+    width: 16px;
+    background: var(--color-accent);
+  }
+
+  body[data-page='home'] .testimonials-marquee {
+    display: block;
+    overflow: visible;
+    mask-image: none;
+    -webkit-mask-image: none;
+    padding-inline: var(--space-5);
+  }
+}
+
+@media (max-width: 767px) and (prefers-reduced-motion: reduce) {
+  body[data-page='home'] .card-carousel-dot::before {
+    transition: none;
+  }
+}
