@@ -54,7 +54,7 @@ export default {
       searchAria: 'Abrir busca e comandos (Ctrl+K)',
       terminalAria: 'Abrir terminal',
       themeToggle: 'Alternar tema claro/escuro',
-      langToggle: 'Switch to English',
+      langToggle: 'EN, Switch to English',
       langShort: 'EN'
     },
     footer: {
@@ -204,7 +204,7 @@ export default {
       searchAria: 'Open search and commands (Ctrl+K)',
       terminalAria: 'Open terminal',
       themeToggle: 'Toggle light/dark theme',
-      langToggle: 'Mudar para Português',
+      langToggle: 'PT, Mudar para Português',
       langShort: 'PT'
     },
     footer: {

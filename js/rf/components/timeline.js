@@ -83,7 +83,7 @@ export function mountTimeline(container, career) {
     render(container, html`
       <p class="timeline-summary">${t('home.career.summary', { companies: metrics.companies, duration: formatDuration(metrics.totalMonths, durationWords()) })}</p>
       <ol class="timeline">${jobs.map((job) => html`<li>
-        <button type="button" class="timeline-row" data-job="${job.id}" aria-label="${t('home.career.details', { company: job.company })}">
+        <button type="button" class="timeline-row" data-job="${job.id}">
           <img class="timeline-logo" src="${job.logo}" alt="" width="48" height="48" loading="lazy">
           <span>
             <span class="timeline-company">${job.company}${job.end ? '' : html`<span class="badge badge-success">${t('home.career.active')}</span>`}</span>
