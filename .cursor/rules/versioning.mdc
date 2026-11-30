@@ -11,7 +11,7 @@ Use Semantic Versioning `vMAJOR.MINOR.PATCH`. Não crie uma versão nova a cada 
 - MINOR: funcionalidade compatível, ferramenta, categoria ou expansão.
 - PATCH: correção, responsividade, ajuste pontual ou conteúdo.
 
-A tag anotada só aponta para um commit já integrado na `master`. Não tage a feature branch. Não publique `v3.0.0` antes do merge de `feat/modern`.
+A tag anotada só aponta para um commit já integrado na `master`. Não tage a feature branch. A `v3.0.0` já foi publicada nessa branch.
 
 Não sobrescreva, apague ou renomeie tags. Não faça force push e não reescreva o histórico.
 

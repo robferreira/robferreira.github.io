@@ -3,9 +3,11 @@
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 As versões seguem [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
-A versão v3.0.0 ainda não foi publicada. Ela só existe depois do merge de `feat/modern` em `master`.
-
 ## [Unreleased]
+
+## [3.0.0] - 2026-11-29
+
+Site modernizado integrado à `master` no merge `e7db60165964f118353d919850ad30b5be88398e`.
 
 ### Added
 
@@ -56,6 +58,7 @@ O pull request #1 foi fechado sem merge. O #2 entrou em `develop`, não diretame
 - Hero, redes sociais, seletor de idioma, logo e favicon.
 - Carrossel dos cards de Sobre e migração da medição para GA4.
 
-[Unreleased]: https://github.com/robferreira/robferreira.github.io/compare/v2.0.0...feat/modern
+[Unreleased]: https://github.com/robferreira/robferreira.github.io/compare/v3.0.0...HEAD
+[3.0.0]: https://github.com/robferreira/robferreira.github.io/releases/tag/v3.0.0
 [2.0.0]: https://github.com/robferreira/robferreira.github.io/releases/tag/v2.0.0
 [1.0.0]: https://github.com/robferreira/robferreira.github.io/releases/tag/v1.0.0

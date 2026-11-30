@@ -14,7 +14,7 @@ Não incremente a versão a cada commit. Uma versão é uma entrega consolidada.
 
 A tag anotada aponta para o commit da `master` que publicou aquela entrega. Não tage um commit que exista só numa feature branch.
 
-Não publique `v3.0.0` antes do merge de `feat/modern` em `master`.
+A `v3.0.0` já foi publicada na `master`. As próximas tags continuam apontando só para commits dessa branch.
 
 ## Fluxo
 
