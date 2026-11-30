@@ -5,6 +5,11 @@ As versões seguem [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
 ## [Unreleased]
 
+### Fixed
+
+- O menu do celular abre na altura da tela, com as opções visíveis, em vez de uma faixa estreita com rolagem.
+- No iPhone, o deslizar da página deixa de travar por causa do cabeçalho e do bloqueio de rolagem do menu.
+
 ## [3.0.0] - 2026-11-29
 
 Site modernizado integrado à `master` no merge `e7db60165964f118353d919850ad30b5be88398e`.

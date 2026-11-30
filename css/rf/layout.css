@@ -99,11 +99,23 @@
   inset: 0 0 auto;
   z-index: var(--z-header);
   height: var(--header-height);
+  overflow: visible;
   border-bottom: 1px solid transparent;
+  background: transparent;
+  transition: border-color var(--duration-base) ease, box-shadow var(--duration-base) ease;
+}
+
+/* Blur stays on a pseudo-element. On iOS, backdrop-filter on the fixed header
+   itself traps the mobile menu and can freeze page scrolling. */
+.site-header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
   background: var(--header-bg);
   backdrop-filter: saturate(160%) blur(14px);
   -webkit-backdrop-filter: saturate(160%) blur(14px);
-  transition: border-color var(--duration-base) ease, box-shadow var(--duration-base) ease;
+  pointer-events: none;
 }
 
 .site-header.is-scrolled {
@@ -112,6 +124,8 @@
 }
 
 .site-header .container {
+  position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   gap: var(--space-4);
@@ -262,16 +276,31 @@
     display: inline-flex;
   }
 
+  .site-header::before {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: var(--color-bg);
+  }
+
   .nav {
     position: fixed;
-    inset: var(--header-height) 0 0;
+    top: var(--header-height);
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
     display: none;
     flex-direction: column;
     align-items: stretch;
-    gap: var(--space-1);
+    gap: 0;
+    height: calc(100dvh - var(--header-height));
+    max-height: calc(100dvh - var(--header-height));
     margin: 0;
-    padding: var(--space-4) var(--space-5) var(--space-10);
+    padding: var(--space-3) var(--space-4) calc(var(--space-8) + env(safe-area-inset-bottom));
+    overflow-x: hidden;
     overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
     background: var(--color-bg);
     border-top: 1px solid var(--color-border);
   }
@@ -286,7 +315,8 @@
   }
 
   .nav-link {
-    padding: var(--space-3);
+    min-height: 48px;
+    padding: var(--space-3) var(--space-2);
     font-size: var(--text-base);
   }
 
@@ -306,8 +336,14 @@
   }
 
   .nav-menu a {
-    padding: var(--space-3);
+    min-height: 48px;
+    justify-content: center;
+    padding: var(--space-3) var(--space-2);
     font-size: var(--text-base);
+  }
+
+  .nav-menu a span {
+    display: none;
   }
 
   .header-actions {

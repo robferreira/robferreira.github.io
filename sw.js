@@ -1,7 +1,7 @@
 /* Selective offline cache for the RF Ecosystem shell and static assets.
    Does NOT cache tool inputs, API responses to Formspree, or AI model downloads.
    HTML navigations are network-first so the shared header/footer never sticks to a stale shell. */
-const VERSION = 'rf-v7';
+const VERSION = 'rf-v8';
 const PRECACHE = [
   '/css/rf/tokens.css',
   '/css/rf/base.css',

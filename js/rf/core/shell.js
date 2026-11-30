@@ -17,12 +17,29 @@ function setupHeader() {
   const nav = qs('#site-nav');
   const toggle = qs('.nav-toggle');
   if (nav && toggle) {
+    let lockedScrollY = 0;
     const setOpen = (open) => {
+      const wasOpen = nav.classList.contains('is-open');
+      if (open === wasOpen) return;
       nav.classList.toggle('is-open', open);
       toggle.setAttribute('aria-expanded', String(open));
       toggle.setAttribute('aria-label', i18n.t(open ? 'nav.closeMenu' : 'nav.openMenu'));
       toggle.innerHTML = toggle.dataset[open ? 'iconClose' : 'iconOpen'] || toggle.innerHTML;
-      document.body.style.overflow = open ? 'hidden' : '';
+      if (open) {
+        lockedScrollY = window.scrollY || document.documentElement.scrollTop || 0;
+        document.body.style.position = 'fixed';
+        document.body.style.top = `-${lockedScrollY}px`;
+        document.body.style.left = '0';
+        document.body.style.right = '0';
+        document.body.style.width = '100%';
+      } else {
+        document.body.style.position = '';
+        document.body.style.top = '';
+        document.body.style.left = '';
+        document.body.style.right = '';
+        document.body.style.width = '';
+        window.scrollTo(0, lockedScrollY);
+      }
     };
     toggle.dataset.iconOpen = toggle.innerHTML;
     toggle.dataset.iconClose = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>';
