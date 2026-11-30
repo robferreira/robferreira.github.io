@@ -1,12 +1,12 @@
 import { boot } from '../core/shell.js';
-import { t, pick, lang, onChange, formatNumber } from '../core/i18n.js';
+import { t, pick, lang, onChange } from '../core/i18n.js';
 import { html, render, qs } from '../core/dom.js';
 import { ic } from '../core/icons.js';
 import { loadMany } from '../core/data.js';
 import homeStrings from '../i18n/home.js';
 import labsStrings from '../i18n/labs.js';
-import { ageOn, careerMetrics, formatDuration } from '../lib/dates.js';
-import { mountTimeline, durationWords } from '../components/timeline.js';
+import { ageOn, careerMetrics } from '../lib/dates.js';
+import { mountTimeline } from '../components/timeline.js';
 import { projectCard, articleCard, bindImageFallbacks } from '../components/cards.js';
 import { activityPanel } from '../components/github.js';
 import { mountContactForm, mountTestimonialForm } from '../components/forms.js';
@@ -18,8 +18,8 @@ bindImageFallbacks();
 mountContactForm();
 mountTestimonialForm();
 
-const [profile, career, skills, projects, posts, stats, activity, now, tools, testimonials] = await loadMany([
-  'profile', 'career', 'skills', 'projects', 'medium-posts', 'github-stats', 'github-activity', 'now', 'tools', 'testimonials'
+const [profile, career, projects, posts, stats, activity, now, tools, testimonials] = await loadMany([
+  'profile', 'career', 'projects', 'medium-posts', 'github-stats', 'github-activity', 'now', 'tools', 'testimonials'
 ]);
 
 const typewriter = createTypewriter(qs('#typewriter'), qs('#typewriter-sr'));
@@ -37,33 +37,6 @@ function renderHero() {
   }
   render('#about-text', profile.about.map((p) => html`<p>${pick(p)}</p>`));
   render('#pillars', profile.pillars.map((p) => html`<article class="card pillar"><span class="card-icon">${ic(p.icon)}</span><h3 class="card-title">${pick(p.title)}</h3><p class="card-text">${pick(p.text)}</p></article>`));
-}
-
-function stat(value, label, source) {
-  return html`<div class="stat"><span class="stat-value">${value}</span><span class="stat-label">${label}</span><span class="stat-source">${source}</span></div>`;
-}
-
-function renderStats() {
-  const metrics = career && careerMetrics(career);
-  const items = [];
-  if (metrics) {
-    const words = durationWords();
-    const short = (months) => formatDuration(Math.floor(months / 12) * 12, words);
-    items.push(stat(short(metrics.totalMonths), t('home.overview.experience'), t('home.overview.sourceCareer')));
-    if (metrics.dataAiMonths != null) {
-      items.push(stat(short(metrics.dataAiMonths), t('home.overview.dataAi', { year: career.dataAndAiSince.date.slice(0, 4) }), t('home.overview.sourceCareer')));
-    }
-    items.push(stat(formatNumber(metrics.companies), t('home.overview.companies'), t('home.overview.sourceCareer')));
-  }
-  if (stats?.totals) items.push(stat(formatNumber(stats.totals.repos), t('home.overview.repos'), t('home.overview.sourceGithub')));
-  if (posts?.posts?.length) items.push(stat(formatNumber(posts.posts.length), t('home.overview.articles'), t('home.overview.sourceMedium')));
-  if (skills?.skills?.length) items.push(stat(formatNumber(skills.skills.length), t('home.overview.technologies'), t('home.overview.sourceSkills')));
-
-  const current = metrics?.current;
-  render('#career-stats', html`${items}${current?.role ? html`<div class="stat stat-current">
-    <span class="stat-label">${t('home.overview.current')}</span>
-    <strong>${pick(current.role.title)} · ${current.job.company}</strong>
-  </div>` : ''}`);
 }
 
 function renderNow() {
@@ -98,7 +71,6 @@ function renderActivity() {
 
 function renderAll() {
   renderHero();
-  renderStats();
   renderNow();
   renderProjects();
   renderArticles();

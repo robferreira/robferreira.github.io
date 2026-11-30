@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-gNOn8cytDIlxhcVJgz1qqQ6oOuE6qRM+sppWXlaUazw=' 'wasm-unsafe-eval' https://cdn.jsdelivr.net https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://formspree.io https://cdn.jsdelivr.net https://huggingface.co https://*.huggingface.co https://*.hf.co https://raw.githubusercontent.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io; manifest-src 'self'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-gNOn8cytDIlxhcVJgz1qqQ6oOuE6qRM+sppWXlaUazw=' 'wasm-unsafe-eval' https://cdn.jsdelivr.net https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://formspree.io https://cdn.jsdelivr.net https://huggingface.co https://*.huggingface.co https://*.hf.co https://raw.githubusercontent.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; worker-src 'self' blob:; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io; manifest-src 'self'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Agent Simulator · RF Labs</title>
   <meta name="description" content="Demonstração visual do ciclo de um agente: planejamento, ferramentas, observação e resultado.">
@@ -45,7 +45,6 @@
     <div class="container">
       <a class="brand" href="/" aria-label="Robinson Ferreira — Início">
         <img src="/images/logo-rf-72.png" width="36" height="36" alt="">
-        <span class="brand-name">Robinson Ferreira</span>
       </a>
       <nav id="site-nav" class="nav" aria-label="Menu">
         <ul class="nav-list">
@@ -63,7 +62,7 @@
               <li><a href="/assistant/"><strong data-i18n="nav.assistant">Robinson AI</strong><span data-i18n="nav.assistantDesc">Pergunte sobre minha trajetória</span></a></li>
               <li><a href="/labs/ai/"><strong data-i18n="nav.ai">AI Playground</strong><span data-i18n="nav.aiDesc">Ferramentas educacionais de IA</span></a></li>
               <li><a href="/now/"><strong data-i18n="nav.now">Now</strong><span data-i18n="nav.nowDesc">O que estou fazendo agora</span></a></li>
-              <li><a href="/setup/"><strong data-i18n="nav.setup">My Setup</strong><span data-i18n="nav.setupDesc">Meu ambiente de trabalho</span></a></li>
+              <li><a href="/setup/"><strong data-i18n="nav.setup">Meu Setup</strong><span data-i18n="nav.setupDesc">Tecnologia do meu dia a dia</span></a></li>
               <li><a href="/architecture/"><strong data-i18n="nav.architecture">Arquitetura</strong><span data-i18n="nav.architectureDesc">Diagramas interativos</span></a></li>
               <li><a href="/graph/"><strong data-i18n="nav.graph">Knowledge Graph</strong><span data-i18n="nav.graphDesc">Competências conectadas</span></a></li>
               <li><a href="/terminal/"><strong data-i18n="nav.terminal">Terminal</strong><span data-i18n="nav.terminalDesc">Explore via linha de comando</span></a></li>
@@ -85,6 +84,7 @@
     <section class="page-hero">
       <div class="container">
         <nav aria-label="Breadcrumb"><ol class="breadcrumbs"><li><a href="/labs/" data-i18n="nav.labs">RF Labs</a></li><li><a href="/labs/ai/" data-i18n="nav.ai">AI Playground</a></li><li aria-current="page">Agent Simulator</li></ol></nav>
+        
         
         <h1>Agent Simulator</h1>
         <p>Demonstração visual do ciclo de um agente: planejamento, ferramentas, observação e resultado.</p>

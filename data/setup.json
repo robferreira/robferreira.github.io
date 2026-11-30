@@ -1,36 +1,1004 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-11-28",
-  "approved": false,
-  "photo": {
-    "src": null,
-    "alt": { "pt": "Foto do setup", "en": "Setup photo" },
-    "width": null,
-    "height": null
+  "schemaVersion": 2,
+  "updatedAt": "2026-11-29",
+  "intro": {
+    "description": [
+      {
+        "pt": "Este é o meu espaço para compartilhar as tecnologias que fazem parte da minha rotina, tanto profissional quanto pessoal. Aqui você encontrará os equipamentos que utilizo, minhas experiências, reviews, automações e soluções que desenvolvo para tornar meu dia a dia mais produtivo e conectado.",
+        "en": "This is my space to share the technology that is part of my routine, both at work and at home. Here you will find the equipment I use, my experiences, reviews, automations and the solutions I build to make everyday life more productive and connected."
+      },
+      {
+        "pt": "Meu setup está em constante evolução. Mais do que reunir equipamentos, busco construir um ambiente funcional, confortável e que reflita minha paixão por tecnologia.",
+        "en": "My setup is always evolving. More than collecting equipment, I want a space that is functional, comfortable and that reflects my passion for technology."
+      }
+    ]
+  },
+  "featured": {
+    "title": { "pt": "Além da produtividade", "en": "Beyond productivity" },
+    "description": {
+      "pt": "Nem sempre a tecnologia precisa estar associada ao trabalho. Às vezes, organizar a mesa, ajustar a iluminação e aproveitar o ambiente também são formas de relaxar. Um pequeno registro do meu espaço e de um dos meus momentos favoritos do dia.",
+      "en": "Technology does not always have to be about work. Sometimes organizing the desk, adjusting the lights and enjoying the space are also ways to unwind. A small record of my setup and of one of my favorite moments of the day."
+    },
+    "video": {
+      "provider": "youtube",
+      "videoId": "Upd40PqRskI",
+      "title": { "pt": "Além da produtividade", "en": "Beyond productivity" },
+      "description": {
+        "pt": "Um pequeno registro do meu espaço e de um dos meus momentos favoritos do dia.",
+        "en": "A small record of my setup and of one of my favorite moments of the day."
+      },
+      "aspectRatio": "9:16",
+      "originalUrl": "https://www.youtube.com/shorts/Upd40PqRskI"
+    }
   },
   "categories": [
-    { "id": "monitors", "icon": "monitor", "label": { "pt": "Monitores", "en": "Monitors" } },
-    { "id": "computers", "icon": "cpu", "label": { "pt": "Computadores", "en": "Computers" } },
-    { "id": "audio", "icon": "headphones", "label": { "pt": "Áudio", "en": "Audio" } },
-    { "id": "peripherals", "icon": "keyboard", "label": { "pt": "Periféricos", "en": "Peripherals" } },
-    { "id": "lighting", "icon": "lightbulb", "label": { "pt": "Iluminação", "en": "Lighting" } },
-    { "id": "connectivity", "icon": "wifi", "label": { "pt": "Conectividade", "en": "Connectivity" } },
-    { "id": "wearables", "icon": "watch", "label": { "pt": "Wearables", "en": "Wearables" } },
-    { "id": "home-automation", "icon": "home", "label": { "pt": "Automação residencial", "en": "Home automation" } }
-  ],
-  "itemSchema": {
-    "id": "string (único)",
-    "name": "string",
-    "brand": "string",
-    "model": "string",
-    "category": "id de categories",
-    "description": "{ pt, en }",
-    "image": "caminho em /images/setup/ ou null",
-    "purpose": "{ pt, en }",
-    "rating": "1 a 5 ou null",
-    "buyUrl": "URL opcional (https)",
-    "status": "in-use | retired | wishlist",
-    "hotspot": "{ x, y } em % sobre a foto, opcional"
-  },
-  "items": []
+    {
+      "id": "monitors",
+      "slug": "monitores",
+      "icon": "monitor",
+      "status": "published",
+      "title": { "pt": "Monitores", "en": "Monitors" },
+      "headline": { "pt": "Três telas, diferentes possibilidades", "en": "Three screens, different possibilities" },
+      "subtitle": {
+        "pt": "Como organizo meu ambiente de trabalho para desenvolvimento, inteligência artificial e produtividade.",
+        "en": "How I organize my workspace for software development, artificial intelligence and productivity."
+      },
+      "description": [
+        {
+          "pt": "Ao longo do tempo, fui ajustando meu ambiente de trabalho para encontrar uma configuração que atendesse às diferentes atividades da minha rotina.",
+          "en": "Over time I kept adjusting my workspace until I found a layout that fits the different parts of my routine."
+        },
+        {
+          "pt": "Atualmente, utilizo três monitores, cada um com uma finalidade específica. Essa composição me permite trabalhar com desenvolvimento de software, inteligência artificial, análise de dados, documentações e ferramentas de comunicação de maneira simultânea.",
+          "en": "I currently use three monitors, each with a specific role. Together they let me work on software development, artificial intelligence, data analysis, documentation and communication tools at the same time."
+        },
+        {
+          "pt": "A ideia não é simplesmente ter mais telas, mas distribuir melhor as informações, reduzir a necessidade de alternar entre janelas e criar um ambiente mais confortável e funcional.",
+          "en": "The point is not simply to have more screens. It is to distribute information better, switch windows less often and keep the space comfortable and functional."
+        }
+      ],
+      "coverImage": "/images/setup/monitores.jpg",
+      "coverImageAlt": {
+        "pt": "Setup com três monitores: um ultrawide vertical à esquerda, um ultrawide curvo no centro e um monitor portátil abaixo da tela principal.",
+        "en": "Workspace with three monitors: a vertical ultrawide on the left, a curved ultrawide in the center and a portable monitor below the main screen."
+      },
+      "cardImagePosition": "center 34%",
+      "contentOverlay": true,
+      "compact": true,
+      "overlayStyle": "editorial",
+      "iconPosition": "top-left",
+      "coverImagePosition": "center 56%",
+      "coverImagePositionMobile": "center 48%",
+      "heroOverlay": "editorial",
+      "enableImagePreview": true,
+      "coverWidth": 1024,
+      "coverHeight": 850,
+      "equipment": [
+        {
+          "id": "lg-ultrawide-34",
+          "name": { "pt": "LG UltraWide Curvo 34\"", "en": "LG UltraWide Curved 34\"" },
+          "brand": "LG",
+          "model": "34WR50QC-B",
+          "role": { "pt": "Monitor principal", "en": "Primary monitor" },
+          "description": [
+            {
+              "pt": "O LG UltraWide curvo é o protagonista do meu setup. Seu formato oferece uma ampla área de trabalho, permitindo distribuir diferentes aplicações lado a lado sem depender constantemente da alternância entre janelas.",
+              "en": "The curved LG UltraWide is the center of my setup. Its format gives me a wide workspace, so I can keep different applications side by side without constantly switching windows."
+            },
+            {
+              "pt": "Utilizo essa tela principalmente para desenvolvimento de software, ferramentas de inteligência artificial, análise de dados e atividades que exigem maior espaço visual.",
+              "en": "I use this screen mainly for software development, artificial intelligence tools, data analysis and anything that needs more visual space."
+            },
+            {
+              "pt": "A curvatura complementa a experiência, especialmente durante longos períodos de trabalho.",
+              "en": "The curve helps the experience, especially during long stretches of work."
+            }
+          ],
+          "specifications": [
+            { "pt": "Modelo 34WR50QC-B", "en": "Model 34WR50QC-B" },
+            { "pt": "34 polegadas, formato UltraWide 21:9", "en": "34 inches, 21:9 UltraWide" },
+            { "pt": "Tela curva (1800R)", "en": "Curved panel (1800R)" },
+            { "pt": "Resolução WQHD 3440 × 1440", "en": "WQHD resolution, 3440 × 1440" },
+            { "pt": "Frequência de 100 Hz", "en": "100 Hz refresh rate" },
+            { "pt": "Conexões HDMI e DisplayPort", "en": "HDMI and DisplayPort" },
+            { "pt": "Monitor principal do setup", "en": "Primary monitor in the setup" }
+          ],
+          "images": [],
+          "video": {
+            "provider": "youtube",
+            "videoId": "oBg1s_reX0E",
+            "title": { "pt": "Conheça meu monitor principal", "en": "Meet my primary monitor" },
+            "description": {
+              "pt": "Neste vídeo, apresento meu monitor LG UltraWide curvo e compartilho um pouco da experiência de utilizá-lo no meu ambiente de trabalho.",
+              "en": "In this video I introduce my curved LG UltraWide and share what it is like to use it in my workspace."
+            },
+            "aspectRatio": "16:9",
+            "originalUrl": "https://www.youtube.com/watch?v=oBg1s_reX0E"
+          },
+          "productLinks": [
+            {
+              "label": { "pt": "Ver produto", "en": "View product" },
+              "store": "Amazon",
+              "url": "https://amzn.to/3BSv5RO",
+              "affiliate": true
+            }
+          ],
+          "published": true,
+          "featured": true
+        },
+        {
+          "id": "lg-ultrawide-25",
+          "name": { "pt": "LG UltraWide 25\"", "en": "LG UltraWide 25\"" },
+          "brand": "LG",
+          "model": null,
+          "role": { "pt": "Monitor secundário vertical", "en": "Vertical secondary monitor" },
+          "description": [
+            {
+              "pt": "O LG UltraWide de 25 polegadas ganhou uma nova função no meu setup ao ser posicionado na vertical.",
+              "en": "The 25-inch LG UltraWide took on a new role in my setup when I turned it vertical."
+            },
+            {
+              "pt": "Essa disposição oferece um espaço complementar para leitura de documentações, códigos, terminais, logs e ferramentas de comunicação, aproveitando melhor a área disponível na mesa.",
+              "en": "That orientation gives me extra room for documentation, code, terminals, logs and communication tools, and it uses the desk space more effectively."
+            },
+            {
+              "pt": "A combinação de uma tela principal horizontal com uma tela secundária vertical torna meu fluxo de trabalho mais organizado e versátil.",
+              "en": "Pairing a horizontal primary screen with a vertical secondary one makes my workflow more organized and more flexible."
+            }
+          ],
+          "specifications": [
+            { "pt": "Tela de 25 polegadas", "en": "25-inch screen" },
+            { "pt": "Formato UltraWide", "en": "UltraWide format" },
+            { "pt": "Orientação vertical no setup atual", "en": "Vertical orientation in the current setup" },
+            { "pt": "Conexão HDMI", "en": "HDMI connection" }
+          ],
+          "images": [],
+          "video": null,
+          "productLinks": [],
+          "published": true,
+          "featured": false
+        },
+        {
+          "id": "arzopa-16",
+          "name": { "pt": "Arzopa 16,1\"", "en": "Arzopa 16.1\"" },
+          "brand": "Arzopa",
+          "model": null,
+          "role": { "pt": "Monitor portátil", "en": "Portable monitor" },
+          "description": [
+            {
+              "pt": "O Arzopa é um dos equipamentos mais versáteis do meu setup. Por ser um monitor portátil, ele pode ser utilizado tanto como uma terceira tela no ambiente de trabalho quanto em outras configurações fora de casa.",
+              "en": "The Arzopa is one of the most versatile pieces in my setup. Because it is portable, I can use it as a third screen at the desk or take it into other setups away from home."
+            },
+            {
+              "pt": "Atualmente, fica posicionado abaixo do meu monitor principal, oferecendo um espaço adicional para ferramentas de inteligência artificial, aplicações auxiliares e acompanhamento de informações.",
+              "en": "Right now it sits below my primary monitor, giving me extra space for artificial intelligence tools, supporting apps and information I want to keep in sight."
+            },
+            {
+              "pt": "A possibilidade de transmitir vídeo e alimentar o monitor por meio de uma conexão USB-C compatível contribui para uma organização mais limpa dos cabos.",
+              "en": "Being able to send video and power the monitor through a compatible USB-C connection keeps the cables much tidier."
+            }
+          ],
+          "specifications": [
+            { "pt": "Tela de 16,1 polegadas", "en": "16.1-inch screen" },
+            { "pt": "Formato portátil", "en": "Portable format" },
+            { "pt": "Conexão USB-C", "en": "USB-C connection" },
+            { "pt": "Conexão Mini HDMI", "en": "Mini HDMI connection" },
+            { "pt": "Utilizado como terceira tela", "en": "Used as the third screen" }
+          ],
+          "images": [],
+          "video": {
+            "provider": "youtube",
+            "videoId": "KOT1spVPc3I",
+            "title": { "pt": "Arzopa: praticidade em uma tela portátil", "en": "Arzopa: a practical portable screen" },
+            "description": {
+              "pt": "Compartilho minha experiência com o monitor portátil Arzopa e como ele complementa meu ambiente de trabalho.",
+              "en": "I share my experience with the Arzopa portable monitor and how it complements my workspace."
+            },
+            "aspectRatio": "16:9",
+            "originalUrl": "https://www.youtube.com/watch?v=KOT1spVPc3I"
+          },
+          "productLinks": [
+            {
+              "label": { "pt": "Ver produto", "en": "View product" },
+              "store": "AliExpress",
+              "url": "https://s.click.aliexpress.com/e/_oDAe3Nh",
+              "affiliate": true
+            }
+          ],
+          "published": true,
+          "featured": false
+        },
+        {
+          "id": "elg-f160n",
+          "group": "accessories",
+          "name": { "pt": "ELG F160N — Suporte articulado duplo", "en": "ELG F160N — Dual articulated stand" },
+          "brand": "ELG",
+          "model": "F160N",
+          "role": { "pt": "Acessório para monitores", "en": "Monitor accessory" },
+          "description": [
+            {
+              "pt": "O suporte articulado ELG F160N é um dos responsáveis pela composição atual do meu setup, sustentando meus dois monitores LG UltraWide.",
+              "en": "The ELG F160N articulated stand is part of how my setup is composed today. It holds both of my LG UltraWide monitors."
+            },
+            {
+              "pt": "Além de liberar espaço na mesa, ele proporciona maior flexibilidade no posicionamento das telas, permitindo ajustar a disposição dos monitores de acordo com minhas necessidades.",
+              "en": "Besides freeing space on the desk, it makes the screens easier to position, so I can adjust the layout as I need."
+            },
+            {
+              "pt": "Na configuração atual, utilizo o monitor curvo como tela principal na horizontal e o segundo UltraWide na vertical, aproveitando melhor o espaço disponível e organizando meu fluxo de trabalho.",
+              "en": "Right now the curved monitor stays horizontal as the main screen and the second UltraWide stays vertical, which uses the desk better and keeps my workflow organized."
+            },
+            {
+              "pt": "É um acessório que contribui tanto para a estética quanto para a funcionalidade do ambiente.",
+              "en": "It is an accessory that helps both the look and the function of the space."
+            }
+          ],
+          "specifications": [
+            { "pt": "Suporte articulado para dois monitores.", "en": "Articulated stand for two monitors." },
+            { "pt": "Flexibilidade no posicionamento das telas.", "en": "Flexible screen positioning." },
+            { "pt": "Possibilidade de orientação horizontal e vertical.", "en": "Horizontal and vertical orientation." },
+            { "pt": "Melhor aproveitamento do espaço da mesa.", "en": "Better use of the desk space." },
+            { "pt": "Organização e ergonomia.", "en": "Organization and ergonomics." }
+          ],
+          "images": [],
+          "video": {
+            "provider": "youtube",
+            "videoId": "z7-TEaoYBK0",
+            "title": { "pt": "Meu suporte articulado para dois monitores", "en": "My articulated stand for two monitors" },
+            "description": {
+              "pt": "Neste vídeo, apresento o suporte articulado que utilizo no meu setup e compartilho minha experiência com o equipamento.",
+              "en": "In this video I show the articulated stand I use in my setup and share my experience with it."
+            },
+            "aspectRatio": "16:9",
+            "originalUrl": "https://www.youtube.com/watch?v=z7-TEaoYBK0&t=18s"
+          },
+          "productLinks": [
+            {
+              "label": { "pt": "Ver produto", "en": "View product" },
+              "store": "Mercado Livre",
+              "url": "https://bit.ly/mercadolivre-elg-f160n",
+              "affiliate": true
+            }
+          ],
+          "published": true,
+          "featured": false
+        }
+      ],
+      "sections": [
+        {
+          "id": "accessories",
+          "title": { "pt": "Suportes e acessórios", "en": "Stands and accessories" },
+          "subtitle": {
+            "pt": "Equipamentos que complementam a organização, a ergonomia e a composição das minhas telas.",
+            "en": "Equipment that complements the organization, ergonomics and layout of my screens."
+          }
+        }
+      ]
+    },
+    {
+      "id": "computers",
+      "slug": "computadores",
+      "icon": "cpu",
+      "status": "soon",
+      "title": { "pt": "Computadores", "en": "Computers" },
+      "subtitle": null,
+      "description": [],
+      "coverImage": null,
+      "coverImageAlt": null,
+      "equipment": []
+    },
+    {
+      "id": "audio",
+      "slug": "audio",
+      "icon": "headphones",
+      "status": "soon",
+      "title": { "pt": "Áudio", "en": "Audio" },
+      "subtitle": null,
+      "description": [],
+      "coverImage": null,
+      "coverImageAlt": null,
+      "equipment": []
+    },
+    {
+      "id": "peripherals",
+      "slug": "perifericos",
+      "icon": "keyboard",
+      "status": "published",
+      "title": { "pt": "Periféricos", "en": "Peripherals" },
+      "headline": { "pt": "Os detalhes que fazem a diferença", "en": "The details that make the difference" },
+      "subtitle": {
+        "pt": "Os equipamentos que complementam meu ambiente de trabalho, trazendo mais conforto, precisão, praticidade e produtividade para minha rotina.",
+        "en": "The equipment that completes my workspace, adding comfort, precision, practicality and productivity to my routine."
+      },
+      "heroSubtitle": {
+        "pt": "Conforto, precisão e personalização em cada interação com a tecnologia.",
+        "en": "Comfort, precision and personalization in every interaction with technology."
+      },
+      "summary": { "pt": "3 reviews", "en": "3 reviews" },
+      "description": [
+        {
+          "pt": "Os periféricos são parte fundamental da experiência que temos com a tecnologia. São eles que conectam nossas ações ao ambiente digital e, muitas vezes, pequenos detalhes fazem uma grande diferença na produtividade e no conforto ao longo do dia.",
+          "en": "Peripherals are a fundamental part of the experience we have with technology. They connect what we do to the digital environment, and small details often make a real difference in productivity and comfort throughout the day."
+        },
+        {
+          "pt": "Na composição do meu setup, busco equipamentos que combinem funcionalidade, ergonomia, qualidade e praticidade, sempre considerando minhas necessidades reais.",
+          "en": "In my setup I look for equipment that combines function, ergonomics, quality and practicality, always based on what I actually need."
+        },
+        {
+          "pt": "Gosto também de explorar diferentes possibilidades de personalização, atalhos e formas de otimizar tarefas repetitivas, tornando meu ambiente de trabalho mais eficiente e adaptado à minha rotina.",
+          "en": "I also like exploring customization, shortcuts and ways to streamline repetitive tasks, so the workspace stays efficient and fitted to my routine."
+        },
+        {
+          "pt": "Nesta seção, compartilho os periféricos que utilizo, minhas experiências e alguns dos conteúdos que produzi sobre esses equipamentos.",
+          "en": "In this section I share the peripherals I use, my experience with them and some of the videos I made about this equipment."
+        }
+      ],
+      "coverType": "illustration",
+      "coverImage": null,
+      "coverImageAlt": null,
+      "heroOverlay": "editorial",
+      "contentOverlay": true,
+      "compact": true,
+      "overlayStyle": "editorial",
+      "iconPosition": "top-left",
+      "equipment": [
+        {
+          "id": "attack-shark-k86",
+          "name": { "pt": "Attack Shark K86", "en": "Attack Shark K86" },
+          "brand": "Attack Shark",
+          "model": "K86",
+          "role": { "pt": "Teclado com tela.", "en": "Keyboard with a screen." },
+          "description": [
+            {
+              "pt": "Fiz uma resenha sincera do Attack Shark K86. É um teclado com tela e um dos modelos mais vendidos no AliExpress.",
+              "en": "I made a straightforward review of the Attack Shark K86. It is a keyboard with a screen, and one of the best-selling models on AliExpress."
+            },
+            {
+              "pt": "No vídeo, mostro o equipamento e conto o que achei dele.",
+              "en": "In the video I show the keyboard and share what I thought of it."
+            }
+          ],
+          "specifications": [
+            { "pt": "Teclado com tela.", "en": "Keyboard with a screen." },
+            { "pt": "Modelo Attack Shark K86.", "en": "Attack Shark K86." }
+          ],
+          "images": [],
+          "video": {
+            "provider": "youtube",
+            "videoId": "CyTWwDxsaKc",
+            "title": { "pt": "Attack Shark K86: teclado com tela", "en": "Attack Shark K86: a keyboard with a screen" },
+            "description": {
+              "pt": "Resenha do Attack Shark K86, o teclado com tela que testei.",
+              "en": "Review of the Attack Shark K86, the keyboard with a screen that I tried."
+            },
+            "aspectRatio": "16:9",
+            "originalUrl": "https://www.youtube.com/watch?v=CyTWwDxsaKc&t=76s"
+          },
+          "productLinks": [
+            {
+              "label": { "pt": "Ver produto", "en": "View product" },
+              "store": "AliExpress",
+              "url": "https://s.click.aliexpress.com/e/_DnaAVAX",
+              "affiliate": true
+            },
+            {
+              "label": { "pt": "Cabo coiled", "en": "Coiled cable" },
+              "store": "AliExpress",
+              "url": "https://s.click.aliexpress.com/e/_DFXcNDV&v=FtFbc4onJz4",
+              "affiliate": true
+            },
+            {
+              "label": { "pt": "Adaptador em L", "en": "L-shaped adapter" },
+              "store": "AliExpress",
+              "url": "https://s.click.aliexpress.com/e/_DlhGDN3&v=FtFbc4onJz4",
+              "affiliate": true
+            }
+          ],
+          "published": true,
+          "featured": false
+        },
+        {
+          "id": "machenike-k500",
+          "name": { "pt": "Machenike K500", "en": "Machenike K500" },
+          "brand": "Machenike",
+          "model": "K500",
+          "role": { "pt": "Teclado de 94 teclas.", "en": "94-key keyboard." },
+          "description": [
+            {
+              "pt": "O Machenike K500 que apresento neste vídeo tem 94 teclas e é a versão com fio.",
+              "en": "The Machenike K500 I show in this video has 94 keys and is the wired version."
+            },
+            {
+              "pt": "Testei, customizei e fiquei surpreso com o resultado.",
+              "en": "I tried it, customized it and was surprised by the result."
+            }
+          ],
+          "specifications": [
+            { "pt": "94 teclas.", "en": "94 keys." },
+            { "pt": "Versão com fio.", "en": "Wired version." },
+            { "pt": "Modelo Machenike K500.", "en": "Machenike K500." }
+          ],
+          "images": [],
+          "video": {
+            "provider": "youtube",
+            "videoId": "FtFbc4onJz4",
+            "title": { "pt": "Machenike K500 de 94 teclas", "en": "Machenike K500 with 94 keys" },
+            "description": {
+              "pt": "Resenha do Machenike K500 de 94 teclas, na versão com fio, que testei e customizei.",
+              "en": "Review of the wired 94-key Machenike K500 that I tried and customized."
+            },
+            "aspectRatio": "16:9",
+            "originalUrl": "https://www.youtube.com/watch?v=FtFbc4onJz4&t=45s"
+          },
+          "productLinks": [
+            {
+              "label": { "pt": "Ver produto", "en": "View product" },
+              "store": "AliExpress",
+              "url": "https://s.click.aliexpress.com/e/_DCvTWUf",
+              "affiliate": true
+            },
+            {
+              "label": { "pt": "Teclas pudding", "en": "Pudding keycaps" },
+              "store": "AliExpress",
+              "url": "https://s.click.aliexpress.com/e/_DmvhbGF",
+              "affiliate": true
+            },
+            {
+              "label": { "pt": "Cabo coiled", "en": "Coiled cable" },
+              "store": "AliExpress",
+              "url": "https://s.click.aliexpress.com/e/_DFXcNDV",
+              "affiliate": true
+            },
+            {
+              "label": { "pt": "Adaptador em L", "en": "L-shaped adapter" },
+              "store": "AliExpress",
+              "url": "https://s.click.aliexpress.com/e/_DlhGDN3",
+              "affiliate": true
+            }
+          ],
+          "published": true,
+          "featured": false
+        },
+        {
+          "id": "logitech-lift",
+          "name": { "pt": "Logitech Lift", "en": "Logitech Lift" },
+          "brand": "Logitech",
+          "model": "Lift",
+          "role": { "pt": "Mouse ergonômico.", "en": "Ergonomic mouse." },
+          "description": [
+            {
+              "pt": "O Logitech Lift é o mouse ergonômico que venho usando há algumas semanas.",
+              "en": "The Logitech Lift is the ergonomic mouse I have been using for a few weeks."
+            },
+            {
+              "pt": "No vídeo, faço uma resenha sincera e conto o que achei dessa proposta.",
+              "en": "In the video I give a straightforward review and share what I thought of this approach."
+            }
+          ],
+          "specifications": [
+            { "pt": "Mouse ergonômico.", "en": "Ergonomic mouse." },
+            { "pt": "Modelo Logitech Lift.", "en": "Logitech Lift." }
+          ],
+          "images": [],
+          "video": {
+            "provider": "youtube",
+            "videoId": "YDYtXkIVBsE",
+            "title": { "pt": "Logitech Lift: mouse ergonômico", "en": "Logitech Lift: an ergonomic mouse" },
+            "description": {
+              "pt": "Resenha do mouse ergonômico Logitech Lift, que estou usando há algumas semanas.",
+              "en": "Review of the Logitech Lift ergonomic mouse, which I have been using for a few weeks."
+            },
+            "aspectRatio": "16:9",
+            "originalUrl": "https://www.youtube.com/watch?v=YDYtXkIVBsE"
+          },
+          "productLinks": [
+            {
+              "label": { "pt": "Ver produto", "en": "View product" },
+              "store": "Amazon",
+              "url": "https://amzn.to/3GYIG9r",
+              "affiliate": true
+            },
+            {
+              "label": { "pt": "Case", "en": "Case" },
+              "store": "AliExpress",
+              "url": "https://s.click.aliexpress.com/e/_DdGqBgp",
+              "affiliate": true
+            }
+          ],
+          "published": true,
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "lighting",
+      "slug": "iluminacao",
+      "icon": "lightbulb",
+      "status": "published",
+      "title": { "pt": "Iluminação", "en": "Lighting" },
+      "headline": { "pt": "Muito além de iluminar", "en": "More than just lighting" },
+      "subtitle": {
+        "pt": "Como utilizo a iluminação para criar um ambiente confortável, funcional e preparado para diferentes momentos do dia.",
+        "en": "How I use lighting to keep the space comfortable, functional and ready for different parts of the day."
+      },
+      "summary": { "pt": "2 equipamentos · 2 reviews", "en": "2 pieces · 2 reviews" },
+      "heroSubtitle": {
+        "pt": "Conforto visual, funcionalidade e automação para diferentes momentos da minha rotina.",
+        "en": "Visual comfort, function and automation for different moments of my routine."
+      },
+      "description": [
+        {
+          "pt": "A iluminação é uma parte importante da composição do meu setup. Além da estética, busco criar um ambiente confortável e funcional, que possa se adaptar aos diferentes momentos da minha rotina.",
+          "en": "Lighting is an important part of how my setup comes together. Beyond the look, I want a comfortable, functional space that can adapt to different moments of my routine."
+        },
+        {
+          "pt": "Atualmente, utilizo duas soluções complementares: uma barra de LED posicionada sobre o monitor principal, responsável pela iluminação da mesa, e uma iluminação dedicada para reuniões e videoconferências.",
+          "en": "Right now I use two complementary solutions: an LED bar above the main monitor, which lights the desk, and a dedicated light for meetings and video calls."
+        },
+        {
+          "pt": "Cada uma possui uma finalidade específica. Enquanto a primeira contribui para uma experiência mais agradável durante o trabalho, a segunda auxilia na iluminação durante minhas reuniões.",
+          "en": "Each one has a specific role. The first makes work more pleasant, and the second helps with the light during my meetings."
+        },
+        {
+          "pt": "A automação também faz parte dessa composição, permitindo controlar a iluminação de maneira prática e integrada ao meu ambiente.",
+          "en": "Automation is part of this setup too, so I can control the lighting in a practical way that fits the rest of the space."
+        }
+      ],
+      "coverImage": "/images/setup/luzes.jpg",
+      "coverImageAlt": {
+        "pt": "Mesa à noite com a barra de LED sobre o monitor principal e a iluminação azul na tela portátil.",
+        "en": "Desk at night with the LED bar above the main monitor and blue light on the portable screen."
+      },
+      "coverImagePosition": "center 78%",
+      "coverImagePositionMobile": "center 64%",
+      "cardImagePosition": "center 58%",
+      "heroOverlay": "editorial",
+      "contentOverlay": true,
+      "compact": true,
+      "overlayStyle": "editorial",
+      "iconPosition": "top-left",
+      "enableImagePreview": true,
+      "coverWidth": 1024,
+      "coverHeight": 576,
+      "equipment": [
+        {
+          "id": "light-bar",
+          "name": { "pt": "Light Bar — Barra de LED para monitor", "en": "Light Bar — LED bar for the monitor" },
+          "brand": "Quntis",
+          "model": null,
+          "role": { "pt": "Iluminação da mesa e conforto visual.", "en": "Desk lighting and visual comfort." },
+          "description": [
+            {
+              "pt": "A Light Bar foi uma das adições ao meu setup que mais contribuíram para a composição visual do ambiente.",
+              "en": "The Light Bar was one of the additions that most changed the look of my setup."
+            },
+            {
+              "pt": "Posicionada sobre o monitor principal, a barra de LED direciona a iluminação para a superfície da mesa, criando um ambiente mais agradável sem ocupar espaço adicional.",
+              "en": "Sitting above the main monitor, the LED bar throws light onto the desk and keeps the space pleasant without taking extra room."
+            },
+            {
+              "pt": "Utilizo essa iluminação principalmente durante o trabalho, desenvolvimento de software, estudos e momentos em que prefiro manter a iluminação geral do ambiente reduzida.",
+              "en": "I use it mostly while working, writing software, studying, and whenever I prefer to keep the rest of the room dim."
+            },
+            {
+              "pt": "Além da funcionalidade, ela contribui para uma estética mais minimalista e aconchegante, valorizando os detalhes do setup.",
+              "en": "Beyond the function, it keeps the look minimal and warm, and it brings out the details of the setup."
+            }
+          ],
+          "specifications": [
+            { "pt": "Instalação sobre o monitor.", "en": "Mounts on top of the monitor." },
+            { "pt": "Iluminação direcionada para a mesa.", "en": "Light aimed at the desk." },
+            { "pt": "Melhor aproveitamento do espaço.", "en": "Better use of the space." },
+            { "pt": "Composição visual minimalista.", "en": "Minimal visual composition." },
+            { "pt": "Iluminação complementar para trabalho e estudos.", "en": "Complementary light for work and study." }
+          ],
+          "images": [],
+          "video": {
+            "provider": "youtube",
+            "videoId": "UXhLiPLMY0E",
+            "title": { "pt": "Light Bar: iluminando meu ambiente de trabalho", "en": "Light Bar: lighting my workspace" },
+            "description": {
+              "pt": "Neste vídeo, apresento a barra de LED que utilizo no meu monitor principal e compartilho um pouco da minha experiência com essa solução de iluminação.",
+              "en": "In this video I show the LED bar I use on my main monitor and share my experience with this lighting setup."
+            },
+            "aspectRatio": "16:9",
+            "originalUrl": "https://www.youtube.com/watch?v=UXhLiPLMY0E&t=66s"
+          },
+          "productLinks": [
+            {
+              "label": { "pt": "Ver produto", "en": "View product" },
+              "store": "Amazon",
+              "url": "https://amzn.to/4heZycC",
+              "affiliate": true
+            }
+          ],
+          "published": true,
+          "featured": false
+        },
+        {
+          "id": "meeting-light",
+          "name": { "pt": "Iluminação para reuniões", "en": "Meeting lighting" },
+          "brand": null,
+          "model": null,
+          "role": { "pt": "Videoconferências e automação.", "en": "Video calls and automation." },
+          "description": [
+            {
+              "pt": "Para minhas reuniões e videoconferências, utilizo uma iluminação dedicada, independente da luz principal da mesa.",
+              "en": "For meetings and video calls I use a dedicated light, separate from the main desk light."
+            },
+            {
+              "pt": "Essa separação me permite manter diferentes configurações de iluminação de acordo com a atividade que estou realizando, utilizando uma luz específica durante chamadas de vídeo.",
+              "en": "That split lets me keep different lighting setups for each activity, with a specific light for video calls."
+            },
+            {
+              "pt": "O diferencial dessa solução está na automação. Integrei a iluminação ao meu ecossistema de dispositivos inteligentes, utilizando um sensor de abertura para controlar seu acionamento.",
+              "en": "What sets it apart is the automation. I connected the light to my smart-device ecosystem and use an open/close sensor to switch it."
+            },
+            {
+              "pt": "Com isso, consigo ligar ou desligar a iluminação das reuniões de maneira prática, sem precisar recorrer constantemente a interruptores ou aplicativos.",
+              "en": "I can turn the meeting light on or off without constantly reaching for a switch or an app."
+            },
+            {
+              "pt": "É um pequeno exemplo de como a automação residencial pode contribuir para a produtividade e tornar atividades cotidianas mais convenientes.",
+              "en": "It is a small example of how home automation can help with productivity and make everyday tasks more convenient."
+            }
+          ],
+          "specifications": [
+            { "pt": "Iluminação dedicada para videoconferências.", "en": "Dedicated light for video calls." },
+            { "pt": "Funcionamento independente da Light Bar.", "en": "Works independently from the Light Bar." },
+            { "pt": "Integração com automação residencial.", "en": "Connected to home automation." },
+            { "pt": "Acionamento por sensor de abertura.", "en": "Triggered by an open/close sensor." },
+            { "pt": "Integração ao ecossistema Tuya.", "en": "Part of the Tuya ecosystem." },
+            { "pt": "Praticidade durante reuniões.", "en": "Practical during meetings." }
+          ],
+          "images": [],
+          "video": {
+            "provider": "youtube",
+            "videoId": "6g9WdDG8kn8",
+            "title": { "pt": "Automatizando a iluminação das minhas reuniões", "en": "Automating the light for my meetings" },
+            "description": {
+              "pt": "Um pequeno registro de como utilizo a iluminação dedicada e a automação para facilitar minha rotina de reuniões.",
+              "en": "A short look at how I use the dedicated light and automation to make my meeting routine easier."
+            },
+            "aspectRatio": "9:16",
+            "originalUrl": "https://www.youtube.com/shorts/6g9WdDG8kn8"
+          },
+          "productLinks": [
+            {
+              "label": { "pt": "Fita de LED", "en": "LED strip" },
+              "store": "Mercado Livre",
+              "url": "https://meli.la/19hLn1m",
+              "affiliate": true
+            },
+            {
+              "label": { "pt": "Fonte de alimentação", "en": "Power supply" },
+              "store": "Mercado Livre",
+              "url": "https://meli.la/2H1qm2x",
+              "affiliate": true
+            },
+            {
+              "label": { "pt": "Dimmer", "en": "Dimmer" },
+              "store": "Mercado Livre",
+              "url": "https://meli.la/2VfQ9L9",
+              "affiliate": true
+            },
+            {
+              "label": { "pt": "Perfil de LED rígido", "en": "Rigid LED profile" },
+              "store": "Mercado Livre",
+              "url": "https://meli.la/1F675zi",
+              "affiliate": true
+            },
+            {
+              "label": { "pt": "Perfil de LED flexível", "en": "Flexible LED profile" },
+              "store": "Mercado Livre",
+              "url": "https://meli.la/2er4QZc",
+              "affiliate": true
+            }
+          ],
+          "published": true,
+          "featured": false
+        }
+      ],
+      "notes": [
+        {
+          "id": "lighting-automation",
+          "linkCategory": "home-automation",
+          "title": { "pt": "Quando iluminação e automação se encontram", "en": "When lighting and automation meet" },
+          "description": [
+            {
+              "pt": "Uma das coisas que mais gosto na tecnologia é a possibilidade de conectar diferentes dispositivos para resolver pequenas necessidades do cotidiano.",
+              "en": "One of the things I like most about technology is connecting different devices to solve small everyday needs."
+            },
+            {
+              "pt": "No meu setup, utilizo um sensor inteligente integrado ao ecossistema Tuya para controlar a iluminação das reuniões. Uma automação simples, mas que torna meu ambiente mais funcional e personalizado.",
+              "en": "In my setup I use a smart sensor in the Tuya ecosystem to control the meeting light. It is a simple automation, and it makes the space more functional and personal."
+            },
+            {
+              "pt": "Esse é um exemplo de como hardware, software e automação podem trabalhar juntos para melhorar nossa experiência com a tecnologia.",
+              "en": "It is an example of how hardware, software and automation can work together to improve the experience of using technology."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "connectivity",
+      "slug": "conectividade",
+      "icon": "wifi",
+      "status": "soon",
+      "title": { "pt": "Conectividade", "en": "Connectivity" },
+      "subtitle": null,
+      "description": [],
+      "coverImage": null,
+      "coverImageAlt": null,
+      "equipment": []
+    },
+    {
+      "id": "wearables",
+      "slug": "wearables",
+      "icon": "watch",
+      "status": "soon",
+      "title": { "pt": "Wearables", "en": "Wearables" },
+      "subtitle": null,
+      "description": [],
+      "coverImage": null,
+      "coverImageAlt": null,
+      "equipment": []
+    },
+    {
+      "id": "home-automation",
+      "slug": "automacao-residencial",
+      "icon": "home",
+      "status": "soon",
+      "title": { "pt": "Automação residencial", "en": "Home automation" },
+      "subtitle": null,
+      "description": [],
+      "coverImage": null,
+      "coverImageAlt": null,
+      "equipment": []
+    },
+    {
+      "id": "furniture",
+      "slug": "mobiliario-ergonomia",
+      "icon": "chair",
+      "status": "published",
+      "coverType": "illustration",
+      "title": { "pt": "Mobiliário e ergonomia", "en": "Furniture and ergonomics" },
+      "headline": { "pt": "Um ambiente pensado para o conforto", "en": "A space designed for comfort" },
+      "subtitle": {
+        "pt": "Como organizo meu espaço de trabalho para equilibrar conforto, ergonomia, funcionalidade e produtividade.",
+        "en": "How I organize my workspace to balance comfort, ergonomics, function and productivity."
+      },
+      "summary": { "pt": "4 reviews", "en": "4 reviews" },
+      "heroSubtitle": {
+        "pt": "Ergonomia, organização e funcionalidade na construção do meu espaço de trabalho.",
+        "en": "Ergonomics, organization and function in the making of my workspace."
+      },
+      "description": [
+        {
+          "pt": "Um bom setup vai muito além dos equipamentos eletrônicos. A escolha do mobiliário, a organização do espaço e a ergonomia também fazem parte da construção de um ambiente de trabalho funcional.",
+          "en": "A good setup goes well beyond the electronics. The furniture, the way the space is organized and the ergonomics are part of building a workspace that actually works."
+        },
+        {
+          "pt": "Ao longo do tempo, fui aprimorando meu espaço, buscando soluções que contribuam para o conforto, o aproveitamento do ambiente e a praticidade durante minha rotina profissional e pessoal.",
+          "en": "Over time I kept improving the space, looking for solutions that help with comfort, the use of the room and practicality in my work and personal routine."
+        },
+        {
+          "pt": "Acredito que pequenos detalhes na composição de um ambiente podem transformar nossa experiência de trabalho, tornando atividades como desenvolvimento de software, reuniões, estudos e projetos pessoais mais agradáveis.",
+          "en": "I believe small details in how a room comes together can change the experience of work, and make activities like software development, meetings, study and personal projects more pleasant."
+        },
+        {
+          "pt": "Nesta seção, compartilho os equipamentos e acessórios que fazem parte da estrutura física do meu setup, além das minhas experiências e dos conteúdos que produzi sobre eles.",
+          "en": "In this section I share the equipment and accessories that make up the physical structure of my setup, along with my experience and the videos I made about them."
+        }
+      ],
+      "coverImage": null,
+      "coverImageAlt": {
+        "pt": "Ilustração de um espaço de trabalho com mesa, cadeira, monitor e painel organizador.",
+        "en": "Illustration of a workspace with a desk, a chair, a monitor and an organizer panel."
+      },
+      "ogImage": "/images/setup/mobiliario-ergonomia-og.png",
+      "ogWidth": 1200,
+      "ogHeight": 675,
+      "heroOverlay": "editorial",
+      "contentOverlay": true,
+      "compact": true,
+      "overlayStyle": "editorial",
+      "iconPosition": "top-left",
+      "equipment": [
+        {
+          "id": "sensetup-halec-duo",
+          "name": { "pt": "Sensetup Halec Duo", "en": "Sensetup Halec Duo" },
+          "brand": "Sensetup",
+          "model": "Halec Duo",
+          "role": { "pt": "Mesa com regulagem de altura.", "en": "Height-adjustable desk." },
+          "description": [
+            {
+              "pt": "A Halec Duo é a mesa com regulagem de altura elétrica da Sensetup que apresento neste vídeo. Mais uma vez, a marca me surpreendeu.",
+              "en": "The Halec Duo is the Sensetup electric height-adjustable desk I present in this video. Once again, the brand surprised me."
+            },
+            {
+              "pt": "No vídeo, faço o unboxing e a montagem.",
+              "en": "In the video I do the unboxing and the assembly."
+            },
+            {
+              "pt": "O tampo que entra com ela nesse registro é o Elements Carvalho Hannover. Na época da publicação, ele estava sem estoque, então deixo o link para conferir se voltou.",
+              "en": "The top that goes with it in this video is the Elements Carvalho Hannover. It was out of stock when I published, so the link is there to check whether it is back."
+            },
+            {
+              "pt": "Também compartilho o cupom T03 6ROB, indicado para as mesas e para a cadeira, e deixo os links de outros itens que mencionei: a Halec E, de um motor, e o tampo Elements preto.",
+              "en": "I also share the coupon T03 6ROB, for the desks and the chair, and I leave the links for the other items I mentioned: the Halec E, with one motor, and the black Elements top."
+            }
+          ],
+          "specifications": [
+            { "pt": "Mesa com regulagem de altura elétrica.", "en": "Electric height-adjustable desk." },
+            { "pt": "Marca Sensetup, modelo Halec Duo.", "en": "Sensetup, model Halec Duo." },
+            { "pt": "Tampo Elements Carvalho Hannover mostrado no vídeo.", "en": "Elements Carvalho Hannover top shown in the video." },
+            { "pt": "Unboxing e montagem no vídeo.", "en": "Unboxing and assembly in the video." }
+          ],
+          "images": [],
+          "video": {
+            "provider": "youtube",
+            "videoId": "UMFBU07iyYQ",
+            "thumbnail": "https://i.ytimg.com/vi/UMFBU07iyYQ/maxresdefault.jpg",
+            "title": { "pt": "Sensetup Halec Duo: mesa com regulagem de altura", "en": "Sensetup Halec Duo: a height-adjustable desk" },
+            "description": {
+              "pt": "Vídeo sobre a mesa com regulagem de altura elétrica Halec Duo, da Sensetup, com unboxing e montagem.",
+              "en": "Video about the Sensetup Halec Duo electric height-adjustable desk, with unboxing and assembly."
+            },
+            "aspectRatio": "16:9",
+            "originalUrl": "https://www.youtube.com/watch?v=UMFBU07iyYQ"
+          },
+          "productLinks": [
+            {
+              "label": { "pt": "Mercado Livre", "en": "Mercado Livre" },
+              "store": "Mercado Livre",
+              "url": "https://bit.ly/mercadolivre-halec-duo",
+              "affiliate": true
+            },
+            {
+              "label": { "pt": "Site Sensetup", "en": "Sensetup website" },
+              "store": "Sensetup",
+              "url": "https://bit.ly/sensetup-halec-duo",
+              "affiliate": true
+            },
+            {
+              "label": { "pt": "Tampo Carvalho Hannover", "en": "Carvalho Hannover top" },
+              "store": "Amazon",
+              "url": "https://amzn.to/4dkKE1R",
+              "affiliate": true
+            },
+            {
+              "label": { "pt": "Halec E (um motor)", "en": "Halec E (one motor)" },
+              "store": "Mercado Livre",
+              "url": "https://bit.ly/mercadolivre-halec-e",
+              "affiliate": true
+            },
+            {
+              "label": { "pt": "Tampo Elements preto", "en": "Black Elements top" },
+              "store": "Amazon",
+              "url": "https://amzn.to/3MYyxfW",
+              "affiliate": true
+            }
+          ],
+          "published": true,
+          "featured": false
+        },
+        {
+          "id": "sensetup-cosy-plus",
+          "name": { "pt": "Sensetup Cosy Plus", "en": "Sensetup Cosy Plus" },
+          "brand": "Sensetup",
+          "model": "Cosy Plus",
+          "role": { "pt": "Cadeira de escritório.", "en": "Office chair." },
+          "description": [
+            {
+              "pt": "A Cosy Plus é a cadeira de escritório ergonômica da Sensetup. Nos vídeos, ela aparece como cadeira executiva premium, em mesh.",
+              "en": "The Cosy Plus is the Sensetup ergonomic office chair. In the videos it is the executive premium model, in mesh."
+            },
+            {
+              "pt": "São dois registros do mesmo modelo. Em um, mostro a montagem e comento a qualidade e o custo-benefício. No outro, falo da qualidade e da ergonomia.",
+              "en": "There are two videos of the same model. In one I show the assembly and talk about the quality and the value. In the other I talk about the quality and the ergonomics."
+            },
+            {
+              "pt": "O link de compra é o mesmo nos dois vídeos. O cupom T03 6ROB, que deixei na descrição da mesa, também vale para a cadeira.",
+              "en": "The purchase link is the same in both videos. The coupon T03 6ROB, which I left in the desk description, also applies to the chair."
+            }
+          ],
+          "specifications": [
+            { "pt": "Cadeira de escritório ergonômica.", "en": "Ergonomic office chair." },
+            { "pt": "Cadeira mesh.", "en": "Mesh chair." },
+            { "pt": "Modelo executivo premium Cosy Plus.", "en": "Executive premium model, Cosy Plus." },
+            { "pt": "Marca Sensetup.", "en": "Sensetup." }
+          ],
+          "images": [],
+          "video": {
+            "provider": "youtube",
+            "videoId": "bT6Hrkx_rsI",
+            "thumbnail": "https://i.ytimg.com/vi/bT6Hrkx_rsI/maxresdefault.jpg",
+            "title": { "pt": "Sensetup Cosy Plus: montagem e custo-benefício", "en": "Sensetup Cosy Plus: assembly and value" },
+            "description": {
+              "pt": "Resenha da Cosy Plus em que mostro a montagem e comento a qualidade e o custo-benefício.",
+              "en": "Review of the Cosy Plus in which I show the assembly and talk about the quality and the value."
+            },
+            "aspectRatio": "16:9",
+            "originalUrl": "https://www.youtube.com/watch?v=bT6Hrkx_rsI&t=204s"
+          },
+          "videos": [
+            {
+              "provider": "youtube",
+              "videoId": "bT6Hrkx_rsI",
+              "thumbnail": "https://i.ytimg.com/vi/bT6Hrkx_rsI/maxresdefault.jpg",
+              "title": { "pt": "Sensetup Cosy Plus: montagem e custo-benefício", "en": "Sensetup Cosy Plus: assembly and value" },
+              "description": {
+                "pt": "Resenha da Cosy Plus em que mostro a montagem e comento a qualidade e o custo-benefício.",
+                "en": "Review of the Cosy Plus in which I show the assembly and talk about the quality and the value."
+              },
+              "aspectRatio": "16:9",
+              "originalUrl": "https://www.youtube.com/watch?v=bT6Hrkx_rsI&t=204s"
+            },
+            {
+              "provider": "youtube",
+              "videoId": "OFWkVf-L7ts",
+              "thumbnail": "https://i.ytimg.com/vi/OFWkVf-L7ts/maxresdefault.jpg",
+              "title": { "pt": "Sensetup Cosy Plus: ergonomia", "en": "Sensetup Cosy Plus: ergonomics" },
+              "description": {
+                "pt": "Resenha da Cosy Plus em que comento a qualidade e a ergonomia da cadeira.",
+                "en": "Review of the Cosy Plus in which I talk about the quality and the ergonomics of the chair."
+              },
+              "aspectRatio": "16:9",
+              "originalUrl": "https://www.youtube.com/watch?v=OFWkVf-L7ts&t=10s"
+            }
+          ],
+          "productLinks": [
+            {
+              "label": { "pt": "Ver produto", "en": "View product" },
+              "store": "Mercado Livre",
+              "url": "https://bit.ly/cadeira-cosy-plus-sensetup",
+              "affiliate": true
+            }
+          ],
+          "published": true,
+          "featured": false
+        },
+        {
+          "id": "standpro",
+          "name": { "pt": "StandPro", "en": "StandPro" },
+          "brand": null,
+          "model": null,
+          "role": { "pt": "Suporte com gaveta, feito para o setup.", "en": "A stand with a drawer, built for the setup." },
+          "description": [
+            {
+              "pt": "O StandPro eu mesmo montei, com gaveta, reaproveitando sobras de madeira da mesa.",
+              "en": "I built the StandPro myself, with a drawer, reusing wood left over from the desk."
+            },
+            {
+              "pt": "No vídeo, mostro o processo, os materiais, o que gastei e o resultado desse projeto feito em casa.",
+              "en": "In the video I show the process, the materials, what I spent and the result of this homemade project."
+            }
+          ],
+          "specifications": [
+            { "pt": "Projeto feito em casa.", "en": "Homemade project." },
+            { "pt": "Com gaveta.", "en": "With a drawer." },
+            { "pt": "Feito com sobras de madeira da mesa.", "en": "Made from wood left over from the desk." }
+          ],
+          "images": [],
+          "video": {
+            "provider": "youtube",
+            "videoId": "kSLQTV2vlz0",
+            "thumbnail": "https://i.ytimg.com/vi/kSLQTV2vlz0/maxresdefault.jpg",
+            "title": { "pt": "StandPro feito com sobras da mesa", "en": "StandPro made from desk offcuts" },
+            "description": {
+              "pt": "Projeto em que transformo sobras de madeira da mesa em um StandPro com gaveta.",
+              "en": "A project in which I turn wood left over from the desk into a StandPro with a drawer."
+            },
+            "aspectRatio": "16:9",
+            "originalUrl": "https://www.youtube.com/watch?v=kSLQTV2vlz0&t=22s"
+          },
+          "productLinks": [],
+          "published": true,
+          "featured": false
+        }
+      ]
+    }
+  ]
 }

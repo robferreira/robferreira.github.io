@@ -1,6 +1,9 @@
 <main id="main" tabindex="-1">
   <section class="hero" id="home" aria-labelledby="hero-title">
     <span id="home-section" class="anchor-alias" aria-hidden="true"></span>
+    <div class="hero-media">
+      <img src="/images/hero-profile.png" width="1024" height="576" alt="Foto de Robinson Ferreira" data-i18n-attr="alt:home.photoAlt" fetchpriority="high" decoding="async">
+    </div>
     <div class="container hero-grid">
       <div class="hero-copy">
         <p class="eyebrow hero-eyebrow">
@@ -22,11 +25,6 @@
           <a class="btn btn-ghost btn-lg" href="/assistant/">{{ICON_BOT}}<span data-i18n="home.ctaAssistant">Conversar com Robinson AI</span></a>
         </div>
         <ul class="hero-links" id="hero-links" aria-label="Links profissionais">{{SOCIAL_LINKS}}</ul>
-      </div>
-      <div class="hero-visual">
-        <figure class="hero-photo">
-          <img src="/images/hero-profile.png" width="1024" height="576" alt="Foto de Robinson Ferreira" data-i18n-attr="alt:home.photoAlt" fetchpriority="high" decoding="async">
-        </figure>
         <div class="hero-shortcuts" aria-hidden="true">
           <span><kbd data-kbd-mod>Ctrl</kbd><kbd>K</kbd> <span data-i18n="palette.title">Busca e comandos</span></span>
           <span><kbd>`</kbd> <span data-i18n="nav.terminal">Terminal</span></span>
@@ -39,20 +37,11 @@
     <div class="container">
       <div class="section-header">
         <div>
-          <p class="eyebrow" data-i18n="home.overview.eyebrow">Visão geral</p>
-          <h2 id="overview-title" data-i18n="home.overview.title">Carreira em números</h2>
-          <p data-i18n="home.overview.subtitle">Indicadores calculados automaticamente a partir dos dados públicos do site, do GitHub e do Medium.</p>
+          <h2 id="overview-title" data-i18n="home.overview.eyebrow">Visão geral</h2>
         </div>
       </div>
       <div class="bento" id="home-bento">
-        <article class="card span-8 overview-card" aria-labelledby="overview-title">
-          <div class="stats-grid" id="career-stats" aria-live="polite">
-            <div class="skeleton" style="height:84px"></div>
-            <div class="skeleton" style="height:84px"></div>
-            <div class="skeleton" style="height:84px"></div>
-          </div>
-        </article>
-        <article class="card span-4 now-card" aria-labelledby="now-title">
+        <article class="card span-12 now-card" aria-labelledby="now-title">
           <p class="card-label" data-i18n="home.now.eyebrow">Now</p>
           <h3 id="now-title" class="card-title" data-i18n="home.now.title">O que estou fazendo agora</h3>
           <div id="now-summary"></div>

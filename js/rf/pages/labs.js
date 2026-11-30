@@ -19,6 +19,9 @@ function matches(tool) {
 }
 
 function draw() {
+  const previousSearch = document.getElementById('labs-search');
+  const restoreSearch = previousSearch && document.activeElement === previousSearch;
+  const caret = restoreSearch ? previousSearch.selectionStart : null;
   const favorites = get('labs:favorites', [], isStringArray);
   const recent = get('labs:recent', [], isStringArray)
     .map((id) => toolsData.tools.find((x) => x.id === id && !x.hidden))
@@ -38,10 +41,7 @@ function draw() {
     </div>
     ${categoryFilter === 'ai' ? html`<p class="text-muted" style="margin-bottom:var(--space-6)">${t('labs.aiIntro')}</p>` : ''}
     <div class="labs-toolbar">
-      <label class="field" style="flex:1">
-        <span class="sr-only" data-i18n="labs.searchLabel">${t('labs.searchLabel')}</span>
-        <input class="input" type="search" id="labs-search" value="${state.query}" placeholder="${t('labs.searchPlaceholder')}" autocomplete="off">
-      </label>
+      <input class="input" type="search" id="labs-search" value="${state.query}" placeholder="${t('labs.searchPlaceholder')}" aria-label="${t('labs.searchLabel')}" autocomplete="off">
       <button type="button" class="btn ${state.favoritesOnly ? 'btn-primary' : ''}" id="labs-fav-filter" aria-pressed="${String(state.favoritesOnly)}">${t('labs.favorites')}</button>
     </div>
     ${!categoryFilter ? html`<div class="chip-list" style="margin:var(--space-4) 0" role="group" aria-label="${t('labs.categories')}">
@@ -60,6 +60,12 @@ function draw() {
       ? html`<div class="grid grid-auto" id="labs-grid">${list.map((x) => toolCard(x, { favorite: favorites.includes(x.id) }))}</div>`
       : html`<div class="empty-state"><p>${t('labs.empty')}</p><button type="button" class="btn" id="labs-clear">${t('labs.clearFilters')}</button></div>`}
   `);
+  if (restoreSearch) {
+    const input = document.getElementById('labs-search');
+    const pos = caret == null ? input.value.length : caret;
+    input.focus({ preventScroll: true });
+    input.setSelectionRange(pos, pos);
+  }
 }
 
 draw();

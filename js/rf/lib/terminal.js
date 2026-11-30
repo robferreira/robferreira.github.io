@@ -11,7 +11,7 @@ export const COMMANDS = ['help', 'whoami', 'about', 'skills', 'career', 'project
 const HIDDEN = ['sudo', 'rm', 'coffee', '42', 'hello', 'oi', 'matrix', 'neofetch'];
 
 export const OPEN_TARGETS = {
-  home: '/', career: '/career/', projects: '/projects/', labs: '/labs/', ai: '/labs/ai/', blog: '/blog/', setup: '/setup/',
+  home: '/', career: '/career/', projects: '/projects/', labs: '/labs/', ai: '/labs/ai/', blog: '/blog/', setup: '/setup/', monitores: '/setup/monitores/', iluminacao: '/setup/iluminacao/', perifericos: '/setup/perifericos/', mobiliario: '/setup/mobiliario-ergonomia/',
   now: '/now/', assistant: '/assistant/', architecture: '/architecture/', graph: '/graph/', resume: '/resume/', contact: '/#contact'
 };
 
@@ -144,9 +144,22 @@ export function createShell({ data = {}, t, pick, lang, actions = {} }) {
       return tools.map((x) => line(seg(pick(x.title).padEnd(30), { href: x.path, cls: 'term-strong' }), seg(x.status, { cls: 'term-muted' })));
     },
     setup() {
-      const items = data.setup?.items || [];
+      const categories = data.setup?.categories || [];
+      const gear = categories.flatMap((c) => (c.equipment || [])
+        .filter((item) => item.published !== false)
+        .map((item) => ({
+          name: pick(item.name),
+          role: pick(item.role),
+          href: c.status === 'published' && c.slug ? `/setup/${c.slug}/` : '/setup/'
+        })));
+      const legacy = (data.setup?.items || []).map((item) => ({
+        name: `${item.brand || ''} ${item.model || item.name || ''}`.trim(),
+        role: item.category || '',
+        href: '/setup/'
+      }));
+      const items = gear.length ? gear : legacy;
       if (!items.length) return [line(fmt('setupEmpty')), line(seg('/setup/', { href: '/setup/' }))];
-      return items.map((i) => line(seg(`${i.brand} ${i.model}`, { cls: 'term-strong' }), seg(` (${i.category})`, { cls: 'term-muted' })));
+      return items.map((item) => line(seg(item.name, { href: item.href, cls: 'term-strong' }), item.role ? seg(` · ${item.role}`, { cls: 'term-muted' }) : ''));
     },
     theme(args) {
       const mode = args[0];

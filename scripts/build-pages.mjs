@@ -13,6 +13,7 @@ import { fileURLToPath } from 'node:url';
 import { PAGES, NAV_PRIMARY, NAV_MORE_VISIBLE, SITE } from '../js/rf/core/site.js';
 import coreStrings from '../js/rf/i18n/core.js';
 import { icon } from '../js/rf/core/icons.js';
+import { illustrationMarkup, resolveCover } from '../js/rf/components/setup-illustrations.js';
 import { ageOn } from '../js/rf/lib/dates.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -23,6 +24,7 @@ const readJson = (name) => JSON.parse(readFileSync(join(ROOT, 'data', `${name}.j
 const profile = readJson('profile');
 const tools = readJson('tools');
 const projects = readJson('projects');
+const setupData = readJson('setup');
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const tr = (key) => key.split('.').reduce((n, k) => (n == null ? undefined : n[k]), pt) ?? key;
@@ -39,7 +41,7 @@ const CSP = [
   "img-src 'self' data: blob: https:",
   "connect-src 'self' https://formspree.io https://cdn.jsdelivr.net https://huggingface.co https://*.huggingface.co https://*.hf.co https://raw.githubusercontent.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com",
   "worker-src 'self' blob:",
-  "frame-src 'none'",
+  "frame-src https://www.youtube-nocookie.com",
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self' https://formspree.io",
@@ -69,7 +71,6 @@ function header(section) {
     <div class="container">
       <a class="brand" href="/" aria-label="Robinson Ferreira — ${esc(tr('nav.home'))}">
         <img src="/images/logo-rf-72.png" width="36" height="36" alt="">
-        <span class="brand-name">Robinson Ferreira</span>
       </a>
       <nav id="site-nav" class="nav" aria-label="${esc(tr('nav.menu'))}">
         <ul class="nav-list">
@@ -142,8 +143,10 @@ function footer() {
   </footer>`;
 }
 
-function head({ title, desc, path, css = [], titleKey, descKey, jsonLd, ogType = 'website', noindex = false }) {
+function head({ title, desc, path, css = [], titleKey, descKey, jsonLd, ogType = 'website', noindex = false, ogImage, ogWidth, ogHeight }) {
   const url = SITE.url + path;
+  const imagePath = ogImage || SITE.ogImage;
+  const imageUrl = imagePath.startsWith('http') ? imagePath : SITE.url + imagePath;
   const styles = ['tokens', 'base', 'layout', 'components'].map((n) => `/css/rf/${n}.css`)
     .concat(css.map((n) => `/css/rf/pages/${n}.css`))
     .map((href) => `  <link rel="stylesheet" href="${href}">`).join('\n');
@@ -167,13 +170,13 @@ function head({ title, desc, path, css = [], titleKey, descKey, jsonLd, ogType =
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(desc)}">
   <meta property="og:url" content="${url}">
-  <meta property="og:image" content="${SITE.url}${SITE.ogImage}">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="576">
+  <meta property="og:image" content="${imageUrl}">
+  <meta property="og:image:width" content="${ogWidth || 1024}">
+  <meta property="og:image:height" content="${ogHeight || 576}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${esc(title)}">
   <meta name="twitter:description" content="${esc(desc)}">
-  <meta name="twitter:image" content="${SITE.url}${SITE.ogImage}">
+  <meta name="twitter:image" content="${imageUrl}">
   <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
   <link rel="apple-touch-icon" href="/images/icon-192.png">
   <link rel="manifest" href="/manifest.webmanifest">
@@ -186,11 +189,11 @@ ${styles}${ld}
 </head>`;
 }
 
-function document({ page, section, title, desc, body, script, scriptData = {}, css, titleKey, descKey, jsonLd, ogType, noindex, path }) {
+function document({ page, section, title, desc, body, script, scriptData = {}, css, titleKey, descKey, jsonLd, ogType, noindex, path, ogImage, ogWidth, ogHeight }) {
   const dataAttrs = Object.entries({ section, ...scriptData })
     .filter(([, v]) => v != null)
     .map(([k, v]) => ` data-${k}="${esc(v)}"`).join('');
-  return `${head({ title, desc, path, css, titleKey, descKey, jsonLd, ogType, noindex })}
+  return `${head({ title, desc, path, css, titleKey, descKey, jsonLd, ogType, noindex, ogImage, ogWidth, ogHeight })}
 <body data-page="${page}"${dataAttrs}>
   ${header(section || page)}
 ${body}
@@ -201,16 +204,24 @@ ${body}
 `;
 }
 
-function pageHero({ eyebrow, titleKey, title, descKey, desc, crumbs = [] }) {
+function pageHero({ eyebrow, titleKey, title, descKey, desc, crumbs = [], beforeTitle = '', titleId = '', descId = '', heroClass = '', crumbId = '', logo = null }) {
   const bc = crumbs.length
-    ? `<nav aria-label="Breadcrumb"><ol class="breadcrumbs">${crumbs.map((c) => (c.href ? `<li><a href="${c.href}"${c.key ? ` data-i18n="${c.key}"` : ''}>${esc(c.key ? tr(c.key) : c.label)}</a></li>` : `<li aria-current="page">${esc(c.label)}</li>`)).join('')}</ol></nav>`
+    ? `<nav aria-label="Breadcrumb"><ol class="breadcrumbs">${crumbs.map((c, i) => {
+        const id = !c.href && crumbId && i === crumbs.length - 1 ? ` id="${esc(crumbId)}"` : '';
+        return c.href
+          ? `<li><a href="${c.href}"${c.key ? ` data-i18n="${c.key}"` : ''}>${esc(c.key ? tr(c.key) : c.label)}</a></li>`
+          : `<li${id} aria-current="page">${esc(c.label)}</li>`;
+      }).join('')}</ol></nav>`
     : '';
-  return `<section class="page-hero">
+  return `<section class="page-hero${heroClass ? ` ${heroClass}` : ''}">
       <div class="container">
         ${bc}
+        ${beforeTitle}
         ${eyebrow ? `<p class="eyebrow">${esc(eyebrow)}</p>` : ''}
-        <h1${titleKey ? ` data-i18n="${titleKey}"` : ''}>${esc(title)}</h1>
-        <p${descKey ? ` data-i18n="${descKey}"` : ''}>${esc(desc)}</p>
+        ${logo
+          ? `<h1 class="has-logo"><img class="labs-logo" src="${esc(logo.src)}" width="${logo.width}" height="${logo.height}" alt="${esc(logo.alt || title)}"></h1>`
+          : `<h1${titleId ? ` id="${esc(titleId)}"` : ''}${titleKey ? ` data-i18n="${titleKey}"` : ''}>${esc(title)}</h1>`}
+        <p${descId ? ` id="${esc(descId)}"` : ''}${descKey ? ` data-i18n="${descKey}"` : ''}>${esc(desc)}</p>
         <div id="page-hero-extra"></div>
       </div>
     </section>`;
@@ -268,7 +279,13 @@ for (const p of PAGES) {
   const body = isHome
     ? homeBody()
     : `<main id="main" tabindex="-1">
-    ${pageHero({ titleKey: `meta.${p.meta}.title`, title: meta.title, descKey: `meta.${p.meta}.desc`, desc: meta.desc })}
+    ${pageHero({
+      titleKey: `meta.${p.meta}.title`,
+      title: meta.title,
+      descKey: `meta.${p.meta}.desc`,
+      desc: meta.desc,
+      logo: p.id === 'labs' ? { src: '/images/rf-labs-logo.png', width: 749, height: 298, alt: meta.title } : null
+    })}
     <div class="container section-sm" id="app" aria-live="polite"></div>
   </main>`;
   emit(p.path, document({
@@ -322,6 +339,123 @@ for (const tool of tools.tools.filter((x) => !x.external)) {
   }));
 }
 
+function safePos(value, fallback) {
+  return /^[\d.%a-z\s-]{1,40}$/i.test(String(value || '')) ? value : fallback;
+}
+
+function setupCategoryMain(category) {
+  const title = pick(category.headline || category.title);
+  const desc = pick(category.heroSubtitle) || pick(category.subtitle) || pick(category.description?.[0]);
+  const crumbs = [
+    { href: '/', key: 'nav.home' },
+    { href: '/setup/', key: 'nav.setup' },
+    { label: pick(category.title) }
+  ];
+  const app = '<div class="container section-sm" id="app" aria-live="polite"></div>';
+  const kind = resolveCover(category);
+  const illustrated = kind === 'illustration' || kind === 'gradient';
+  if (!illustrated && kind !== 'photo' && kind !== 'collage') {
+    return `<main id="main" tabindex="-1">
+    ${pageHero({ title, desc, titleId: 'setup-title', descId: 'setup-subtitle', heroClass: 'setup-page-hero', crumbId: 'setup-crumb', crumbs })}
+    ${app}
+  </main>`;
+  }
+  const alt = pick(category.coverImageAlt) || title;
+  const preview = !illustrated && category.enableImagePreview !== false;
+  const position = safePos(category.coverImagePosition, 'center 56%');
+  const mobile = safePos(category.coverImagePositionMobile, position);
+  const overlay = ['editorial', 'soft', 'strong'].includes(category.heroOverlay) ? category.heroOverlay : 'editorial';
+  const dims = `${category.coverWidth ? ` width="${category.coverWidth}"` : ''}${category.coverHeight ? ` height="${category.coverHeight}"` : ''}`;
+  const shot = preview
+    ? `<button type="button" class="setup-hero-shot" data-lightbox="${esc(category.coverImage)}" data-alt="${esc(alt)}" aria-label="Ampliar imagem: ${esc(alt)}">`
+    : `<div class="${illustrated ? 'setup-hero-art' : 'setup-hero-shot'}">`;
+  const img = kind === 'gradient'
+    ? '<div class="setup-cover-gradient"></div>'
+    : kind === 'illustration'
+      ? illustrationMarkup(category.id)
+      : `<img id="setup-cover-img" src="${esc(category.coverImage)}"${dims} alt="${esc(alt)}" fetchpriority="high" decoding="async">`;
+  const visual = (kind === 'photo' || kind === 'collage') && category.coverImageMobile
+    ? `<picture><source media="(max-width: 767px)" srcset="${esc(category.coverImageMobile)}">${img}</picture>`
+    : img;
+  const bc = `<nav aria-label="Breadcrumb"><ol class="breadcrumbs">${crumbs.map((c, i) => {
+    const id = !c.href && i === crumbs.length - 1 ? ' id="setup-crumb"' : '';
+    return c.href
+      ? `<li><a href="${c.href}"${c.key ? ` data-i18n="${c.key}"` : ''}>${esc(c.key ? tr(c.key) : c.label)}</a></li>`
+      : `<li${id} aria-current="page">${esc(c.label)}</li>`;
+  }).join('')}</ol></nav>`;
+  return `<main id="main" tabindex="-1">
+    <section class="setup-bleed overlay-${overlay}${kind === 'gradient' ? ' is-gradient' : ''}${kind === 'illustration' ? ' is-illustration' : ''}" id="setup-cover" style="--setup-pos: ${esc(position)}; --setup-pos-mobile: ${esc(mobile)}" aria-labelledby="setup-title">
+      <div class="setup-bleed-media">
+        ${shot}${visual}${preview ? '</button>' : '</div>'}
+      </div>
+      <div class="container setup-bleed-grid">
+        ${bc}
+        <div class="setup-bleed-copy">
+          <h1 id="setup-title">${esc(title)}</h1>
+          <p id="setup-subtitle">${esc(desc)}</p>
+        </div>
+      </div>
+      ${preview ? `<button type="button" class="setup-expand" data-lightbox="${esc(category.coverImage)}" data-alt="${esc(alt)}">${icon('maximize')}<span>Ampliar imagem</span></button>` : ''}
+    </section>
+    ${app}
+  </main>`;
+}
+
+for (const category of (setupData.categories || []).filter((c) => c.status === 'published' && c.slug)) {
+  const path = `/setup/${category.slug}/`;
+  const title = pick(category.headline || category.title);
+  const desc = pick(category.heroSubtitle) || pick(category.subtitle) || pick(category.description?.[0]);
+  const gear = (category.equipment || []).filter((item) => item.published !== false);
+  const socialImage = category.ogImage || category.coverImage || undefined;
+  const body = setupCategoryMain(category);
+  emit(path, document({
+    page: 'setup-category',
+    path,
+    title: `${title} · Robinson Ferreira`,
+    desc,
+    body,
+    script: 'setup-category',
+    section: 'setup',
+    scriptData: { category: category.id },
+    css: ['setup'],
+    ogType: 'article',
+    ogImage: socialImage,
+    ogWidth: category.ogWidth || category.coverWidth,
+    ogHeight: category.ogHeight || category.coverHeight,
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Início', item: SITE.url + '/' },
+            { '@type': 'ListItem', position: 2, name: 'Meu Setup', item: SITE.url + '/setup/' },
+            { '@type': 'ListItem', position: 3, name: pick(category.title), item: SITE.url + path }
+          ]
+        },
+        {
+          '@type': 'WebPage',
+          name: title,
+          description: desc,
+          url: SITE.url + path,
+          inLanguage: 'pt-BR',
+          ...(socialImage ? { image: SITE.url + socialImage } : {}),
+          author: { '@type': 'Person', name: profile.name, url: SITE.url },
+          mainEntity: {
+            '@type': 'ItemList',
+            itemListElement: gear.map((item, index) => ({
+              '@type': 'ListItem',
+              position: index + 1,
+              name: pick(item.name),
+              description: pick(item.role)
+            }))
+          }
+        }
+      ]
+    }
+  }));
+}
+
 for (const project of projects.projects) {
   const path = `/projects/${project.slug}/`;
   const body = `<main id="main" tabindex="-1">
@@ -369,7 +503,8 @@ const today = new Date().toISOString().slice(0, 10);
 const urls = [
   ...PAGES.map((p) => ({ loc: p.path, priority: p.priority })),
   ...tools.tools.filter((x) => !x.external).map((x) => ({ loc: x.path, priority: 0.7 })),
-  ...projects.projects.map((x) => ({ loc: `/projects/${x.slug}/`, priority: 0.6 }))
+  ...projects.projects.map((x) => ({ loc: `/projects/${x.slug}/`, priority: 0.6 })),
+  ...(setupData.categories || []).filter((c) => c.status === 'published' && c.slug).map((c) => ({ loc: `/setup/${c.slug}/`, priority: 0.5 }))
 ];
 const previousSitemap = existsSync(join(ROOT, 'sitemap.xml')) ? readFileSync(join(ROOT, 'sitemap.xml'), 'utf8') : '';
 const lastmod = previousSitemap.match(/<lastmod>([\d-]+)<\/lastmod>/)?.[1];

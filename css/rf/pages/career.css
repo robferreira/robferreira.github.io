@@ -1,4 +1,22 @@
 /* Career page reuses home timeline styles via home.css when needed. */
+.career-numbers {
+  margin-bottom: var(--space-12);
+}
+
+.career-numbers h2 {
+  margin-bottom: var(--space-2);
+}
+
+.career-numbers > p:not(.eyebrow) {
+  max-width: 68ch;
+  margin-bottom: var(--space-6);
+  color: var(--color-text-muted);
+}
+
+.career-skills {
+  margin-top: var(--space-12);
+}
+
 .page-hero + .container .timeline {
   margin-top: 0;
 }
