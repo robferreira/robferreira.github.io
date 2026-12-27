@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T17:31:52.790Z",
+  "generatedAt": "2026-12-27T17:54:48.729Z",
   "source": "https://api.github.com/users/robferreira",
   "user": {
     "login": "robferreira",
@@ -66,43 +66,6 @@
     "total": 103,
     "note": "Calendário público do GitHub (inclui contribuições privadas apenas como contagem, se o usuário habilitou essa opção no perfil).",
     "weeks": [
-      [
-        {
-          "date": "2025-12-21",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-22",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-23",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-24",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-25",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-26",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-27",
-          "count": 0,
-          "level": 0
-        }
-      ],
       [
         {
           "date": "2025-12-28",
@@ -2023,6 +1986,13 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0,
+          "level": 0
+        }
+      ],
+      [
+        {
+          "date": "2026-12-27",
           "count": 0,
           "level": 0
         }
