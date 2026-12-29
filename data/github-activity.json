@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T17:31:52.790Z",
+  "generatedAt": "2026-12-29T19:46:50.215Z",
   "source": "https://api.github.com/users/robferreira/events/public",
   "note": "A API de eventos públicos cobre apenas os últimos 90 dias.",
   "events": [
@@ -45,12 +45,6 @@
       "kind": "release",
       "repo": "robferreira/robferreira.github.io",
       "tag": "v1.0.0"
-    },
-    {
-      "id": "21616775096",
-      "createdAt": "2026-11-16T21:10:03Z",
-      "kind": "public",
-      "repo": "robferreira/dev-watch-json"
     }
   ]
 }
